@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T22:46:07.518591+00:00",
+  "updated_at": "2026-11-29T14:11:12.364842+00:00",
   "items": [
     {
       "published_at": "2026-11-28T20:37:22+00:00",
@@ -23,6 +23,29 @@
       },
       "confirmed_by": [],
       "id": "daughters-of-the-wind-rosado-lonsdale"
+    },
+    {
+      "published_at": "2026-11-28T14:06:24+00:00",
+      "updated_at": "2026-11-28T14:06:24+00:00",
+      "title": "Cigar Industry Report: Edition 717 (11/28/26)",
+      "summary": "Läs hela artikeln hos Cigar Coop (originalspråk, se länk).",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "Cigar Coop",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV1FJSGJnRl9MQkJHMjBGelg3ZnU3TzNnUHNPb2lfeHozUFZ0TnF1bmVqeWR2N2REM1FybkF1dE5Ta3ZuX0tSZGxlQXlYVjgzcXNFM1M3ME1ScHBCQ3NPYVk4aG41THhvVVh3TzZRR013WjdSdHhMYVdIazdaS085aDlKanM?oc=5"
+        }
+      ],
+      "main_source": {
+        "name": "Cigar Coop",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV1FJSGJnRl9MQkJHMjBGelg3ZnU3TzNnUHNPb2lfeHozUFZ0TnF1bmVqeWR2N2REM1FybkF1dE5Ta3ZuX0tSZGxlQXlYVjgzcXNFM1M3ME1ScHBCQ3NPYVk4aG41THhvVVh3TzZRR013WjdSdHhMYVdIazdaS085aDlKanM?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "cigar-industry-report-edition-717-11-28-26"
     },
     {
       "published_at": "2026-11-27T22:00:36+00:00",
@@ -140,6 +163,38 @@
       "id": "tatuaje-skinny-michael"
     },
     {
+      "published_at": "2026-11-25T17:21:51+00:00",
+      "updated_at": "2026-11-25T17:21:51+00:00",
+      "title": "Eric Newman Named Chairman of Cigar Association Of America",
+      "summary": "The Cigar Association of America (CAA) has announced that its Board of Directors has elected Eric Newman as the association’s new Chairman, effective immediately",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Bekräftad av flera källor",
+      "image": "",
+      "sources": [
+        {
+          "name": "Cigar Journal",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWkRqUHdPaXRLcll2UlBIN1BnNTJCVUZLamoxTzJVZnlDbjZKTnppVm1pbjJEYWdhQ2M4dnpkMHZzNHdpSzJoWE9nYkNFVnhZM2R6S01rU2d6bmFRMzBQRDRCelBIQ2g2YWRWUGROM2swY2pVY2lWeEVYOVhrQTdFMmRIUjFtLTBNNjZtT1FXRWd4NGo0LVVrZmkzWW1wcExqMC1qQQ?oc=5"
+        },
+        {
+          "name": "Cigar Aficionado",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbjdhWUNUMmg0Z3dRTmtubUFGUmxNeDI2c0RLSDRXOHBsOG5XTjlOcTV5VU04bHEteXhXOEZXaXI4aV80Y3pfcURwUDFXY2gtc0hKMmZaUXVESW5HZVBBVnZCdGczUzB0UWl1eHE1clVIdV9zbXJaa2xmc185NWI1akoyTXMtRlV2MXd3cEZKWC1LMVRRTHhqYVlTYWpyanc?oc=5"
+        }
+      ],
+      "main_source": {
+        "name": "Cigar Journal",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWkRqUHdPaXRLcll2UlBIN1BnNTJCVUZLamoxTzJVZnlDbjZKTnppVm1pbjJEYWdhQ2M4dnpkMHZzNHdpSzJoWE9nYkNFVnhZM2R6S01rU2d6bmFRMzBQRDRCelBIQ2g2YWRWUGROM2swY2pVY2lWeEVYOVhrQTdFMmRIUjFtLTBNNjZtT1FXRWd4NGo0LVVrZmkzWW1wcExqMC1qQQ?oc=5"
+      },
+      "confirmed_by": [
+        {
+          "name": "Cigar Aficionado",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbjdhWUNUMmg0Z3dRTmtubUFGUmxNeDI2c0RLSDRXOHBsOG5XTjlOcTV5VU04bHEteXhXOEZXaXI4aV80Y3pfcURwUDFXY2gtc0hKMmZaUXVESW5HZVBBVnZCdGczUzB0UWl1eHE1clVIdV9zbXJaa2xmc185NWI1akoyTXMtRlV2MXd3cEZKWC1LMVRRTHhqYVlTYWpyanc?oc=5"
+        }
+      ],
+      "id": "eric-newman-named-chairman-of-cigar-association-of-america"
+    },
+    {
       "published_at": "2026-11-25T10:23:12+00:00",
       "updated_at": "2026-11-25T10:23:12+00:00",
       "title": "Les Fines Lames Opens a New Chapter as its Founder Pierre Jourdan Leaves the Company",
@@ -184,6 +239,29 @@
       },
       "confirmed_by": [],
       "id": "herrera-estel-brazilian-maduro-feral-flying-pig-box-pressed"
+    },
+    {
+      "published_at": "2026-11-24T16:57:23+00:00",
+      "updated_at": "2026-11-24T16:57:23+00:00",
+      "title": "Ernesto Perez-Carrillo Jr. Celebrates 75th Birthday With Three Cigars",
+      "summary": "Läs hela artikeln hos halfwheel (originalspråk, se länk).",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "halfwheel",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX3lXbnRwNHNKU19scDR3Y01vSXBqOWFtTWtMNzdvTHA2NlBYbDlPNDJnNWpFTnJrMEhpZ0VyWDdZY0c5SWJyTGEzeDZoZUkxUjcwVXVIQTlHa3pqWjZRSl9PZDJSS1B2YUNxLUxtdlNKcE91WmhwSVB3eTlSakdxQmt3NHZoMEEydEdlQVlOUlNWalBab1VaQmUtOUppbFE?oc=5"
+        }
+      ],
+      "main_source": {
+        "name": "halfwheel",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX3lXbnRwNHNKU19scDR3Y01vSXBqOWFtTWtMNzdvTHA2NlBYbDlPNDJnNWpFTnJrMEhpZ0VyWDdZY0c5SWJyTGEzeDZoZUkxUjcwVXVIQTlHa3pqWjZRSl9PZDJSS1B2YUNxLUxtdlNKcE91WmhwSVB3eTlSakdxQmt3NHZoMEEydEdlQVlOUlNWalBab1VaQmUtOUppbFE?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "ernesto-perez-carrillo-jr-celebrates-75th-birthday-with-three-cigars"
     },
     {
       "published_at": "2026-11-24T14:27:13+00:00",
@@ -255,27 +333,27 @@
       "id": "el-cubano-cigars-born-in-cuba-made-in-texas"
     },
     {
-      "published_at": "2026-11-23T08:58:25+00:00",
-      "updated_at": "2026-11-23T08:58:25+00:00",
-      "title": "Cigar Association of America Elects Eric Newman as Chairman of the Board",
-      "summary": "The Cigar Association of America (CAA) has announced that its Board of Directors has elected Eric Newman as the association’s new Chairman, effective immediately",
+      "published_at": "2026-11-23T08:59:23+00:00",
+      "updated_at": "2026-11-23T08:59:23+00:00",
+      "title": "West Tampa Tobacco Company to Ship the Long Waited Barbershop",
+      "summary": "West Tamp Tobacco Company announces the shipping of Barbershop",
       "category": [
         "Nyheter"
       ],
       "status": "Trovärdig källa",
-      "image": "https://media.cigarjournal.com/caa-2.gif",
+      "image": "",
       "sources": [
         {
           "name": "Cigar Journal",
-          "url": "https://www.cigarjournal.com/cigar-association-of-america-elects-eric-newman-as-chairman-of-the-board/"
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb3RVNWNqMHZ2ek9MU2ZGb0MtV1V5TmNSakFCV1RvTVNINGg4bkZYMzdwUW1JazhDWXcwekl0UXRsOEFtaEZDeW1sTmRTUmFaeXUzeVpvQVlzX3I0Z0kxQzZaQXczcXFHX2J1VWI2ejcxTG1DUkRxMjMzOE0yRnlvZURMQVVNT042aHhaNUFfeGtEWURqTUE?oc=5"
         }
       ],
       "main_source": {
         "name": "Cigar Journal",
-        "url": "https://www.cigarjournal.com/cigar-association-of-america-elects-eric-newman-as-chairman-of-the-board/"
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb3RVNWNqMHZ2ek9MU2ZGb0MtV1V5TmNSakFCV1RvTVNINGg4bkZYMzdwUW1JazhDWXcwekl0UXRsOEFtaEZDeW1sTmRTUmFaeXUzeVpvQVlzX3I0Z0kxQzZaQXczcXFHX2J1VWI2ejcxTG1DUkRxMjMzOE0yRnlvZURMQVVNT042aHhaNUFfeGtEWURqTUE?oc=5"
       },
       "confirmed_by": [],
-      "id": "cigar-association-of-america-elects-eric-newman-as-chairman-of-the-board"
+      "id": "west-tampa-tobacco-company-to-ship-the-long-waited-barbershop"
     },
     {
       "published_at": "2026-11-23T08:46:50+00:00",
@@ -301,27 +379,27 @@
       "id": "drew-estate-releases-pappy-van-winkle-limited-edition-triplet-sampler-available-exclusivel"
     },
     {
-      "published_at": "2026-11-23T08:41:00+00:00",
-      "updated_at": "2026-11-23T08:41:00+00:00",
-      "title": "West Tampa Tobacco Company to Ship the Long Waited Barbershop",
-      "summary": "West Tamp Tobacco Company announces the shipping of Barbershop",
+      "published_at": "2026-11-21T08:00:00+00:00",
+      "updated_at": "2026-11-21T08:00:00+00:00",
+      "title": "Herrera Estelí Habano Suprema",
+      "summary": "Läs hela artikeln hos halfwheel (originalspråk, se länk).",
       "category": [
-        "Nyheter"
+        "Nicaragua"
       ],
       "status": "Trovärdig källa",
-      "image": "https://media.cigarjournal.com/WestTampa-1.jpg",
+      "image": "",
       "sources": [
         {
-          "name": "Cigar Journal",
-          "url": "https://www.cigarjournal.com/west-tampa-tobacco-company-to-ship-the-long-waited-barbershop/"
+          "name": "halfwheel",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xQkQ5Zk5iOUdzYURTZXRHMHp4U3VGbF9BbzI2Qlk0eDA2R1RiWkdDb2xsbGxOMlNkeTduRXh4RWxXQUFxV196YktqNE85YkVIT3kzTVRjN2wwamE2bGRNRDFuU29zc1RCSGFZ?oc=5"
         }
       ],
       "main_source": {
-        "name": "Cigar Journal",
-        "url": "https://www.cigarjournal.com/west-tampa-tobacco-company-to-ship-the-long-waited-barbershop/"
+        "name": "halfwheel",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xQkQ5Zk5iOUdzYURTZXRHMHp4U3VGbF9BbzI2Qlk0eDA2R1RiWkdDb2xsbGxOMlNkeTduRXh4RWxXQUFxV196YktqNE85YkVIT3kzTVRjN2wwamE2bGRNRDFuU29zc1RCSGFZ?oc=5"
       },
       "confirmed_by": [],
-      "id": "west-tampa-tobacco-company-to-ship-the-long-waited-barbershop"
+      "id": "herrera-estel-habano-suprema"
     },
     {
       "published_at": "2026-11-20T10:19:20+00:00",
@@ -345,98 +423,6 @@
       },
       "confirmed_by": [],
       "id": "royal-havana-cigars-willoughby-ohio"
-    },
-    {
-      "published_at": "2026-11-19T10:40:21+00:00",
-      "updated_at": "2026-11-19T10:40:21+00:00",
-      "title": "Chateau Diadem Founder Emily Meets the Hongkong´s Seasoned Cigar Community",
-      "summary": "Some brand visits are purely ceremonial. Emily’s recent two-day stop in Hong Kong was not one of them. As one of the founders of Chateau Diadem, she came not only to present cigars but to sit with smokers, listen to their reactions, and spend time with the team at TIME",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "https://media.cigarjournal.com/chateau.gif",
-      "sources": [
-        {
-          "name": "Cigar Journal",
-          "url": "https://www.cigarjournal.com/chateau-diadem-founder-emily-meets-the-city-s-seasoned-cigar-community/"
-        }
-      ],
-      "main_source": {
-        "name": "Cigar Journal",
-        "url": "https://www.cigarjournal.com/chateau-diadem-founder-emily-meets-the-city-s-seasoned-cigar-community/"
-      },
-      "confirmed_by": [],
-      "id": "chateau-diadem-founder-emily-meets-the-hongkong-s-seasoned-cigar-community"
-    },
-    {
-      "published_at": "2026-11-19T10:25:41+00:00",
-      "updated_at": "2026-11-19T10:25:41+00:00",
-      "title": "HENK MAORI Cigars Now Available in Austria",
-      "summary": "Ten years after their market launch, the exclusive HENK MAORI cigars are now available in Austria",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "https://media.cigarjournal.com/henk.gif",
-      "sources": [
-        {
-          "name": "Cigar Journal",
-          "url": "https://www.cigarjournal.com/henk-maori-cigars-now-available-in-austria/"
-        }
-      ],
-      "main_source": {
-        "name": "Cigar Journal",
-        "url": "https://www.cigarjournal.com/henk-maori-cigars-now-available-in-austria/"
-      },
-      "confirmed_by": [],
-      "id": "henk-maori-cigars-now-available-in-austria"
-    },
-    {
-      "published_at": "2026-11-19T10:08:56+00:00",
-      "updated_at": "2026-11-19T10:08:56+00:00",
-      "title": "Altadis U.S.A. Expands Trinidad x Tommy Bahama Island Collection Cigar Accessories",
-      "summary": "is expanding its Trinidad x Tommy Bahama Island Collection with the addition of a cigar accessory range, including a desktop humidor, a torch lighter, a travel case, and an ashtray",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "https://media.cigarjournal.com/tommy-.gif",
-      "sources": [
-        {
-          "name": "Cigar Journal",
-          "url": "https://www.cigarjournal.com/altadis-u-s-a-expands-trinidad-x-tommy-bahama-island-collection-cigar-accessories/"
-        }
-      ],
-      "main_source": {
-        "name": "Cigar Journal",
-        "url": "https://www.cigarjournal.com/altadis-u-s-a-expands-trinidad-x-tommy-bahama-island-collection-cigar-accessories/"
-      },
-      "confirmed_by": [],
-      "id": "altadis-u-s-a-expands-trinidad-x-tommy-bahama-island-collection-cigar-accessories"
-    },
-    {
-      "published_at": "2026-11-19T09:33:38+00:00",
-      "updated_at": "2026-11-19T09:33:38+00:00",
-      "title": "La Flor Dominicana Announces the Return of Its Limited-Production Holiday Lanceros",
-      "summary": "La Flor Dominicana is pleased to announce the return of three limited-production holiday favorites: the Double Ligero Lancero Natural, Double Ligero Lancero Oscuro, and Cameroon Cabinet Lancero, all beginning to ship to authorized retailers nationwide today",
-      "category": [
-        "Dominikanska republiken"
-      ],
-      "status": "Trovärdig källa",
-      "image": "https://media.cigarjournal.com/LFD-1.gif",
-      "sources": [
-        {
-          "name": "Cigar Journal",
-          "url": "https://www.cigarjournal.com/la-flor-dominicana-announces-the-return-of-its-limited-production-holiday-lanceros/"
-        }
-      ],
-      "main_source": {
-        "name": "Cigar Journal",
-        "url": "https://www.cigarjournal.com/la-flor-dominicana-announces-the-return-of-its-limited-production-holiday-lanceros/"
-      },
-      "confirmed_by": [],
-      "id": "la-flor-dominicana-announces-the-return-of-its-limited-production-holiday-lanceros"
     }
   ]
 }
