@@ -1,6 +1,98 @@
 {
-  "updated_at": "2026-12-04T09:09:13.379866+00:00",
+  "updated_at": "2026-12-04T19:41:59.051840+00:00",
   "items": [
+    {
+      "published_at": "2026-12-04T16:54:17+00:00",
+      "updated_at": "2026-12-04T16:54:17+00:00",
+      "title": "Boveda Humidor 50-Count",
+      "summary": "After discontinuing its acrylic humidors, Boveda introduced its take on a traditional wooden humidor. Just last month, the company expanded the line by adding an even larger version. The post Boveda Humidor 50-Count appeared first on halfwheel",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "halfwheel",
+          "url": "https://halfwheel.com/boveda-humidor-50-count/491592/"
+        }
+      ],
+      "main_source": {
+        "name": "halfwheel",
+        "url": "https://halfwheel.com/boveda-humidor-50-count/491592/"
+      },
+      "confirmed_by": [],
+      "id": "boveda-humidor-50-count"
+    },
+    {
+      "published_at": "2026-12-04T13:41:05+00:00",
+      "updated_at": "2026-12-04T13:41:05+00:00",
+      "title": "Casa Carrillo Introduces INCH Iron, A New Chapter for the Next Generation",
+      "summary": "Ernesto Perez-Carrillo III introduces his first regular-production blend, building on the legacy of one of the company’s most important brands",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "https://media.cigarjournal.com/Final_4878.jpg",
+      "sources": [
+        {
+          "name": "Cigar Journal",
+          "url": "https://www.cigarjournal.com/casa-carrillo-introduces-inch-iron-a-new-chapter-for-the-next-generation/"
+        }
+      ],
+      "main_source": {
+        "name": "Cigar Journal",
+        "url": "https://www.cigarjournal.com/casa-carrillo-introduces-inch-iron-a-new-chapter-for-the-next-generation/"
+      },
+      "confirmed_by": [],
+      "id": "casa-carrillo-introduces-inch-iron-a-new-chapter-for-the-next-generation"
+    },
+    {
+      "published_at": "2026-12-04T13:22:28+00:00",
+      "updated_at": "2026-12-04T13:22:28+00:00",
+      "title": "Maya Selva was Honored „Chevalier de la Légion d’honneur“",
+      "summary": "Maya Selva, founder of internationally renowned cigar brands, has been awarded France’s prestigious Knight of the Legion of Honour for her outstanding contribution to the global cigar industry and her dedication to Honduran craftsmanship",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "https://media.cigarjournal.com/Honduras.com-3-13.jpg",
+      "sources": [
+        {
+          "name": "Cigar Journal",
+          "url": "https://www.cigarjournal.com/maya-selva-was-honored-chevalier-de-la-legion-d-honneur/"
+        }
+      ],
+      "main_source": {
+        "name": "Cigar Journal",
+        "url": "https://www.cigarjournal.com/maya-selva-was-honored-chevalier-de-la-legion-d-honneur/"
+      },
+      "confirmed_by": [],
+      "id": "maya-selva-was-honored-chevalier-de-la-l-gion-d-honneur"
+    },
+    {
+      "published_at": "2026-12-04T10:11:09+00:00",
+      "updated_at": "2026-12-04T10:11:09+00:00",
+      "title": "PROCIGAR Awards Its First Eight University Scholarships Through the MAU Program",
+      "summary": "The initiative reinforces the Dominican cigar industry’s commitment to education and future generations",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "https://media.cigarjournal.com/Procigar(MAU)-137.jpeg",
+      "sources": [
+        {
+          "name": "Cigar Journal",
+          "url": "https://www.cigarjournal.com/procigar-awards-its-first-eight-university-scholarships-through-the-mau-program/"
+        }
+      ],
+      "main_source": {
+        "name": "Cigar Journal",
+        "url": "https://www.cigarjournal.com/procigar-awards-its-first-eight-university-scholarships-through-the-mau-program/"
+      },
+      "confirmed_by": [],
+      "id": "procigar-awards-its-first-eight-university-scholarships-through-the-mau-program"
+    },
     {
       "published_at": "2026-12-03T23:51:24+00:00",
       "updated_at": "2026-12-03T23:51:24+00:00",
@@ -313,32 +405,23 @@
       "published_at": "2026-12-02T09:30:55+00:00",
       "updated_at": "2026-12-02T09:30:55+00:00",
       "title": "Kelner Cigars Announces Limited Edition “Kelner Le 81” to Celebrate Hendrik Kelner’s 81st Birthday",
-      "summary": "This year marks the 81st birthday of Hendrik “Henke” Kelner. Like last year, his son, Klaas-Pieter, has made a special cigar for his birthday. The post Henke Kelner Gets 81st Birthday Cigar appeared first on halfwheel",
+      "summary": "Kelner Cigars proudly announces the release of the Kelner LE 81",
       "category": [
         "Nya utgåvor"
       ],
-      "status": "Bekräftad av flera källor",
+      "status": "Trovärdig källa",
       "image": "",
       "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://halfwheel.com/henke-kelner-gets-81st-birthday-cigar/491447/"
-        },
         {
           "name": "Cigar Journal",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZFFrVEt2RVpRZ0ZQbmRyTktXUF9HaGhvNjY0WllYUV92VzBlNVhaNjl4ZDQxZnhubnhCQTRTQmxLNnpmQ2loWFktbFVLc25yeWM4YVRJa1dheVJZemVmdG1qTEUxRWZhNDBwbG9xYjN4clhxN2ZlR0pfSGYtRnlYLWdQN3dmMGNtdjNFeUpwWkktMmJ1VWhVbFRnZEpRMldLOTFFb2NSMjlEc3c3X3A4OTJiVFZMLXFOWGxIWi1EQU1Qd1Fh?oc=5"
         }
       ],
       "main_source": {
-        "name": "halfwheel",
-        "url": "https://halfwheel.com/henke-kelner-gets-81st-birthday-cigar/491447/"
+        "name": "Cigar Journal",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZFFrVEt2RVpRZ0ZQbmRyTktXUF9HaGhvNjY0WllYUV92VzBlNVhaNjl4ZDQxZnhubnhCQTRTQmxLNnpmQ2loWFktbFVLc25yeWM4YVRJa1dheVJZemVmdG1qTEUxRWZhNDBwbG9xYjN4clhxN2ZlR0pfSGYtRnlYLWdQN3dmMGNtdjNFeUpwWkktMmJ1VWhVbFRnZEpRMldLOTFFb2NSMjlEc3c3X3A4OTJiVFZMLXFOWGxIWi1EQU1Qd1Fh?oc=5"
       },
-      "confirmed_by": [
-        {
-          "name": "Cigar Journal",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZFFrVEt2RVpRZ0ZQbmRyTktXUF9HaGhvNjY0WllYUV92VzBlNVhaNjl4ZDQxZnhubnhCQTRTQmxLNnpmQ2loWFktbFVLc25yeWM4YVRJa1dheVJZemVmdG1qTEUxRWZhNDBwbG9xYjN4clhxN2ZlR0pfSGYtRnlYLWdQN3dmMGNtdjNFeUpwWkktMmJ1VWhVbFRnZEpRMldLOTFFb2NSMjlEc3c3X3A4OTJiVFZMLXFOWGxIWi1EQU1Qd1Fh?oc=5"
-        }
-      ],
+      "confirmed_by": [],
       "id": "kelner-cigars-announces-limited-edition-kelner-le-81-to-celebrate-hendrik-kelner-s-81st-bi"
     },
     {
@@ -411,6 +494,52 @@
       "id": "costa-rican-cigar-festival-concludes-successful-inaugural-edition"
     },
     {
+      "published_at": "2026-11-29T21:16:33+00:00",
+      "updated_at": "2026-11-29T21:16:33+00:00",
+      "title": "Alec Bradley Fine & Rare AVR-13 Showing Up at Stores | Cigar News",
+      "summary": "Läs hela artikeln hos Cigar Coop (originalspråk, se länk).",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "Cigar Coop",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ2lFdUZocExyLVNEZTQyc0RieUZsTzdGU0w4SXg0V202cEp6cTVfc2JSSkZXNmJVT0VYVHVkTDZvUktkbno1cXF3VmRKY2E5Qk1Zcy1BazllUlhoTlNUTUpGX3NyY3ZEZXRCVnZkdlVzZTM2b29YanJLRWRvSVBOQ1FKUW9vSXV0ZjNKbUpudHdaLW5pczFta284UTBUUQ?oc=5"
+        }
+      ],
+      "main_source": {
+        "name": "Cigar Coop",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ2lFdUZocExyLVNEZTQyc0RieUZsTzdGU0w4SXg0V202cEp6cTVfc2JSSkZXNmJVT0VYVHVkTDZvUktkbno1cXF3VmRKY2E5Qk1Zcy1BazllUlhoTlNUTUpGX3NyY3ZEZXRCVnZkdlVzZTM2b29YanJLRWRvSVBOQ1FKUW9vSXV0ZjNKbUpudHdaLW5pczFta284UTBUUQ?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "alec-bradley-fine-rare-avr-13-showing-up-at-stores-cigar-news"
+    },
+    {
+      "published_at": "2026-11-29T17:51:33+00:00",
+      "updated_at": "2026-11-29T17:51:33+00:00",
+      "title": "Foundation Rare Finds Titans of Tobacco (10 Year Aniversario Toro) – Cigar Review",
+      "summary": "Läs hela artikeln hos Cigar Coop (originalspråk, se länk).",
+      "category": [
+        "Test & betyg"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "Cigar Coop",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdl9RbHhTVmRMVkpfMXN2RUduZzZJZFdJbFlDV3dEMHZuVzAyR2hCeEllSXNPck9XemhZem1tbFB0a1VrUVBwQlVBblktdjFHRGNMSU9KdFdCTHFwenExb3ZDX2xZUjlpT0s4RUFORzlnTS05QWlHOXVWTjdONXUyVHR1Q1FGaFRHUnQwOVJleXVKSWpLX25aVTc2aTdfTXB4UkZEYy0tYVo1MTRqNGFoZExXdw?oc=5"
+        }
+      ],
+      "main_source": {
+        "name": "Cigar Coop",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdl9RbHhTVmRMVkpfMXN2RUduZzZJZFdJbFlDV3dEMHZuVzAyR2hCeEllSXNPck9XemhZem1tbFB0a1VrUVBwQlVBblktdjFHRGNMSU9KdFdCTHFwenExb3ZDX2xZUjlpT0s4RUFORzlnTS05QWlHOXVWTjdONXUyVHR1Q1FGaFRHUnQwOVJleXVKSWpLX25aVTc2aTdfTXB4UkZEYy0tYVo1MTRqNGFoZExXdw?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "foundation-rare-finds-titans-of-tobacco-10-year-aniversario-toro-cigar-review"
+    },
+    {
       "published_at": "2026-11-28T14:06:24+00:00",
       "updated_at": "2026-11-28T14:06:24+00:00",
       "title": "Cigar Industry Report: Edition 717 (11/28/26)",
@@ -478,29 +607,6 @@
       },
       "confirmed_by": [],
       "id": "les-fines-lames-opens-a-new-chapter-as-its-founder-pierre-jourdan-leaves-the-company"
-    },
-    {
-      "published_at": "2026-11-24T14:27:13+00:00",
-      "updated_at": "2026-11-24T14:27:13+00:00",
-      "title": "Marilyn Florez-Giordano Acquires Empire Social Brickell",
-      "summary": "Marilyn Florez-Giordano, President of Quality Importers Trading Company and a 22-year veteran of the premium cigar industry, has acquired Empire Social Brickell, the Miami cigar lounge and bar",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "https://media.cigarjournal.com/Empire%20Social%20Brickell%204.jpeg",
-      "sources": [
-        {
-          "name": "Cigar Journal",
-          "url": "https://www.cigarjournal.com/marilyn-florez-giordano-acquires-empire-social-brickell/"
-        }
-      ],
-      "main_source": {
-        "name": "Cigar Journal",
-        "url": "https://www.cigarjournal.com/marilyn-florez-giordano-acquires-empire-social-brickell/"
-      },
-      "confirmed_by": [],
-      "id": "marilyn-florez-giordano-acquires-empire-social-brickell"
     }
   ]
 }
