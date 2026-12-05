@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-05T14:17:36.916493+00:00",
+  "updated_at": "2026-12-05T23:12:58.604027+00:00",
   "items": [
+    {
+      "published_at": "2026-12-05T18:28:01+00:00",
+      "updated_at": "2026-12-05T18:28:01+00:00",
+      "title": "The American Perfecto",
+      "summary": "This is the second time that J.C. Newman has partnered with Jason LeGear of Milwaukee Humidor Co. to produce an exclusive humidor.",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "halfwheel",
+          "url": "https://halfwheel.com/the-american-perfecto/491671/"
+        }
+      ],
+      "main_source": {
+        "name": "halfwheel",
+        "url": "https://halfwheel.com/the-american-perfecto/491671/"
+      },
+      "confirmed_by": [],
+      "id": "the-american-perfecto"
+    },
     {
       "published_at": "2026-12-05T13:06:38+00:00",
       "updated_at": "2026-12-05T13:06:38+00:00",
@@ -471,10 +494,10 @@
       "id": "liga-privada-h99-feral-flying-pig-box-pressed"
     },
     {
-      "published_at": "2026-12-01T21:46:20+00:00",
-      "updated_at": "2026-12-01T21:46:20+00:00",
+      "published_at": "2026-12-01T21:56:20+00:00",
+      "updated_at": "2026-12-01T21:56:20+00:00",
       "title": "Supreme Leaf Worldwide Begins Shipping",
-      "summary": "Last week, AGANORSA Leaf launched Supreme Leaf Worldwide with a small shipment. It is heading first to stores outside the U.S. before getting an American launch next spring.",
+      "summary": "Läs hela artikeln hos halfwheel (originalspråk, se länk).",
       "category": [
         "Nyheter"
       ],
@@ -483,12 +506,12 @@
       "sources": [
         {
           "name": "halfwheel",
-          "url": "https://halfwheel.com/supreme-leaf-worldwide-begins-shipping/491475/"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hX2dKVGtLMDNqNXRaVXVPM2pVUnlhaGZJRkFra0NmdFBaS1NaTkxHcnYzWEFzZEljdUF4T3JTMnFwaTJYVWdHd1FKYmYwQkpFTngtbzFGSjdlTktEamxaWkpjdlJEV0pLaDl5WTNkbm9ERVVPNlZN?oc=5"
         }
       ],
       "main_source": {
         "name": "halfwheel",
-        "url": "https://halfwheel.com/supreme-leaf-worldwide-begins-shipping/491475/"
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hX2dKVGtLMDNqNXRaVXVPM2pVUnlhaGZJRkFra0NmdFBaS1NaTkxHcnYzWEFzZEljdUF4T3JTMnFwaTJYVWdHd1FKYmYwQkpFTngtbzFGSjdlTktEamxaWkpjdlJEV0pLaDl5WTNkbm9ERVVPNlZN?oc=5"
       },
       "confirmed_by": [],
       "id": "supreme-leaf-worldwide-begins-shipping"
