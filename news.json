@@ -1,6 +1,98 @@
 {
-  "updated_at": "2026-12-06T23:18:48.238769+00:00",
+  "updated_at": "2026-12-07T16:55:41.743910+00:00",
   "items": [
+    {
+      "published_at": "2026-12-07T16:43:12+00:00",
+      "updated_at": "2026-12-07T16:43:12+00:00",
+      "title": "Cavalier Genève Project Broadleaf Cowrider Returns for 2026",
+      "summary": "Cowrider is the final of the three Project Broadleaf releases for 2026. Like last year, it's a 6 1/2 x 50 toro with a Connecticut broadleaf wrapper. The post Cavalier Genève Project Broadleaf Cowrider Returns for 2026 appeared first on halfwheel",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "halfwheel",
+          "url": "https://halfwheel.com/cavalier-geneve-project-broadleaf-cowrider-returns-for-2026/491797/"
+        }
+      ],
+      "main_source": {
+        "name": "halfwheel",
+        "url": "https://halfwheel.com/cavalier-geneve-project-broadleaf-cowrider-returns-for-2026/491797/"
+      },
+      "confirmed_by": [],
+      "id": "cavalier-gen-ve-project-broadleaf-cowrider-returns-for-2026"
+    },
+    {
+      "published_at": "2026-12-07T13:00:59+00:00",
+      "updated_at": "2026-12-07T13:00:59+00:00",
+      "title": "Principle Cigars Releases 2026 Accomplice Holiday Bauble",
+      "summary": "The short, thick cigars are inspired by holiday ornaments. Every year brings about a new blend, and this year's features tobacco from seven countries. The post Principle Cigars Releases 2026 Accomplice Holiday Bauble appeared first on halfwheel",
+      "category": [
+        "Nya utgåvor"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "halfwheel",
+          "url": "https://halfwheel.com/principle-cigars-releases-2026-edition-of-its-accomplice-holiday-bauble/491771/"
+        }
+      ],
+      "main_source": {
+        "name": "halfwheel",
+        "url": "https://halfwheel.com/principle-cigars-releases-2026-edition-of-its-accomplice-holiday-bauble/491771/"
+      },
+      "confirmed_by": [],
+      "id": "principle-cigars-releases-2026-accomplice-holiday-bauble"
+    },
+    {
+      "published_at": "2026-12-07T10:01:25+00:00",
+      "updated_at": "2026-12-07T10:01:25+00:00",
+      "title": "Highclere Castle Senetjer 2026 Limited Annual Release Now Shipping",
+      "summary": "Some cigars begin with a blend. Highclere Castle began with a connection between people, history, and a shared appreciation for fine tobacco",
+      "category": [
+        "Nya utgåvor"
+      ],
+      "status": "Trovärdig källa",
+      "image": "https://media.cigarjournal.com/83c08e7e-2a33-5777-c33b-69d34622cdb3.jpg",
+      "sources": [
+        {
+          "name": "Cigar Journal",
+          "url": "https://www.cigarjournal.com/highclere-castle-senetjer-2026-limited-annual-release-now-shipping/"
+        }
+      ],
+      "main_source": {
+        "name": "Cigar Journal",
+        "url": "https://www.cigarjournal.com/highclere-castle-senetjer-2026-limited-annual-release-now-shipping/"
+      },
+      "confirmed_by": [],
+      "id": "highclere-castle-senetjer-2026-limited-annual-release-now-shipping"
+    },
+    {
+      "published_at": "2026-12-06T19:21:38+00:00",
+      "updated_at": "2026-12-06T19:21:38+00:00",
+      "title": "Bolivar Aniversario – Cigar Review",
+      "summary": "Läs hela artikeln hos Cigar Coop (originalspråk, se länk).",
+      "category": [
+        "Test & betyg"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "Cigar Coop",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2SEFPdXZjM0daRUxVMlpWb1Q1TXdLTm9xVmRiYXZ5UnVYUW5jRVBZSzlORVNDNFZQM0Zkd2loTkI0TGYwb1JPT2JFNVVQVkZWM0oyWGtqeUlnczhINWUyVURoMHJyZ3RJck9kcjNRZEZJTTYwanhz?oc=5"
+        }
+      ],
+      "main_source": {
+        "name": "Cigar Coop",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2SEFPdXZjM0daRUxVMlpWb1Q1TXdLTm9xVmRiYXZ5UnVYUW5jRVBZSzlORVNDNFZQM0Zkd2loTkI0TGYwb1JPT2JFNVVQVkZWM0oyWGtqeUlnczhINWUyVURoMHJyZ3RJck9kcjNRZEZJTTYwanhz?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "bolivar-aniversario-cigar-review"
+    },
     {
       "published_at": "2026-12-06T19:18:25+00:00",
       "updated_at": "2026-12-06T19:18:25+00:00",
@@ -25,31 +117,8 @@
       "id": "rocky-patel-america-s-250th"
     },
     {
-      "published_at": "2026-12-06T17:57:08+00:00",
-      "updated_at": "2026-12-06T17:57:08+00:00",
-      "title": "Bolivar Aniversario – Cigar Review",
-      "summary": "Läs hela artikeln hos Cigar Coop (originalspråk, se länk).",
-      "category": [
-        "Test & betyg"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "Cigar Coop",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2SEFPdXZjM0daRUxVMlpWb1Q1TXdLTm9xVmRiYXZ5UnVYUW5jRVBZSzlORVNDNFZQM0Zkd2loTkI0TGYwb1JPT2JFNVVQVkZWM0oyWGtqeUlnczhINWUyVURoMHJyZ3RJck9kcjNRZEZJTTYwanhz?oc=5"
-        }
-      ],
-      "main_source": {
-        "name": "Cigar Coop",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2SEFPdXZjM0daRUxVMlpWb1Q1TXdLTm9xVmRiYXZ5UnVYUW5jRVBZSzlORVNDNFZQM0Zkd2loTkI0TGYwb1JPT2JFNVVQVkZWM0oyWGtqeUlnczhINWUyVURoMHJyZ3RJck9kcjNRZEZJTTYwanhz?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "bolivar-aniversario-cigar-review"
-    },
-    {
-      "published_at": "2026-12-06T17:31:58+00:00",
-      "updated_at": "2026-12-06T17:31:58+00:00",
+      "published_at": "2026-12-06T17:36:38+00:00",
+      "updated_at": "2026-12-06T17:36:38+00:00",
       "title": "Los Santos Foundation Holds Inaugural Gala in Florida | Cigar News",
       "summary": "Läs hela artikeln hos Cigar Coop (originalspråk, se länk).",
       "category": [
@@ -370,6 +439,29 @@
       "id": "beyond-the-factory-floor-inside-dbl-cigars-9th-farm-and-factory-tour"
     },
     {
+      "published_at": "2026-12-03T10:29:27+00:00",
+      "updated_at": "2026-12-03T10:29:27+00:00",
+      "title": "Foundation Cigar Company Announces 2026 Release of Tabernacle Knight Commander",
+      "summary": "Foundation Cigar Company Releases 2026 Tabernacle Knight Commander",
+      "category": [
+        "Nya utgåvor"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "Cigar Journal",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdk5MY3NwbzV4QklkOHBIeVRvQ0ZSWFE1ZkdJbGRIdHJPbDNzZGlmemRocS1lTFo5cURiSlA2NGMwa2tpM0Q3b1d5RHZTbjlmWS01cG5lUHpWeXBocW9mWXFoUDVOdWlkN1hNLWEwYmlSN1RuNFBtZkxHT24ybjFHNkJMNzdSeDhiSlkwbWVxUHNWTEZXbDQxcW0xc0JGX1ZuNVJRVkw2dS1lTTFP?oc=5"
+        }
+      ],
+      "main_source": {
+        "name": "Cigar Journal",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdk5MY3NwbzV4QklkOHBIeVRvQ0ZSWFE1ZkdJbGRIdHJPbDNzZGlmemRocS1lTFo5cURiSlA2NGMwa2tpM0Q3b1d5RHZTbjlmWS01cG5lUHpWeXBocW9mWXFoUDVOdWlkN1hNLWEwYmlSN1RuNFBtZkxHT24ybjFHNkJMNzdSeDhiSlkwbWVxUHNWTEZXbDQxcW0xc0JGX1ZuNVJRVkw2dS1lTTFP?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "foundation-cigar-company-announces-2026-release-of-tabernacle-knight-commander"
+    },
+    {
       "published_at": "2026-12-03T10:11:48+00:00",
       "updated_at": "2026-12-03T10:11:48+00:00",
       "title": "The Story Behind Gis Cigar",
@@ -462,61 +554,6 @@
       "id": "la-galera-year-of-the-goat-limited-edition-2027-coming-next-month"
     },
     {
-      "published_at": "2026-12-02T17:26:21+00:00",
-      "updated_at": "2026-12-02T17:26:21+00:00",
-      "title": "Foundation Shipping The Tabernacle Knight Commander 2026 This Week",
-      "summary": "This marks the fourth consecutive year the limited edition perfecto has been released. According to the company, 100 percent of the net proceeds from the sales of the Tabernacle Knight Commander are donated to the Royal Ethiopian Trust, a nonprofit that works to preserve, spread awareness of, and strengthen Ethiopian culture and unity. The post Foundation Shipping The Tabernacle Knight Commander 2026 This Week appeared first on halfwheel",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Bekräftad av flera källor",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://halfwheel.com/foundation-shipping-the-tabernacle-knight-commander-2026-this-week/491503/"
-        },
-        {
-          "name": "Cigar Journal",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdk5MY3NwbzV4QklkOHBIeVRvQ0ZSWFE1ZkdJbGRIdHJPbDNzZGlmemRocS1lTFo5cURiSlA2NGMwa2tpM0Q3b1d5RHZTbjlmWS01cG5lUHpWeXBocW9mWXFoUDVOdWlkN1hNLWEwYmlSN1RuNFBtZkxHT24ybjFHNkJMNzdSeDhiSlkwbWVxUHNWTEZXbDQxcW0xc0JGX1ZuNVJRVkw2dS1lTTFP?oc=5"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://halfwheel.com/foundation-shipping-the-tabernacle-knight-commander-2026-this-week/491503/"
-      },
-      "confirmed_by": [
-        {
-          "name": "Cigar Journal",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdk5MY3NwbzV4QklkOHBIeVRvQ0ZSWFE1ZkdJbGRIdHJPbDNzZGlmemRocS1lTFo5cURiSlA2NGMwa2tpM0Q3b1d5RHZTbjlmWS01cG5lUHpWeXBocW9mWXFoUDVOdWlkN1hNLWEwYmlSN1RuNFBtZkxHT24ybjFHNkJMNzdSeDhiSlkwbWVxUHNWTEZXbDQxcW0xc0JGX1ZuNVJRVkw2dS1lTTFP?oc=5"
-        }
-      ],
-      "id": "foundation-shipping-the-tabernacle-knight-commander-2026-this-week"
-    },
-    {
-      "published_at": "2026-12-02T16:07:08+00:00",
-      "updated_at": "2026-12-02T16:07:08+00:00",
-      "title": "Ted Jackson, Ted’s Cigars Founder, 1955-2026",
-      "summary": "loved the outdoors and a good story. A celebration of life will take place this Friday at the Ted's Cigar office in Louisville. The post Ted Jackson, Ted’s Cigars Founder, 1955-2026 appeared first on halfwheel",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://halfwheel.com/ted-jackson-teds-cigars-founder-1955-2026/491496/"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://halfwheel.com/ted-jackson-teds-cigars-founder-1955-2026/491496/"
-      },
-      "confirmed_by": [],
-      "id": "ted-jackson-ted-s-cigars-founder-1955-2026"
-    },
-    {
       "published_at": "2026-12-02T09:30:55+00:00",
       "updated_at": "2026-12-02T09:30:55+00:00",
       "title": "Kelner Cigars Announces Limited Edition “Kelner Le 81” to Celebrate Hendrik Kelner’s 81st Birthday",
@@ -538,29 +575,6 @@
       },
       "confirmed_by": [],
       "id": "kelner-cigars-announces-limited-edition-kelner-le-81-to-celebrate-hendrik-kelner-s-81st-bi"
-    },
-    {
-      "published_at": "2026-12-01T21:56:20+00:00",
-      "updated_at": "2026-12-01T21:56:20+00:00",
-      "title": "Supreme Leaf Worldwide Begins Shipping",
-      "summary": "Läs hela artikeln hos halfwheel (originalspråk, se länk).",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hX2dKVGtLMDNqNXRaVXVPM2pVUnlhaGZJRkFra0NmdFBaS1NaTkxHcnYzWEFzZEljdUF4T3JTMnFwaTJYVWdHd1FKYmYwQkpFTngtbzFGSjdlTktEamxaWkpjdlJEV0pLaDl5WTNkbm9ERVVPNlZN?oc=5"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hX2dKVGtLMDNqNXRaVXVPM2pVUnlhaGZJRkFra0NmdFBaS1NaTkxHcnYzWEFzZEljdUF4T3JTMnFwaTJYVWdHd1FKYmYwQkpFTngtbzFGSjdlTktEamxaWkpjdlJEV0pLaDl5WTNkbm9ERVVPNlZN?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "supreme-leaf-worldwide-begins-shipping"
     },
     {
       "published_at": "2026-11-30T16:30:58+00:00",
@@ -586,10 +600,10 @@
       "id": "costa-rican-cigar-festival-concludes-successful-inaugural-edition"
     },
     {
-      "published_at": "2026-11-29T21:16:33+00:00",
-      "updated_at": "2026-11-29T21:16:33+00:00",
-      "title": "Alec Bradley Fine & Rare AVR-13 Showing Up at Stores | Cigar News",
-      "summary": "Läs hela artikeln hos Cigar Coop (originalspråk, se länk).",
+      "published_at": "2026-11-30T14:10:11+00:00",
+      "updated_at": "2026-11-30T14:10:11+00:00",
+      "title": "My Father Blue Toro Gordo",
+      "summary": "Läs hela artikeln hos halfwheel (originalspråk, se länk).",
       "category": [
         "Nyheter"
       ],
@@ -597,16 +611,16 @@
       "image": "",
       "sources": [
         {
-          "name": "Cigar Coop",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ2lFdUZocExyLVNEZTQyc0RieUZsTzdGU0w4SXg0V202cEp6cTVfc2JSSkZXNmJVT0VYVHVkTDZvUktkbno1cXF3VmRKY2E5Qk1Zcy1BazllUlhoTlNUTUpGX3NyY3ZEZXRCVnZkdlVzZTM2b29YanJLRWRvSVBOQ1FKUW9vSXV0ZjNKbUpudHdaLW5pczFta284UTBUUQ?oc=5"
+          "name": "halfwheel",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sdmttU0hqcUdYTDZJV3hsUmsyX2lILWZLNkE0LTVab3RScHNmb2VDMW9nZEd6aHltZ3NhTjB1SURtRGliMVlDZVJsNkxycG1nVUx5bloxbGtSY1lmdmVUTXd3YTJRSkt2?oc=5"
         }
       ],
       "main_source": {
-        "name": "Cigar Coop",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ2lFdUZocExyLVNEZTQyc0RieUZsTzdGU0w4SXg0V202cEp6cTVfc2JSSkZXNmJVT0VYVHVkTDZvUktkbno1cXF3VmRKY2E5Qk1Zcy1BazllUlhoTlNUTUpGX3NyY3ZEZXRCVnZkdlVzZTM2b29YanJLRWRvSVBOQ1FKUW9vSXV0ZjNKbUpudHdaLW5pczFta284UTBUUQ?oc=5"
+        "name": "halfwheel",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sdmttU0hqcUdYTDZJV3hsUmsyX2lILWZLNkE0LTVab3RScHNmb2VDMW9nZEd6aHltZ3NhTjB1SURtRGliMVlDZVJsNkxycG1nVUx5bloxbGtSY1lmdmVUTXd3YTJRSkt2?oc=5"
       },
       "confirmed_by": [],
-      "id": "alec-bradley-fine-rare-avr-13-showing-up-at-stores-cigar-news"
+      "id": "my-father-blue-toro-gordo"
     },
     {
       "published_at": "2026-11-29T17:51:33+00:00",
