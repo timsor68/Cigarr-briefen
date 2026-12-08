@@ -1,6 +1,130 @@
 {
-  "updated_at": "2026-12-08T05:40:10.568033+00:00",
+  "updated_at": "2026-12-08T22:21:09.398212+00:00",
   "items": [
+    {
+      "published_at": "2026-12-08T22:00:25+00:00",
+      "updated_at": "2026-12-08T22:00:25+00:00",
+      "title": "Wildfire Cigar Co. Shipping Haylcon This Week",
+      "summary": "The new cigar is the sixth addition to the company's Camp Counselor Enrollment Program, which is made up of one-and-done limited edition blends released on a regular basis. Haylcon refers to a calm or peaceful period of time in the past and was also the name of a queen in Greek mythology. Shipping Haylcon This Week appeared first on halfwheel",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "halfwheel",
+          "url": "https://halfwheel.com/wildfire-cigar-co-shipping-haylcon-this-week/491872/"
+        }
+      ],
+      "main_source": {
+        "name": "halfwheel",
+        "url": "https://halfwheel.com/wildfire-cigar-co-shipping-haylcon-this-week/491872/"
+      },
+      "confirmed_by": [],
+      "id": "wildfire-cigar-co-shipping-haylcon-this-week"
+    },
+    {
+      "published_at": "2026-12-08T20:00:13+00:00",
+      "updated_at": "2026-12-08T20:00:13+00:00",
+      "title": "European Union Tobacco Tax Hike Finalized for 2032, Seven Countries Will Increase Cigar Taxes",
+      "summary": "The new minimum tax increase is more than 500 percent higher than the current rate, though that is about a half of what was proposed last year. Unfortunately, Germany and Spain, two of the largest sellers of handmade cigars, will have to increase their cigar taxes by 2032. The post European Union Tobacco Tax Hike Finalized for 2032, Seven Countries Will Increase Cigar Taxes appeared first on halfwheel",
+      "category": [
+        "Reglering"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "halfwheel",
+          "url": "https://halfwheel.com/european-union-tobacco-tax-hike-finalized-for-2032-seven-countries-will-increase-cigar-taxes/491871/"
+        }
+      ],
+      "main_source": {
+        "name": "halfwheel",
+        "url": "https://halfwheel.com/european-union-tobacco-tax-hike-finalized-for-2032-seven-countries-will-increase-cigar-taxes/491871/"
+      },
+      "confirmed_by": [],
+      "id": "european-union-tobacco-tax-hike-finalized-for-2032-seven-countries-will-increase-cigar-tax"
+    },
+    {
+      "published_at": "2026-12-08T18:55:33+00:00",
+      "updated_at": "2026-12-08T18:55:33+00:00",
+      "title": "Altadis U.S.A. Relaunches Value-Based Troya Line",
+      "summary": "The revamped line is offered in three blends, with individual cigars priced under $4 a piece. The first shipments have just begun arriving at retailers. Relaunches Value-Based Troya Line appeared first on halfwheel",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Bekräftad av flera källor",
+      "image": "",
+      "sources": [
+        {
+          "name": "halfwheel",
+          "url": "https://halfwheel.com/altadis-u-s-a-relaunches-value-based-troya-line/491852/"
+        },
+        {
+          "name": "Cigar Coop",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TZUIwZmlSZ1NlV3JuQk1GM3AyZzlIWHRYRjIyWjF3eTI0bW1ZX1dDVGliLUZZSDhpczJSX2xEdVJyTmFCZnJLZ01yNFdYb2dzbVF2VVVYeV9pZVRBWmlnY2hRUTV3WmF0NGhsM0lWbUJfTnRQMEhxbXk3QTBiSk0?oc=5"
+        }
+      ],
+      "main_source": {
+        "name": "halfwheel",
+        "url": "https://halfwheel.com/altadis-u-s-a-relaunches-value-based-troya-line/491852/"
+      },
+      "confirmed_by": [
+        {
+          "name": "Cigar Coop",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TZUIwZmlSZ1NlV3JuQk1GM3AyZzlIWHRYRjIyWjF3eTI0bW1ZX1dDVGliLUZZSDhpczJSX2xEdVJyTmFCZnJLZ01yNFdYb2dzbVF2VVVYeV9pZVRBWmlnY2hRUTV3WmF0NGhsM0lWbUJfTnRQMEhxbXk3QTBiSk0?oc=5"
+        }
+      ],
+      "id": "altadis-u-s-a-relaunches-value-based-troya-line"
+    },
+    {
+      "published_at": "2026-12-08T16:33:52+00:00",
+      "updated_at": "2026-12-08T16:33:52+00:00",
+      "title": "José Castelar Cairo, Cueto, dies at 82 in Cuba",
+      "summary": "The cigar world lost one of its most iconic cigar rollers in Cuba",
+      "category": [
+        "Kuba"
+      ],
+      "status": "Trovärdig källa",
+      "image": "https://media.cigarjournal.com/PHOTO-2026-12-08-08-43-04.jpg",
+      "sources": [
+        {
+          "name": "Cigar Journal",
+          "url": "https://www.cigarjournal.com/jose-castelar-cairo-cueto-dies-at-82-in-cuba/"
+        }
+      ],
+      "main_source": {
+        "name": "Cigar Journal",
+        "url": "https://www.cigarjournal.com/jose-castelar-cairo-cueto-dies-at-82-in-cuba/"
+      },
+      "confirmed_by": [],
+      "id": "jos-castelar-cairo-cueto-dies-at-82-in-cuba"
+    },
+    {
+      "published_at": "2026-12-08T15:27:26+00:00",
+      "updated_at": "2026-12-08T15:27:26+00:00",
+      "title": "Supreme Court Declines to Hear Partagás Cigarette Factory/Imperial Case",
+      "summary": "In 2020, a family sued Habanos S.A., Imperial and three ad agencies over social media posts that contained images of an old cigarette factory that was seized during the Cuban Revolution. While others have gotten successful Article III rulings from SCOTUS, the high court has declined to take up this cigar-related case. The post Supreme Court Declines to Hear Partagás Cigarette Factory/Imperial Case appeared first on halfwheel",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "halfwheel",
+          "url": "https://halfwheel.com/supreme-court-declines-to-hear-partagas-cigarette-factory-imperial-case/491835/"
+        }
+      ],
+      "main_source": {
+        "name": "halfwheel",
+        "url": "https://halfwheel.com/supreme-court-declines-to-hear-partagas-cigarette-factory-imperial-case/491835/"
+      },
+      "confirmed_by": [],
+      "id": "supreme-court-declines-to-hear-partag-s-cigarette-factory-imperial-case"
+    },
     {
       "published_at": "2026-12-08T00:51:46+00:00",
       "updated_at": "2026-12-08T00:51:46+00:00",
@@ -186,29 +310,6 @@
       "id": "bolivar-aniversario-cigar-review"
     },
     {
-      "published_at": "2026-12-06T19:18:25+00:00",
-      "updated_at": "2026-12-06T19:18:25+00:00",
-      "title": "Rocky Patel America’s 250th",
-      "summary": "The Rocky Patel America's 250 was announced on July 4. While it's one of the most recent 250th releases, the cigars were rolled in early 2025. The post Rocky Patel America’s 250th appeared first on halfwheel",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://halfwheel.com/rocky-patel-americas-250th/491729/"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://halfwheel.com/rocky-patel-americas-250th/491729/"
-      },
-      "confirmed_by": [],
-      "id": "rocky-patel-america-s-250th"
-    },
-    {
       "published_at": "2026-12-06T17:36:38+00:00",
       "updated_at": "2026-12-06T17:36:38+00:00",
       "title": "Los Santos Foundation Holds Inaugural Gala in Florida | Cigar News",
@@ -230,29 +331,6 @@
       },
       "confirmed_by": [],
       "id": "los-santos-foundation-holds-inaugural-gala-in-florida-cigar-news"
-    },
-    {
-      "published_at": "2026-12-05T18:28:01+00:00",
-      "updated_at": "2026-12-05T18:28:01+00:00",
-      "title": "The American Perfecto",
-      "summary": "This is the second time that J.C. Newman has partnered with Jason LeGear of Milwaukee Humidor Co. to produce an exclusive humidor.",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://halfwheel.com/the-american-perfecto/491671/"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://halfwheel.com/the-american-perfecto/491671/"
-      },
-      "confirmed_by": [],
-      "id": "the-american-perfecto"
     },
     {
       "published_at": "2026-12-05T13:06:38+00:00",
@@ -278,10 +356,10 @@
       "id": "cigar-industry-report-edition-718-12-5-26"
     },
     {
-      "published_at": "2026-12-04T16:54:17+00:00",
-      "updated_at": "2026-12-04T16:54:17+00:00",
+      "published_at": "2026-12-04T17:07:51+00:00",
+      "updated_at": "2026-12-04T17:07:51+00:00",
       "title": "Boveda Humidor 50-Count",
-      "summary": "After discontinuing its acrylic humidors, Boveda introduced its take on a traditional wooden humidor. Just last month, the company expanded the line by adding an even larger version. The post Boveda Humidor 50-Count appeared first on halfwheel",
+      "summary": "Läs hela artikeln hos halfwheel (originalspråk, se länk).",
       "category": [
         "Nyheter"
       ],
@@ -290,12 +368,12 @@
       "sources": [
         {
           "name": "halfwheel",
-          "url": "https://halfwheel.com/boveda-humidor-50-count/491592/"
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XUlJXYlBpdWYySDhOS1R6SEhMZG1ZMjltVFdQMzhLdXFnLXhSempnMlU5Yl9NOE9MQjdrRDlWTWpEclM1dUZFWTBkMWRlNG1EY3BvMFJrR1UzUVYzZ1hqZlFYaw?oc=5"
         }
       ],
       "main_source": {
         "name": "halfwheel",
-        "url": "https://halfwheel.com/boveda-humidor-50-count/491592/"
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XUlJXYlBpdWYySDhOS1R6SEhMZG1ZMjltVFdQMzhLdXFnLXhSempnMlU5Yl9NOE9MQjdrRDlWTWpEclM1dUZFWTBkMWRlNG1EY3BvMFJrR1UzUVYzZ1hqZlFYaw?oc=5"
       },
       "confirmed_by": [],
       "id": "boveda-humidor-50-count"
@@ -414,29 +492,6 @@
       },
       "confirmed_by": [],
       "id": "premium-cigar-imports-holding-steady-through-third-quarter"
-    },
-    {
-      "published_at": "2026-12-03T19:09:07+00:00",
-      "updated_at": "2026-12-03T19:09:07+00:00",
-      "title": "Rojas Street Tacos Mictlán",
-      "summary": "Six years ago, Rojas Cigars launched the Street Tacos series, named after a popular food served out of street carts throughout Mexico and the U.S.... The post Rojas Street Tacos Mictlán appeared first on halfwheel",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://halfwheel.com/rojas-street-tacos-mictlan/491227/"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://halfwheel.com/rojas-street-tacos-mictlan/491227/"
-      },
-      "confirmed_by": [],
-      "id": "rojas-street-tacos-mictl-n"
     },
     {
       "published_at": "2026-12-03T15:51:30+00:00",
@@ -644,29 +699,6 @@
       },
       "confirmed_by": [],
       "id": "costa-rican-cigar-festival-concludes-successful-inaugural-edition"
-    },
-    {
-      "published_at": "2026-11-30T14:10:11+00:00",
-      "updated_at": "2026-11-30T14:10:11+00:00",
-      "title": "My Father Blue Toro Gordo",
-      "summary": "Läs hela artikeln hos halfwheel (originalspråk, se länk).",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sdmttU0hqcUdYTDZJV3hsUmsyX2lILWZLNkE0LTVab3RScHNmb2VDMW9nZEd6aHltZ3NhTjB1SURtRGliMVlDZVJsNkxycG1nVUx5bloxbGtSY1lmdmVUTXd3YTJRSkt2?oc=5"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sdmttU0hqcUdYTDZJV3hsUmsyX2lILWZLNkE0LTVab3RScHNmb2VDMW9nZEd6aHltZ3NhTjB1SURtRGliMVlDZVJsNkxycG1nVUx5bloxbGtSY1lmdmVUTXd3YTJRSkt2?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "my-father-blue-toro-gordo"
     },
     {
       "published_at": "2026-11-29T17:51:33+00:00",
