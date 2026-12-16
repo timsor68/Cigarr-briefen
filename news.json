@@ -1,6 +1,138 @@
 {
-  "updated_at": "2026-12-14T22:28:09.829354+00:00",
+  "updated_at": "2026-12-16T01:06:10.337063+00:00",
   "items": [
+    {
+      "published_at": "2026-12-15T23:35:31+00:00",
+      "updated_at": "2026-12-15T23:35:31+00:00",
+      "title": "JRE Tobacco Co. Releases Aladino NJPCA",
+      "summary": "The cigars were rolled in 2021 and will be available exclusively in New Jersey. It's the first of a series of releases for the organization, with three more slated for 2027. Releases Aladino NJPCA appeared first on halfwheel",
+      "category": [
+        "Nya utgåvor"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "halfwheel",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hcVVQRlJwLXF4bXR2WE1vMUpXbEZmQ1FtczZ6QS1QclFZclBjMnZtRk5ScGNDOENqOVJzS3g5bGVGV0VCcG5JSzVoSTkxLXUwOHg5QjlUdnNXS2RSNXQ5VXVLdkVhbk11SGR6NzNHSmZ2ZnAxbnc?oc=5"
+        }
+      ],
+      "main_source": {
+        "name": "halfwheel",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hcVVQRlJwLXF4bXR2WE1vMUpXbEZmQ1FtczZ6QS1QclFZclBjMnZtRk5ScGNDOENqOVJzS3g5bGVGV0VCcG5JSzVoSTkxLXUwOHg5QjlUdnNXS2RSNXQ5VXVLdkVhbk11SGR6NzNHSmZ2ZnAxbnc?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "jre-tobacco-co-releases-aladino-njpca"
+    },
+    {
+      "published_at": "2026-12-15T20:47:23+00:00",
+      "updated_at": "2026-12-15T20:47:23+00:00",
+      "title": "Quality Importers Celebrating Year of the Goat (Update)",
+      "summary": "Quality Importers is once again celebrating Chinese New Year with new colorways of various items from its cigar accessory portfolio. In a rare move, most of the items have lower prices than last year's Year of the Horse Collection. The post Quality Importers Celebrating Year of the Goat (Update) appeared first on halfwheel",
+      "category": [
+        "Test & betyg"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "halfwheel",
+          "url": "https://halfwheel.com/quality-importers-celebrating-year-of-the-goat/482384/"
+        }
+      ],
+      "main_source": {
+        "name": "halfwheel",
+        "url": "https://halfwheel.com/quality-importers-celebrating-year-of-the-goat/482384/"
+      },
+      "confirmed_by": [],
+      "id": "quality-importers-celebrating-year-of-the-goat-update"
+    },
+    {
+      "published_at": "2026-12-15T19:32:16+00:00",
+      "updated_at": "2026-12-15T19:32:16+00:00",
+      "title": "Miami Cigar & Co. Raising Prices in 2027",
+      "summary": "Price increase season is here. The company says it will only affect select Dominican cigars and that the overall change amounts to barely a 1 percent increase. Raising Prices in 2027 appeared first on halfwheel",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "halfwheel",
+          "url": "https://halfwheel.com/miami-cigar-co-raising-prices-in-2027/492459/"
+        }
+      ],
+      "main_source": {
+        "name": "halfwheel",
+        "url": "https://halfwheel.com/miami-cigar-co-raising-prices-in-2027/492459/"
+      },
+      "confirmed_by": [],
+      "id": "miami-cigar-co-raising-prices-in-2027"
+    },
+    {
+      "published_at": "2026-12-15T15:09:24+00:00",
+      "updated_at": "2026-12-15T15:09:24+00:00",
+      "title": "Curivari Seleccion Privada Lancero Limited Edition 2026",
+      "summary": "Here's an unintentional redux-like review on a Tuesday. The post Curivari Seleccion Privada Lancero Limited Edition 2026 appeared first on halfwheel",
+      "category": [
+        "Nya utgåvor"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "halfwheel",
+          "url": "https://halfwheel.com/curivari-seleccion-privada-lancero-limited-edition-2026/492360/"
+        }
+      ],
+      "main_source": {
+        "name": "halfwheel",
+        "url": "https://halfwheel.com/curivari-seleccion-privada-lancero-limited-edition-2026/492360/"
+      },
+      "confirmed_by": [],
+      "id": "curivari-seleccion-privada-lancero-limited-edition-2026"
+    },
+    {
+      "published_at": "2026-12-15T13:13:23+00:00",
+      "updated_at": "2026-12-15T13:13:23+00:00",
+      "title": "Aganorsa Leaf Fumas Coming in Q1 2027",
+      "summary": "The new Aganorsa Leaf Fumas will allow you to smoke what a single tobacco varietal tastes like at home. This is the same experience that cigar factories use to make blends. The post Aganorsa Leaf Fumas Coming in Q1 2027 appeared first on halfwheel",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Bekräftad av flera källor",
+      "image": "",
+      "sources": [
+        {
+          "name": "halfwheel",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16ZDg4TnZEelBjblJsQVJJSmFVaDEzNDZIdWlFTjBlemhrQ1M4U2UydnJUSWpjU29mWWZQYlNwXzk1UzczdkNZaVloVmlDUGVYblRiTDVyZDE0bUtxNjZkcmtuZG9pTl9MQUwwcEFEQ0tHTHphc3c?oc=5"
+        },
+        {
+          "name": "Cigar Aficionado",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZzdBYzdIdml5SjZyZGJrOGwtOTNxakdaemR5cThqUGpldkxIVHk0cFVJaTdyOGJtWGJoSXhBbEtmZTZkSmc5STBDaXMyNGljVEdRN3FBR1k3UXBhbVlEYWJRclNqdnlCZFBFNHpybVFzQlU5NUU0aTQ0Tm5zNmVGdG9EamplVnBMdVFmOENFZzVBVEE?oc=5"
+        },
+        {
+          "name": "Cigar Coop",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZGtDS3dmbFloaTJoT0FQSzR4dzB5TlkxYXpiZXB3Z0EtWUlZcm1ra3RkZm12cGVZajd0M0lZVlZXaER2VmJ5bVJyc2t6YnF6V25hR1NtS01LV1N0cm54N3A1bDZNa0dHZE1MOC1oSWV1OTFEbFFNRjBvZlBYY2d2RWlQUkJDb1hKVV8tdDVRREt2MkxHeXFFb0pn?oc=5"
+        }
+      ],
+      "main_source": {
+        "name": "halfwheel",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16ZDg4TnZEelBjblJsQVJJSmFVaDEzNDZIdWlFTjBlemhrQ1M4U2UydnJUSWpjU29mWWZQYlNwXzk1UzczdkNZaVloVmlDUGVYblRiTDVyZDE0bUtxNjZkcmtuZG9pTl9MQUwwcEFEQ0tHTHphc3c?oc=5"
+      },
+      "confirmed_by": [
+        {
+          "name": "Cigar Aficionado",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZzdBYzdIdml5SjZyZGJrOGwtOTNxakdaemR5cThqUGpldkxIVHk0cFVJaTdyOGJtWGJoSXhBbEtmZTZkSmc5STBDaXMyNGljVEdRN3FBR1k3UXBhbVlEYWJRclNqdnlCZFBFNHpybVFzQlU5NUU0aTQ0Tm5zNmVGdG9EamplVnBMdVFmOENFZzVBVEE?oc=5"
+        },
+        {
+          "name": "Cigar Coop",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZGtDS3dmbFloaTJoT0FQSzR4dzB5TlkxYXpiZXB3Z0EtWUlZcm1ra3RkZm12cGVZajd0M0lZVlZXaER2VmJ5bVJyc2t6YnF6V25hR1NtS01LV1N0cm54N3A1bDZNa0dHZE1MOC1oSWV1OTFEbFFNRjBvZlBYY2d2RWlQUkJDb1hKVV8tdDVRREt2MkxHeXFFb0pn?oc=5"
+        }
+      ],
+      "id": "aganorsa-leaf-fumas-coming-in-q1-2027"
+    },
     {
       "published_at": "2026-12-14T21:45:49+00:00",
       "updated_at": "2026-12-14T21:45:49+00:00",
@@ -40,6 +172,10 @@
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNkVxWmJ3am80d3VTNVVXdHVyLV9kMmVlZWJ5MEtWSmMwM0ZfRC14WW5CSFdJSjFDZHFqNGFOLWhUMlV3dW1ITW1heGsxdFNtSWVyWENfMDJRbU9pTjA0OGRwbTBKR1BEMmJvUzlaaWhGZjBxT2pHNzFBeHRFYktKeHR1Y1B5TkhlaURFU19qVDFqSzhNdDNHc1YycnBqQ2JDSXZmbDNB?oc=5"
         },
         {
+          "name": "Cigar Journal",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUl81aVN5ZlhxdE5QNkZkRWpiVmY1UFBnWjFWTEtCTDhxY3AyVTkyaG9JRlk1dnlnTC1Ib0RyeE1PX0tIdHFVWXBISXpKZ3BNVFlkRmZmd016WVNVMlNQZXNpNzJwZEx5NU1tQTlKbU5WMkN6VzlfSFZ2R1lQYkswUGV3?oc=5"
+        },
+        {
           "name": "Cigar Coop",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcXJmZTRCLXNmYzJybG9aOEhTUWllN2ZiM25VMFlDSDdqb1BuRUs5NFpMOVp0TEo2YjREeWdqZE1Rako1NzhLUzZ5SHRUdlJUd01yUXRkVXhaRzA1TDJJal9RUWVEOWVUbFoxSDNUUGc3TzlyeEhSTEU1OC1fbkxiUFZ1b1lrVnFqR1lGRDFkQnJ2dng0RzZZ?oc=5"
         }
@@ -49,6 +185,10 @@
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNkVxWmJ3am80d3VTNVVXdHVyLV9kMmVlZWJ5MEtWSmMwM0ZfRC14WW5CSFdJSjFDZHFqNGFOLWhUMlV3dW1ITW1heGsxdFNtSWVyWENfMDJRbU9pTjA0OGRwbTBKR1BEMmJvUzlaaWhGZjBxT2pHNzFBeHRFYktKeHR1Y1B5TkhlaURFU19qVDFqSzhNdDNHc1YycnBqQ2JDSXZmbDNB?oc=5"
       },
       "confirmed_by": [
+        {
+          "name": "Cigar Journal",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUl81aVN5ZlhxdE5QNkZkRWpiVmY1UFBnWjFWTEtCTDhxY3AyVTkyaG9JRlk1dnlnTC1Ib0RyeE1PX0tIdHFVWXBISXpKZ3BNVFlkRmZmd016WVNVMlNQZXNpNzJwZEx5NU1tQTlKbU5WMkN6VzlfSFZ2R1lQYkswUGV3?oc=5"
+        },
         {
           "name": "Cigar Coop",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcXJmZTRCLXNmYzJybG9aOEhTUWllN2ZiM25VMFlDSDdqb1BuRUs5NFpMOVp0TEo2YjREeWdqZE1Rako1NzhLUzZ5SHRUdlJUd01yUXRkVXhaRzA1TDJJal9RUWVEOWVUbFoxSDNUUGc3TzlyeEhSTEU1OC1fbkxiUFZ1b1lrVnFqR1lGRDFkQnJ2dng0RzZZ?oc=5"
@@ -69,12 +209,12 @@
       "sources": [
         {
           "name": "Cigar Aficionado",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUmdFZmQ3eUp2VG5wV0toRmJibHlZWklhaUd3b2RWandxb2NyT0dveHhQUzUwSDVpSXl6QUlqTmtkRHBfNWR0V1RKcl91SUFWME5Cc3A3VnhKNF9Xckx0VmlicTlzWDczeEE2Y2pFazc1N0lnZWg4WnVJXzFNYW9ndmJUdFhzdWVRWmg5NzNtbUpDWW8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaURSU09QaFItZTl2Vm9NaTNuSzRjakM1a1RLMDN4TzlzUVBKMERzNHBvWVNHODNZdWs4QzRGNS1VTU56aEpQQWY5c1MycTV0NlZLQ09nM1F2RWtuaHpZU2g3SVBjUmFiSEgxZWxUQ281R0hiV1Z5amdzUU9faWNtSXMyTG0weHRnUkZpYlFDNU9YQzJ1RlRSQ0ZlbDdReDZ5?oc=5"
         }
       ],
       "main_source": {
         "name": "Cigar Aficionado",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUmdFZmQ3eUp2VG5wV0toRmJibHlZWklhaUd3b2RWandxb2NyT0dveHhQUzUwSDVpSXl6QUlqTmtkRHBfNWR0V1RKcl91SUFWME5Cc3A3VnhKNF9Xckx0VmlicTlzWDczeEE2Y2pFazc1N0lnZWg4WnVJXzFNYW9ndmJUdFhzdWVRWmg5NzNtbUpDWW8?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaURSU09QaFItZTl2Vm9NaTNuSzRjakM1a1RLMDN4TzlzUVBKMERzNHBvWVNHODNZdWs4QzRGNS1VTU56aEpQQWY5c1MycTV0NlZLQ09nM1F2RWtuaHpZU2g3SVBjUmFiSEgxZWxUQ281R0hiV1Z5amdzUU9faWNtSXMyTG0weHRnUkZpYlFDNU9YQzJ1RlRSQ0ZlbDdReDZ5?oc=5"
       },
       "confirmed_by": [],
       "id": "warped-cigars-now-distributing-el-titan-de-bronze"
@@ -101,29 +241,6 @@
       },
       "confirmed_by": [],
       "id": "supreme-leaf-criollo-2018-coming-next-month"
-    },
-    {
-      "published_at": "2026-12-14T19:05:19+00:00",
-      "updated_at": "2026-12-14T19:05:19+00:00",
-      "title": "New Supreme Leaf Offshoot, Fumas From Aganorsa Leaf",
-      "summary": "Läs hela artikeln hos Cigar Aficionado (originalspråk, se länk).",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "Cigar Aficionado",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdWlXQXR1Z1pQcmthamlHN3FOOXFuczZfNFp4WjVEMnNYalVMdUdBTGlyZWZKV0FLQmNWcjNoUmM3RXg0R19zTWdnOERtZkVqeHhzSnhxRzZ1eHBNYnZTakxXemlzUXltQ2d6cHJWbmR5RGVqOHVYX05HWU9pOE1NRk5iUkh2UjBobkFTSzFGVlRBRXJ0?oc=5"
-        }
-      ],
-      "main_source": {
-        "name": "Cigar Aficionado",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdWlXQXR1Z1pQcmthamlHN3FOOXFuczZfNFp4WjVEMnNYalVMdUdBTGlyZWZKV0FLQmNWcjNoUmM3RXg0R19zTWdnOERtZkVqeHhzSnhxRzZ1eHBNYnZTakxXemlzUXltQ2d6cHJWbmR5RGVqOHVYX05HWU9pOE1NRk5iUkh2UjBobkFTSzFGVlRBRXJ0?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "new-supreme-leaf-offshoot-fumas-from-aganorsa-leaf"
     },
     {
       "published_at": "2026-12-14T12:05:04+00:00",
@@ -172,52 +289,6 @@
       "id": "cigar-sector-avoids-major-tax-hike-in-revised-tobacco-excise-directive"
     },
     {
-      "published_at": "2026-12-13T17:36:05+00:00",
-      "updated_at": "2026-12-13T17:36:05+00:00",
-      "title": "Perez-Carrillo Pledge Purple Robusto",
-      "summary": "This is the second vitola in Casa Carrillo's Pledge Purple line. The Connecticut-grown, Havana-seed wrapper from Dunn & Foster is nearly a decade old. The post Perez-Carrillo Pledge Purple Robusto appeared first on halfwheel",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://halfwheel.com/perez-carrillo-pledge-purple-robusto/492214/"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://halfwheel.com/perez-carrillo-pledge-purple-robusto/492214/"
-      },
-      "confirmed_by": [],
-      "id": "perez-carrillo-pledge-purple-robusto"
-    },
-    {
-      "published_at": "2026-12-12T22:43:33+00:00",
-      "updated_at": "2026-12-12T22:43:33+00:00",
-      "title": "Villiger TAA Exclusive 2026",
-      "summary": "After releasing five cigars in five years from five different factories for the Tobacconists' Association of America's Exclusive Series Program, Villiger took a year off and returned in 2026. This time, the cigar was produced at its factory in Nicaragua. The post Villiger TAA Exclusive 2026 appeared first on halfwheel",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://halfwheel.com/villiger-taa-exclusive-2026/492038/"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://halfwheel.com/villiger-taa-exclusive-2026/492038/"
-      },
-      "confirmed_by": [],
-      "id": "villiger-taa-exclusive-2026"
-    },
-    {
       "published_at": "2026-12-12T18:47:10+00:00",
       "updated_at": "2026-12-12T18:47:10+00:00",
       "title": "Cigar Industry Report: Edition 719 (12/12/26)",
@@ -241,10 +312,10 @@
       "id": "cigar-industry-report-edition-719-12-12-26"
     },
     {
-      "published_at": "2026-12-12T18:30:45+00:00",
-      "updated_at": "2026-12-12T18:30:45+00:00",
-      "title": "Eric Piras, Founder of Cigraal, Passes",
-      "summary": "From his time at Pacific Cigar Co. in the 1990s to as recently as last week, Eric Piras played a major role in the development of the Asian cigar market. The post Eric Piras, Founder of Cigraal, Passes appeared first on halfwheel",
+      "published_at": "2026-12-12T08:38:10+00:00",
+      "updated_at": "2026-12-12T08:38:10+00:00",
+      "title": "Asian Cigar Market Pioneer Eric Piras Passes Away",
+      "summary": "Less than a week after his Cigraal team welcomed delegates from across the world to PCA Connect Asia in Hong Kong, Eric Piras has peacefully passed away in Phnom Penh, Cambodia where his second Bertie Cigar lounge is located",
       "category": [
         "Nyheter"
       ],
@@ -252,10 +323,6 @@
       "image": "",
       "sources": [
         {
-          "name": "halfwheel",
-          "url": "https://halfwheel.com/eric-piras-founder-of-cigraal-passes/492194/"
-        },
-        {
           "name": "Cigar Journal",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaUlhMjN5QVNXdUM2S2dHVWN1cDRONEM3a1kxY2hYdkljYlljYlFxcVpLZm1hSlZIaHBqWDdyTEhxTXNxdlpjSkFTa01fQjZERDNHNldSWjQ4WWV5WDExSE50clRJcElGbHhjWFE3TmtJa0E4Zkc3MHNDNGpXcWN6YUJPZXpJQQ?oc=5"
         },
@@ -265,89 +332,16 @@
         }
       ],
       "main_source": {
-        "name": "halfwheel",
-        "url": "https://halfwheel.com/eric-piras-founder-of-cigraal-passes/492194/"
+        "name": "Cigar Journal",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaUlhMjN5QVNXdUM2S2dHVWN1cDRONEM3a1kxY2hYdkljYlljYlFxcVpLZm1hSlZIaHBqWDdyTEhxTXNxdlpjSkFTa01fQjZERDNHNldSWjQ4WWV5WDExSE50clRJcElGbHhjWFE3TmtJa0E4Zkc3MHNDNGpXcWN6YUJPZXpJQQ?oc=5"
       },
       "confirmed_by": [
         {
-          "name": "Cigar Journal",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaUlhMjN5QVNXdUM2S2dHVWN1cDRONEM3a1kxY2hYdkljYlljYlFxcVpLZm1hSlZIaHBqWDdyTEhxTXNxdlpjSkFTa01fQjZERDNHNldSWjQ4WWV5WDExSE50clRJcElGbHhjWFE3TmtJa0E4Zkc3MHNDNGpXcWN6YUJPZXpJQQ?oc=5"
-        },
-        {
           "name": "Cigar Coop",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51VHp3aEVlUHFSc2oxQVVUdGdEWW54ZWNlcHFQSXpSWGFrOXRfMFhuallzV0l1T1ZVZWV1SGFnSVNJeU1CU1dBWUdreHNwanFYLWJ6WkUxM2xiRUN2ZGZPRnN0cG9oTXpXNktaQWVCNFRacjEtODllTw?oc=5"
         }
       ],
-      "id": "eric-piras-founder-of-cigraal-passes"
-    },
-    {
-      "published_at": "2026-12-12T17:00:59+00:00",
-      "updated_at": "2026-12-12T17:00:59+00:00",
-      "title": "Sinistro’s Mr. Black Gold Heads to Retailers",
-      "summary": "The cigars sport incredibly dark, Pennsylvania broadleaf wrappers, a varietal called M32 grown by Amish farmers. It's a flavorful and potent line that also packs ligero from two countries into the filler. Black Gold Heads to Retailers appeared first on halfwheel",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://halfwheel.com/sinistros-mr-black-gold-heads-to-retailers/492157/"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://halfwheel.com/sinistros-mr-black-gold-heads-to-retailers/492157/"
-      },
-      "confirmed_by": [],
-      "id": "sinistro-s-mr-black-gold-heads-to-retailers"
-    },
-    {
-      "published_at": "2026-12-12T15:00:16+00:00",
-      "updated_at": "2026-12-12T15:00:16+00:00",
-      "title": "The OpusX Society Launching Ron La Sociedad",
-      "summary": "The new rum line is a Dominican-made blend that has been aged for a minimum of six years. It comes in a ceramic bottle that bears the iconic red OpusX logo, and was blended by Manny Iriarte, his father Santos, and J & J Spirits. The post The OpusX Society Launching Ron La Sociedad appeared first on halfwheel",
-      "category": [
-        "Nya utgåvor"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://halfwheel.com/the-opusx-society-launching-ron-la-sociedad/492154/"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://halfwheel.com/the-opusx-society-launching-ron-la-sociedad/492154/"
-      },
-      "confirmed_by": [],
-      "id": "the-opusx-society-launching-ron-la-sociedad"
-    },
-    {
-      "published_at": "2026-12-12T13:00:39+00:00",
-      "updated_at": "2026-12-12T13:00:39+00:00",
-      "title": "Scrim by HutcH Studio Releases New Fossil Walrus Ivory Tusk Collection",
-      "summary": "Rick Hutchings says that outside of gems and precious metals, this is the most exclusive material he can use for his cutters. While he's worked with walrus ivory before, a new supplier has delivered a new level of quality options. The post Scrim by HutcH Studio Releases New Fossil Walrus Ivory Tusk Collection appeared first on halfwheel",
-      "category": [
-        "Nya utgåvor"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://halfwheel.com/scrim-by-hutch-studio-releases-new-fossil-walrus-ivory-tusk-collection/492173/"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://halfwheel.com/scrim-by-hutch-studio-releases-new-fossil-walrus-ivory-tusk-collection/492173/"
-      },
-      "confirmed_by": [],
-      "id": "scrim-by-hutch-studio-releases-new-fossil-walrus-ivory-tusk-collection"
+      "id": "asian-cigar-market-pioneer-eric-piras-passes-away"
     },
     {
       "published_at": "2026-12-11T21:34:39+00:00",
@@ -380,29 +374,6 @@
         }
       ],
       "id": "three-new-humidor-supreme-cabinet-humidors-ship"
-    },
-    {
-      "published_at": "2026-12-11T19:57:13+00:00",
-      "updated_at": "2026-12-11T19:57:13+00:00",
-      "title": "Fratello Cigars Joins Christmas Celebration Event at the United States Embassy in the Dominican Republic | Cigar News",
-      "summary": "Läs hela artikeln hos Cigar Coop (originalspråk, se länk).",
-      "category": [
-        "Dominikanska republiken"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "Cigar Coop",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaFFtY2RzaVpQcDRaOEtKMzZkYjBnOEhEQVZ5S092cHNXLTlZMF9VeWhZbGlFZUdNWlV4SkpjSG5DVUdJcTkwTkFyRkV5RGlCdkhMdWZMMEVLdXB1bnF1MmNQVUQwQkdFNzh3UXcxXzFCVXhXR19hWHJab0tXN3hpVVBjakVfY2VfQ1V2a2tuYnp1eFJHeGtxQ2pfeFJiYm1qQlJTSWdaVGk0elIyZEZrUWxnN0ptazBhbXVSMktPMW0teDE4Q0t4Y19CQ0kwenlVVUlpWW5BR2ZCM0Q0TTBJTlVGN0FJZw?oc=5"
-        }
-      ],
-      "main_source": {
-        "name": "Cigar Coop",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaFFtY2RzaVpQcDRaOEtKMzZkYjBnOEhEQVZ5S092cHNXLTlZMF9VeWhZbGlFZUdNWlV4SkpjSG5DVUdJcTkwTkFyRkV5RGlCdkhMdWZMMEVLdXB1bnF1MmNQVUQwQkdFNzh3UXcxXzFCVXhXR19hWHJab0tXN3hpVVBjakVfY2VfQ1V2a2tuYnp1eFJHeGtxQ2pfeFJiYm1qQlJTSWdaVGk0elIyZEZrUWxnN0ptazBhbXVSMktPMW0teDE4Q0t4Y19CQ0kwenlVVUlpWW5BR2ZCM0Q0TTBJTlVGN0FJZw?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "fratello-cigars-joins-christmas-celebration-event-at-the-united-states-embassy-in-the-domi"
     },
     {
       "published_at": "2026-12-11T09:27:59+00:00",
@@ -526,12 +497,12 @@
       "sources": [
         {
           "name": "Cigar Aficionado",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdVZtVFVuZzYwYmVtb3l5Rlg3UGcteTJUTC0yT0tiZ2ZlbXZsb08tZkpjbS1qRjlQV0FPYnpXZE90YW1mOF9vSm1rUzAtdWFFVEJoT082UGMyR2p2VU9FcmRFNmptbW14R1hJdmhMWDBwLXota0lrdzlRX2d3VDNxblVJMkxrc1E0MEJPcGFXNmRvd3lGSzdn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbU1SU1N2c2Y1d3FkQkVxUEpVV2htRV8zWF9kTnM1NEg0ZkJPalYzMi11cV9mNXVFQ29GMDZyT1V1UlVlZFgyTWxQd2VhN1ZRcmxUSEZWaDdxSWFVa2Q4cUtNR0FkRUNrb0RISnA3MHVYRW5nZ096NTl4T1BzcGxQZkQ0eDlheHJPX3c?oc=5"
         }
       ],
       "main_source": {
         "name": "Cigar Aficionado",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdVZtVFVuZzYwYmVtb3l5Rlg3UGcteTJUTC0yT0tiZ2ZlbXZsb08tZkpjbS1qRjlQV0FPYnpXZE90YW1mOF9vSm1rUzAtdWFFVEJoT082UGMyR2p2VU9FcmRFNmptbW14R1hJdmhMWDBwLXota0lrdzlRX2d3VDNxblVJMkxrc1E0MEJPcGFXNmRvd3lGSzdn?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbU1SU1N2c2Y1d3FkQkVxUEpVV2htRV8zWF9kTnM1NEg0ZkJPalYzMi11cV9mNXVFQ29GMDZyT1V1UlVlZFgyTWxQd2VhN1ZRcmxUSEZWaDdxSWFVa2Q4cUtNR0FkRUNrb0RISnA3MHVYRW5nZ096NTl4T1BzcGxQZkQ0eDlheHJPX3c?oc=5"
       },
       "confirmed_by": [],
       "id": "cigar-aficionado-s-2026-holiday-gift-guide"
@@ -558,6 +529,29 @@
       },
       "confirmed_by": [],
       "id": "artista-taishan-gets-launch-in-hong-kong-cigar-news"
+    },
+    {
+      "published_at": "2026-12-09T21:31:35+00:00",
+      "updated_at": "2026-12-09T21:31:35+00:00",
+      "title": "Lost & Found 15 Minutes of Fame Gets Three New Vitolas",
+      "summary": "Läs hela artikeln hos halfwheel (originalspråk, se länk).",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "halfwheel",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRnliTTNpR0lid2t0V2pGSXp2OTg0d2VyUjkwLWVoazdBeXJCdzNzOHAxcDFmME9hV0RHNkZEOXdGeDhRYlA0NGRGWEJwTWpoLWNEeWJmeEQ4UUVnNzNtQnVZbERvdDRsRTZ5N3puc2h0andCM25mVHBrV0puc3BNSDNCZjB4eW5KWFE?oc=5"
+        }
+      ],
+      "main_source": {
+        "name": "halfwheel",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRnliTTNpR0lid2t0V2pGSXp2OTg0d2VyUjkwLWVoazdBeXJCdzNzOHAxcDFmME9hV0RHNkZEOXdGeDhRYlA0NGRGWEJwTWpoLWNEeWJmeEQ4UUVnNzNtQnVZbERvdDRsRTZ5N3puc2h0andCM25mVHBrV0puc3BNSDNCZjB4eW5KWFE?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "lost-found-15-minutes-of-fame-gets-three-new-vitolas"
     },
     {
       "published_at": "2026-12-09T13:01:58+00:00",
@@ -675,29 +669,6 @@
       "id": "tres-decadas-gordo-by-gurkha-cigars-cigar-review"
     },
     {
-      "published_at": "2026-12-07T21:41:42+00:00",
-      "updated_at": "2026-12-07T21:41:42+00:00",
-      "title": "The Top 25 Cigars Of 2026 Are Coming",
-      "summary": "Läs hela artikeln hos Cigar Aficionado (originalspråk, se länk).",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "Cigar Aficionado",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNkt3Y3RGMndsQjd4N3c3VEVkSkN3SUVXRktMajd6TUhQUzFrVVBON2o4aGYxWHNscFdwWTZOcy1BX0QtOWxCVDVfazVUY0s1SF9MQzZJRFZiWjkzZ3pMek9BS1pXd1p6WmhXT2hDRHA3OGZ1Q0U3MHh5VWM2c1JZOU53?oc=5"
-        }
-      ],
-      "main_source": {
-        "name": "Cigar Aficionado",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNkt3Y3RGMndsQjd4N3c3VEVkSkN3SUVXRktMajd6TUhQUzFrVVBON2o4aGYxWHNscFdwWTZOcy1BX0QtOWxCVDVfazVUY0s1SF9MQzZJRFZiWjkzZ3pMek9BS1pXd1p6WmhXT2hDRHA3OGZ1Q0U3MHh5VWM2c1JZOU53?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "the-top-25-cigars-of-2026-are-coming"
-    },
-    {
       "published_at": "2026-12-07T10:01:25+00:00",
       "updated_at": "2026-12-07T10:01:25+00:00",
       "title": "Highclere Castle Senetjer 2026 Limited Annual Release Now Shipping",
@@ -719,6 +690,29 @@
       },
       "confirmed_by": [],
       "id": "highclere-castle-senetjer-2026-limited-annual-release-now-shipping"
+    },
+    {
+      "published_at": "2026-12-07T08:00:00+00:00",
+      "updated_at": "2026-12-07T08:00:00+00:00",
+      "title": "The Top 25 Cigars Of 2026 Are Coming",
+      "summary": "Läs hela artikeln hos Cigar Aficionado (originalspråk, se länk).",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "Cigar Aficionado",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNkt3Y3RGMndsQjd4N3c3VEVkSkN3SUVXRktMajd6TUhQUzFrVVBON2o4aGYxWHNscFdwWTZOcy1BX0QtOWxCVDVfazVUY0s1SF9MQzZJRFZiWjkzZ3pMek9BS1pXd1p6WmhXT2hDRHA3OGZ1Q0U3MHh5VWM2c1JZOU53?oc=5"
+        }
+      ],
+      "main_source": {
+        "name": "Cigar Aficionado",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNkt3Y3RGMndsQjd4N3c3VEVkSkN3SUVXRktMajd6TUhQUzFrVVBON2o4aGYxWHNscFdwWTZOcy1BX0QtOWxCVDVfazVUY0s1SF9MQzZJRFZiWjkzZ3pMek9BS1pXd1p6WmhXT2hDRHA3OGZ1Q0U3MHh5VWM2c1JZOU53?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "the-top-25-cigars-of-2026-are-coming"
     },
     {
       "published_at": "2026-12-06T19:21:38+00:00",
