@@ -1,6 +1,75 @@
 {
-  "updated_at": "2026-12-16T01:06:10.337063+00:00",
+  "updated_at": "2026-12-16T15:56:21.338576+00:00",
   "items": [
+    {
+      "published_at": "2026-12-16T15:41:34+00:00",
+      "updated_at": "2026-12-16T15:41:34+00:00",
+      "title": "Quesada Don Manolo 79",
+      "summary": "celebrated his 79th birthday this past April. To celebrate, his daughters created this limited edition that uses tobacco he set aside back in the late 1990s. The post Quesada Don Manolo 79 appeared first on halfwheel",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "halfwheel",
+          "url": "https://halfwheel.com/quesada-don-manolo-79/492270/"
+        }
+      ],
+      "main_source": {
+        "name": "halfwheel",
+        "url": "https://halfwheel.com/quesada-don-manolo-79/492270/"
+      },
+      "confirmed_by": [],
+      "id": "quesada-don-manolo-79"
+    },
+    {
+      "published_at": "2026-12-16T10:30:18+00:00",
+      "updated_at": "2026-12-16T10:30:18+00:00",
+      "title": "Pangea Cigars Introduces Friends Edition No. 1",
+      "summary": "Pangea Cigars announces the introduction and immediate availability of Friends Edition No. 1, a new 5 x 50 Robusto created in appreciation of the customers who have believed in and supported the brand since its introduction",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "Cigar Journal",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWW1qa2hVYm04bmJpZ3pqVmt3dDd5ekRlelc2ZjZHSGZtZFpURlQxMHdhUkJGeVFGbjJxaFR0OUM1c0RWMzBCeVF4MGMxbkNDR1BlUWVQbFl5Njg4cmsxSk8wWDBCd2Rfc3pOejkwVENpUFpiZXVjN255WjhISU5ieQ?oc=5"
+        }
+      ],
+      "main_source": {
+        "name": "Cigar Journal",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWW1qa2hVYm04bmJpZ3pqVmt3dDd5ekRlelc2ZjZHSGZtZFpURlQxMHdhUkJGeVFGbjJxaFR0OUM1c0RWMzBCeVF4MGMxbkNDR1BlUWVQbFl5Njg4cmsxSk8wWDBCd2Rfc3pOejkwVENpUFpiZXVjN255WjhISU5ieQ?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "pangea-cigars-introduces-friends-edition-no-1"
+    },
+    {
+      "published_at": "2026-12-16T08:41:53+00:00",
+      "updated_at": "2026-12-16T08:41:53+00:00",
+      "title": "Cigar Stacks",
+      "summary": "Cigar Stacks is the latest venture from Juan Panesso, who has spent two decades in the premium cigar business",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "https://media.cigarjournal.com/Cigar-Stacks.gif",
+      "sources": [
+        {
+          "name": "Cigar Journal",
+          "url": "https://www.cigarjournal.com/cigar-stacks/"
+        }
+      ],
+      "main_source": {
+        "name": "Cigar Journal",
+        "url": "https://www.cigarjournal.com/cigar-stacks/"
+      },
+      "confirmed_by": [],
+      "id": "cigar-stacks"
+    },
     {
       "published_at": "2026-12-15T23:35:31+00:00",
       "updated_at": "2026-12-15T23:35:31+00:00",
@@ -529,29 +598,6 @@
       },
       "confirmed_by": [],
       "id": "artista-taishan-gets-launch-in-hong-kong-cigar-news"
-    },
-    {
-      "published_at": "2026-12-09T21:31:35+00:00",
-      "updated_at": "2026-12-09T21:31:35+00:00",
-      "title": "Lost & Found 15 Minutes of Fame Gets Three New Vitolas",
-      "summary": "Läs hela artikeln hos halfwheel (originalspråk, se länk).",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRnliTTNpR0lid2t0V2pGSXp2OTg0d2VyUjkwLWVoazdBeXJCdzNzOHAxcDFmME9hV0RHNkZEOXdGeDhRYlA0NGRGWEJwTWpoLWNEeWJmeEQ4UUVnNzNtQnVZbERvdDRsRTZ5N3puc2h0andCM25mVHBrV0puc3BNSDNCZjB4eW5KWFE?oc=5"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRnliTTNpR0lid2t0V2pGSXp2OTg0d2VyUjkwLWVoazdBeXJCdzNzOHAxcDFmME9hV0RHNkZEOXdGeDhRYlA0NGRGWEJwTWpoLWNEeWJmeEQ4UUVnNzNtQnVZbERvdDRsRTZ5N3puc2h0andCM25mVHBrV0puc3BNSDNCZjB4eW5KWFE?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "lost-found-15-minutes-of-fame-gets-three-new-vitolas"
     },
     {
       "published_at": "2026-12-09T13:01:58+00:00",
