@@ -1,28 +1,83 @@
 {
-  "updated_at": "2026-12-17T11:38:16.244635+00:00",
+  "updated_at": "2026-12-17T21:10:54.049800+00:00",
   "items": [
     {
-      "published_at": "2026-12-16T22:47:58+00:00",
-      "updated_at": "2026-12-16T22:47:58+00:00",
-      "title": "El Septimo Geneva Launching Presidential Collection Accessories Line | Cigar News",
-      "summary": "Läs hela artikeln hos Cigar Coop (originalspråk, se länk).",
+      "published_at": "2026-12-17T20:30:55+00:00",
+      "updated_at": "2026-12-17T20:30:55+00:00",
+      "title": "Vector Adding Four Colors to Ironquad Lighter",
+      "summary": "The high-powered pocket lighter gets a pair of wood-look finiishes alongside two more traditional colors. It offers four jet torches and a cigar rest for under $50. The post Vector Adding Four Colors to Ironquad Lighter appeared first on halfwheel",
       "category": [
-        "Nya utgåvor"
+        "Nyheter"
       ],
       "status": "Trovärdig källa",
       "image": "",
       "sources": [
+        {
+          "name": "halfwheel",
+          "url": "https://halfwheel.com/vector-adding-four-colors-to-ironquad-lighter/492581/"
+        }
+      ],
+      "main_source": {
+        "name": "halfwheel",
+        "url": "https://halfwheel.com/vector-adding-four-colors-to-ironquad-lighter/492581/"
+      },
+      "confirmed_by": [],
+      "id": "vector-adding-four-colors-to-ironquad-lighter"
+    },
+    {
+      "published_at": "2026-12-17T19:17:57+00:00",
+      "updated_at": "2026-12-17T19:17:57+00:00",
+      "title": "El Septimo Announces Presidential Collection of Accessories",
+      "summary": "The collection will be released throughout 2027 and includes lighters, cutters, and the refrigerated ashtray that was announced in 2025. The humidor and accessory cabinet is scheduled to be released in February, with orders currently being taken for them. The post El Septimo Announces Presidential Collection of Accessories appeared first on halfwheel",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Bekräftad av flera källor",
+      "image": "",
+      "sources": [
+        {
+          "name": "halfwheel",
+          "url": "https://halfwheel.com/el-septimo-announces-presidential-collection-of-accessories/492562/"
+        },
         {
           "name": "Cigar Coop",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR0V3eU1EbUMydmFTREpBX2NtUHNqSkptaEN2bjJEc2xBeTJRWkloLWkxUmxFZ2gya3JFd0dDZ1RYcF9GeDJsYlhtTWxKWm5SNnpJek9LcElseUJfX0dkWkpnaWc4X2dYZTZURHZ1ZmQxNjY1RmhVUl8zRW51R2I0aHNmOFpnSkt3LUEzUlVPT2R4OWRqbEE4a3NLMVdxRkZwcXE5VmhEaUJ1TEpsUnZoMzVEU2Utdw?oc=5"
         }
       ],
       "main_source": {
-        "name": "Cigar Coop",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR0V3eU1EbUMydmFTREpBX2NtUHNqSkptaEN2bjJEc2xBeTJRWkloLWkxUmxFZ2gya3JFd0dDZ1RYcF9GeDJsYlhtTWxKWm5SNnpJek9LcElseUJfX0dkWkpnaWc4X2dYZTZURHZ1ZmQxNjY1RmhVUl8zRW51R2I0aHNmOFpnSkt3LUEzUlVPT2R4OWRqbEE4a3NLMVdxRkZwcXE5VmhEaUJ1TEpsUnZoMzVEU2Utdw?oc=5"
+        "name": "halfwheel",
+        "url": "https://halfwheel.com/el-septimo-announces-presidential-collection-of-accessories/492562/"
+      },
+      "confirmed_by": [
+        {
+          "name": "Cigar Coop",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR0V3eU1EbUMydmFTREpBX2NtUHNqSkptaEN2bjJEc2xBeTJRWkloLWkxUmxFZ2gya3JFd0dDZ1RYcF9GeDJsYlhtTWxKWm5SNnpJek9LcElseUJfX0dkWkpnaWc4X2dYZTZURHZ1ZmQxNjY1RmhVUl8zRW51R2I0aHNmOFpnSkt3LUEzUlVPT2R4OWRqbEE4a3NLMVdxRkZwcXE5VmhEaUJ1TEpsUnZoMzVEU2Utdw?oc=5"
+        }
+      ],
+      "id": "el-septimo-announces-presidential-collection-of-accessories"
+    },
+    {
+      "published_at": "2026-12-17T13:00:32+00:00",
+      "updated_at": "2026-12-17T13:00:32+00:00",
+      "title": "Boveda Increasing Some Prices for 2027",
+      "summary": "The company's standard 60-gram packs, rated to humidify up to 25 cigars, will have a minor price increase. Smaller packs and the large 320-gram pack are not part of the price increase. The post Boveda Increasing Some Prices for 2027 appeared first on halfwheel",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "halfwheel",
+          "url": "https://halfwheel.com/boveda-increasing-some-prices-for-2027/492527/"
+        }
+      ],
+      "main_source": {
+        "name": "halfwheel",
+        "url": "https://halfwheel.com/boveda-increasing-some-prices-for-2027/492527/"
       },
       "confirmed_by": [],
-      "id": "el-septimo-geneva-launching-presidential-collection-accessories-line-cigar-news"
+      "id": "boveda-increasing-some-prices-for-2027"
     },
     {
       "published_at": "2026-12-16T22:24:37+00:00",
@@ -272,33 +327,10 @@
       "id": "aganorsa-leaf-fumas-coming-in-q1-2027"
     },
     {
-      "published_at": "2026-12-14T21:45:49+00:00",
-      "updated_at": "2026-12-14T21:45:49+00:00",
-      "title": "Viaje’s Piña Returning in Two Blends",
-      "summary": "The company calls the line \"a tropical escape in the heart of winter.\" This marks the third release of the line, and this time the company is offering it in two different blends. The post Viaje’s Piña Returning in Two Blends appeared first on halfwheel",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://halfwheel.com/viaje-bringing-back-pina-this-month/492298/"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://halfwheel.com/viaje-bringing-back-pina-this-month/492298/"
-      },
-      "confirmed_by": [],
-      "id": "viaje-s-pi-a-returning-in-two-blends"
-    },
-    {
       "published_at": "2026-12-14T20:46:53+00:00",
       "updated_at": "2026-12-14T20:46:53+00:00",
       "title": "Ernesto Perez-Carrillo Jr.’s 75th Birthday Humidor Coming Later This Month",
-      "summary": "spent more than two years developing three blends to celebrate his 75th birthday. Later this month, a small batch of humidors containing the three birthday cigars will ship so stores. The post Ernesto Perez-Carrillo Jr.’s 75th Birthday Humidor Coming Later This Month appeared first on halfwheel",
+      "summary": "A 75th Birthday Celebration. 56 Years of Cigar Making. Only 75 Humidors",
       "category": [
         "Nyheter"
       ],
@@ -514,69 +546,6 @@
       "id": "colecci-n-oro-no-1"
     },
     {
-      "published_at": "2026-12-10T20:13:58+00:00",
-      "updated_at": "2026-12-10T20:13:58+00:00",
-      "title": "Davidoff Winston Churchill Limited Edition 2027 Announced",
-      "summary": "The seventh release in the celebrated Zodiac collection honors the Year of the Goat through five generations of craftsmanship, exceptional tobacco, and a deep connection to the land",
-      "category": [
-        "Nya utgåvor"
-      ],
-      "status": "Bekräftad av flera källor",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN2k4TUxoUmpuU1JDcERpS0tUbVAwSFQ2OWdDVXdJdTdBTDJCM1pGNHJBQkpIWGdMekJ5dDB5MVIybE92LVZLR1F1OVowTHZwMkNuRWxhNHBldVZqVnFGQjlEUDlocWlXT1MtZFlsMmliQklQVXdzOTVXSjRTa3lLOHoybnhwblloNm9Fci0zM0Q?oc=5"
-        },
-        {
-          "name": "Cigar Journal",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY2FlSFFtUGpBMnQ3azJoS2I2UzVvR2FzdHZuZkU3TTNoOGxKTGtPU09KTy1QU080NkptVUFFS3MwZDQ2aXI2R2s4MXlQZndHV3lvREM3Qm9HaXA1OEZiMWNBTjhYVFpJQ3poeEpISzh5RWlrT3FsNmduNWVmZ1dpMGJJakhsYVJt?oc=5"
-        },
-        {
-          "name": "Cigar Coop",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcUZQMUV2UWJVVUhReUZFRVJuR0ZTMlZSa2xYVEJobmpTejFEcTBCTkdFVm12MUZtb081MXlJNFo0VElURGo0Q1h4ckRCeUVBMUVaSVZoRVo1QWE5NnRxTDVZR1c2RTlVbS16akp4NW5GOGh3el9ucFZmTmhPRDZhQVhjQnlCSVhtQ0k1OUtIbkp1SXFNZnJNNWoyOUpEWl9WQno4d0dibw?oc=5"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN2k4TUxoUmpuU1JDcERpS0tUbVAwSFQ2OWdDVXdJdTdBTDJCM1pGNHJBQkpIWGdMekJ5dDB5MVIybE92LVZLR1F1OVowTHZwMkNuRWxhNHBldVZqVnFGQjlEUDlocWlXT1MtZFlsMmliQklQVXdzOTVXSjRTa3lLOHoybnhwblloNm9Fci0zM0Q?oc=5"
-      },
-      "confirmed_by": [
-        {
-          "name": "Cigar Journal",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY2FlSFFtUGpBMnQ3azJoS2I2UzVvR2FzdHZuZkU3TTNoOGxKTGtPU09KTy1QU080NkptVUFFS3MwZDQ2aXI2R2s4MXlQZndHV3lvREM3Qm9HaXA1OEZiMWNBTjhYVFpJQ3poeEpISzh5RWlrT3FsNmduNWVmZ1dpMGJJakhsYVJt?oc=5"
-        },
-        {
-          "name": "Cigar Coop",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcUZQMUV2UWJVVUhReUZFRVJuR0ZTMlZSa2xYVEJobmpTejFEcTBCTkdFVm12MUZtb081MXlJNFo0VElURGo0Q1h4ckRCeUVBMUVaSVZoRVo1QWE5NnRxTDVZR1c2RTlVbS16akp4NW5GOGh3el9ucFZmTmhPRDZhQVhjQnlCSVhtQ0k1OUtIbkp1SXFNZnJNNWoyOUpEWl9WQno4d0dibw?oc=5"
-        }
-      ],
-      "id": "davidoff-winston-churchill-limited-edition-2027-announced"
-    },
-    {
-      "published_at": "2026-12-10T18:27:34+00:00",
-      "updated_at": "2026-12-10T18:27:34+00:00",
-      "title": "La Aroma de Cuba Habano Reserve Returns for 2026",
-      "summary": "Läs hela artikeln hos halfwheel (originalspråk, se länk).",
-      "category": [
-        "Kuba"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUXVsTGpKMHNSNk9uNnlfLW1tLWk5MTZFcm1POE9NRVItUmdpeThydUcyb1JOMXBsWkQ5UHNyTkRYRWI1QkdlYktjMEVCRi1nMFJyT08wWGxvS3hOUWE4R2dYRVRXN1V5cWZCc0tmck5YZENuaU9pQWt1b3U3X2lrN3hTRnk?oc=5"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUXVsTGpKMHNSNk9uNnlfLW1tLWk5MTZFcm1POE9NRVItUmdpeThydUcyb1JOMXBsWkQ5UHNyTkRYRWI1QkdlYktjMEVCRi1nMFJyT08wWGxvS3hOUWE4R2dYRVRXN1V5cWZCc0tmck5YZENuaU9pQWt1b3U3X2lrN3hTRnk?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "la-aroma-de-cuba-habano-reserve-returns-for-2026"
-    },
-    {
       "published_at": "2026-12-10T14:03:23+00:00",
       "updated_at": "2026-12-10T14:03:23+00:00",
       "title": "PCA Connect Asia Concludes Inaugural Event in Hong Kong",
@@ -692,29 +661,6 @@
       "id": "the-park-cigar-bar-a-new-destination-for-cigar-enthusiasts-in-the-bekaa-valley"
     },
     {
-      "published_at": "2026-12-09T02:32:08+00:00",
-      "updated_at": "2026-12-09T02:32:08+00:00",
-      "title": "Altadis U.S.A. Revives Troya | Cigar News",
-      "summary": "Läs hela artikeln hos Cigar Coop (originalspråk, se länk).",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "Cigar Coop",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TZUIwZmlSZ1NlV3JuQk1GM3AyZzlIWHRYRjIyWjF3eTI0bW1ZX1dDVGliLUZZSDhpczJSX2xEdVJyTmFCZnJLZ01yNFdYb2dzbVF2VVVYeV9pZVRBWmlnY2hRUTV3WmF0NGhsM0lWbUJfTnRQMEhxbXk3QTBiSk0?oc=5"
-        }
-      ],
-      "main_source": {
-        "name": "Cigar Coop",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TZUIwZmlSZ1NlV3JuQk1GM3AyZzlIWHRYRjIyWjF3eTI0bW1ZX1dDVGliLUZZSDhpczJSX2xEdVJyTmFCZnJLZ01yNFdYb2dzbVF2VVVYeV9pZVRBWmlnY2hRUTV3WmF0NGhsM0lWbUJfTnRQMEhxbXk3QTBiSk0?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "altadis-u-s-a-revives-troya-cigar-news"
-    },
-    {
       "published_at": "2026-12-08T16:33:52+00:00",
       "updated_at": "2026-12-08T16:33:52+00:00",
       "title": "José Castelar Cairo, Cueto, dies at 82 in Cuba",
@@ -736,6 +682,29 @@
       },
       "confirmed_by": [],
       "id": "jos-castelar-cairo-cueto-dies-at-82-in-cuba"
+    },
+    {
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "updated_at": "2026-12-08T08:00:00+00:00",
+      "title": "Altadis U.S.A. Revives Troya | Cigar News",
+      "summary": "Läs hela artikeln hos Cigar Coop (originalspråk, se länk).",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "Cigar Coop",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TZUIwZmlSZ1NlV3JuQk1GM3AyZzlIWHRYRjIyWjF3eTI0bW1ZX1dDVGliLUZZSDhpczJSX2xEdVJyTmFCZnJLZ01yNFdYb2dzbVF2VVVYeV9pZVRBWmlnY2hRUTV3WmF0NGhsM0lWbUJfTnRQMEhxbXk3QTBiSk0?oc=5"
+        }
+      ],
+      "main_source": {
+        "name": "Cigar Coop",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TZUIwZmlSZ1NlV3JuQk1GM3AyZzlIWHRYRjIyWjF3eTI0bW1ZX1dDVGliLUZZSDhpczJSX2xEdVJyTmFCZnJLZ01yNFdYb2dzbVF2VVVYeV9pZVRBWmlnY2hRUTV3WmF0NGhsM0lWbUJfTnRQMEhxbXk3QTBiSk0?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "altadis-u-s-a-revives-troya-cigar-news"
     },
     {
       "published_at": "2026-12-08T00:51:46+00:00",
