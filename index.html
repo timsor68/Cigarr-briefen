@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Cigarr-briefen</title>
-<link href="style.css?v=ljus-1" rel="stylesheet"/>
+<link href="style.css?v=magasin-1" rel="stylesheet"/>
 <meta content="Cigarr-briefen" property="og:title"/>
 <meta content="Nyheter, test och fakta om cigarrer — på svenska." property="og:description"/>
 <meta content="https://timsor68.github.io/Cigarr-briefen/social-preview.png" property="og:image"/>
@@ -17,12 +17,12 @@
 <meta content="Nyheter, test och fakta om cigarrer — på svenska." name="twitter:description"/>
 <meta content="https://timsor68.github.io/Cigarr-briefen/social-preview.png" name="twitter:image"/>
 </head>
-<body id="top">
+<body id="top" class="magazine-home">
 <header class="site-header">
 <div class="brand-block">
 <a class="brand" href="index.html">Cigarr-briefen</a>
-<nav class="main-nav">
-<a class="active" href="index.html">Hem</a>
+<nav class="main-nav" aria-label="Huvudmeny">
+<a class="active" aria-current="page" href="index.html">Hem</a>
 <a href="nyheter.html">Nyheter</a>
 <a href="test.html">Test</a>
 <a href="fakta.html">Fakta</a>
@@ -31,38 +31,44 @@
 </nav>
 </div>
 </header>
-<section class="hero">
-<div class="kicker">Din källa för cigarrer</div>
-<h1>Cigarr-briefen</h1>
-<p>Nyheter från cigarrvärlden på svenska och engelska, ärliga provningar och allt du behöver veta om cigarrer och cigarrökning.</p>
-<div class="section-grid">
-<a class="section-card" href="nyheter.html">
-<span class="icon" aria-hidden="true">01</span>
-<h2>Nyheter</h2>
-<p>Det senaste från branschen, uppdateras automatiskt flera gånger om dagen.</p>
-</a>
-<a class="section-card" href="test.html">
-<span class="icon" aria-hidden="true">02</span>
-<h2>Test</h2>
-<p>Recensioner och provningar av cigarrer, gamla favoriter och nya släpp.</p>
-</a>
-<a class="section-card" href="fakta.html">
-<span class="icon" aria-hidden="true">03</span>
-<h2>Fakta</h2>
-<p>Historia, distrikt, tillverkare, teknik – allt om cigarrer från grunden.</p>
-</a>
-<a class="section-card" href="artiklar.html">
-<span class="icon" aria-hidden="true">04</span>
-<h2>Artiklar</h2>
-<p>Reportage och fördjupande texter om cigarrer, hus och kulturen kring dem.</p>
-</a>
-<a class="section-card" href="nya-slapp.html">
-<span class="icon" aria-hidden="true">05</span>
-<h2>Nytt på marknaden</h2>
-<p>Nya cigarrsläpp — bakgrund, fakta och smaktest när det finns.</p>
-</a>
+<main>
+<section class="magazine-cover" aria-labelledby="magazine-title">
+<div class="magazine-cover-inner">
+<div class="magazine-title-block">
+<h1 id="magazine-title">Cigarrbriefen</h1>
+<p>En ingång till cigarrens värld.</p>
+</div>
+<img class="magazine-plate" src="bladgravyr.svg" width="520" height="310" alt="" fetchpriority="high"/>
 </div>
 </section>
+<nav class="magazine-index" aria-label="Utforska Cigarrbriefen">
+<a class="magazine-entry" href="nyheter.html">
+<span class="magazine-number" aria-hidden="true">01</span>
+<h2>Nyheter</h2>
+<p>Branschnyheter på svenska och engelska.</p>
+</a>
+<a class="magazine-entry" href="test.html">
+<span class="magazine-number" aria-hidden="true">02</span>
+<h2>Test</h2>
+<p>Provningar av klassiker och nyare cigarrer.</p>
+</a>
+<a class="magazine-entry" href="fakta.html">
+<span class="magazine-number" aria-hidden="true">03</span>
+<h2>Fakta</h2>
+<p>Historia, odlingsdistrikt, tillverkare och hantverk.</p>
+</a>
+<a class="magazine-entry" href="artiklar.html">
+<span class="magazine-number" aria-hidden="true">04</span>
+<h2>Artiklar</h2>
+<p>Reportage, porträtt och cigarrkultur.</p>
+</a>
+<a class="magazine-entry" href="nya-slapp.html">
+<span class="magazine-number" aria-hidden="true">05</span>
+<h2>Nytt på marknaden</h2>
+<p>Nya cigarrsläpp med bakgrund och fakta.</p>
+</a>
+</nav>
+</main>
 <footer class="site-footer">
   Cigarr-briefen — Redaktionellt oberoende, ingen marknadsföring av tobak.
   <img alt="Logotyp: TS – Made by Timo Sormunen" class="footer-logo" src="logo-ts.png"/>

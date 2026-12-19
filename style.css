@@ -884,3 +884,98 @@ main [id] { scroll-margin-top: 8rem; }
   .section-card, .article-card { transition: none; }
   .section-card:hover, .article-card:hover { transform: none; }
 }
+
+/* Magazine: oxblood ink, a full-width cover and a ruled contents page. */
+:root {
+  --bg: #fbf7f0;
+  --bg-alt: #f0e7dc;
+  --panel: #fffaf3;
+  --gold: #874831;
+  --gold-bright: #492721;
+  --cream: #30221d;
+  --muted: #62514a;
+  --border: #d3c4b8;
+  --serif: 'Baskerville', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --cover: #2f1e1e;
+  --cover-ink: #fff3e3;
+  --cover-accent: #e4bda1;
+  --measure: 68rem;
+  --gutter: clamp(1.2rem, 5vw, 3.25rem);
+}
+header.site-header {
+  position: static;
+  background: var(--cover);
+  color: var(--cover-ink);
+  padding: .8rem var(--gutter);
+  border-bottom-color: #77574b;
+}
+.brand-block { width: min(100%, var(--measure)); align-items: center; }
+a.brand { color: var(--cover-ink); font-size: 1.38rem; font-weight: 600; }
+a.brand:hover, nav.main-nav a:hover, nav.main-nav a.active { color: var(--cover-ink); }
+nav.main-nav a { color: #dec6b6; min-height: 36px; }
+nav.main-nav a:hover, nav.main-nav a.active { border-bottom-color: var(--cover-accent); }
+.site-header a:focus-visible { outline-color: var(--cover-ink); }
+.magazine-cover { background: var(--cover); color: var(--cover-ink); }
+.magazine-cover-inner {
+  width: min(100%, calc(var(--measure) + 2 * var(--gutter)));
+  min-height: 18rem;
+  margin: auto;
+  padding: clamp(2.4rem, 5vw, 4.2rem) var(--gutter);
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  column-gap: 1.8rem;
+  position: relative;
+}
+.magazine-title-block { z-index: 1; }
+.magazine-title-block h1 {
+  margin: 0;
+  color: var(--cover-ink);
+  font: 400 clamp(3rem, 7.7vw, 7.3rem)/.95 var(--serif);
+  letter-spacing: -.066em;
+}
+.magazine-title-block p {
+  margin: 1.05rem 0 0;
+  color: #e7cab7;
+  font: italic 400 clamp(1.23rem, 2.45vw, 1.72rem)/1.3 var(--serif);
+}
+.magazine-plate { width: 100%; height: auto; display: block; }
+.magazine-index {
+  max-width: calc(var(--measure) + 2 * var(--gutter));
+  margin: 0 auto;
+  padding: clamp(1rem, 3.8vw, 2.6rem) var(--gutter) clamp(2rem, 5vw, 4.4rem);
+}
+.magazine-entry {
+  display: grid;
+  grid-template-columns: 2rem minmax(10rem, .78fr) minmax(0, 1.1fr) 1.3rem;
+  align-items: baseline;
+  gap: clamp(.6rem, 2.2vw, 1.8rem);
+  border-bottom: 1px solid var(--border);
+  padding: 1rem 0;
+}
+.magazine-entry:first-child { border-top: 1px solid var(--border); }
+.magazine-entry h2 {
+  margin: 0;
+  font: 500 clamp(1.46rem, 2.6vw, 2.45rem)/1.08 var(--serif);
+  letter-spacing: -.04em;
+  color: var(--gold-bright);
+}
+.magazine-entry p { margin: 0; font-size: .96rem; color: var(--muted); line-height: 1.45; }
+.magazine-number { color: var(--gold); font-size: .78rem; font-variant-numeric: tabular-nums; }
+.magazine-entry::after { content: ''; width: .56rem; height: .56rem; border-top: 1px solid var(--gold); border-right: 1px solid var(--gold); transform: rotate(45deg); justify-self: end; margin-right: .25rem; }
+.magazine-entry:hover h2 { color: var(--gold); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; }
+main.page h1 { font-weight: 500; font-size: clamp(2.6rem, 6vw, 4.4rem); line-height: 1.03; }
+main.page > .lead { padding-bottom: 1.25rem; border-bottom: 1px solid var(--border); }
+.topic-card, .news-card, .article-card { box-shadow: none; border-radius: 0; }
+@media (max-width: 720px) {
+  .magazine-cover-inner { min-height: 0; }
+  .magazine-title-block h1 { font-size: clamp(2.95rem, 9.7vw, 5rem); }
+  .magazine-entry { grid-template-columns: 1.45rem minmax(0, 1fr) 1rem; gap: .32rem .75rem; }
+  .magazine-entry p { grid-column: 2; grid-row: 2; }
+  .magazine-entry::after { grid-column: 3; grid-row: 1; align-self: center; }
+}
+@media (max-width: 555px) {
+  .magazine-cover-inner { grid-template-columns: 1fr; padding-block: 2.35rem 1.75rem; }
+  .magazine-plate { width: min(61%, 13rem); justify-self: end; margin-block: -.35rem -.4rem; }
+  nav.main-nav { column-gap: clamp(.65rem, 2.7vw, .95rem); }
+}

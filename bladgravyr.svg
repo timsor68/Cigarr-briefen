@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 310" fill="none">
+  <defs>
+    <pattern id="engrave" width="4.3" height="4.3" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <path d="M0 0v4.3" stroke="#e0b492" stroke-width=".58" opacity=".37"/>
+    </pattern>
+    <path id="leaf" d="M105 260C105 230 95 205 100 182c8-37 34-56 55-69 27-16 60-13 92-26 21-9 37-22 60-31 34-14 68-11 104-31-9 23-22 41-28 62-8 29-20 52-41 73-25 24-43 32-76 35-30 3-44 17-64 32-30 22-62 31-97 33Z"/>
+  </defs>
+  <g transform="translate(48 4)">
+    <use href="#leaf" fill="url(#engrave)" stroke="#d7a480" stroke-width="1.25"/>
+    <g stroke="#e3b89b" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke-width="2.1" d="M52 290c87-32 99-66 161-111 63-45 128-61 198-154"/>
+      <path stroke-width="1.15" d="M130 241q2-52 46-105m-17 74q8-46 56-94m-21 77q13-53 72-93m-35 65q19-39 80-78m-32 50q21-29 66-56m-26 29q21-29 56-54M123 252q29-8 48-21m-23-8q47 2 81-27m-57 8q51 5 102-23m-68-5q71 6 115-28m-75 0q68-3 105-37m-68 17q59-14 90-52m-49 26q33-11 63-49"/>
+      <path stroke-width=".62" opacity=".73" d="M134 217q-3-22 10-49m0 27q1-22 20-43m10 30q4-30 29-45m-26 37q-1-16 8-29m29 10q8-21 30-34m7 25q13-23 42-38m-31 53q31 0 56-13m-89 42q22 0 42-8m3-26q29 1 50-13m-149 76q24-2 41-16m-91 35q15-1 35-12m145-105q26-7 48-26"/>
+    </g>
+    <path d="M80 274q35-42 14-99-9-24-11-46-17 22-24 47-13 55 21 98Z" stroke="#bc896d" opacity=".6" fill="url(#engrave)"/>
+    <path d="M81 274q-14-52 2-145m-10 97-11-30m14 13 14-32m-16 62 18-21m-16-27-4-31" stroke="#c79879" opacity=".7" stroke-width=".88"/>
+  </g>
+</svg>
