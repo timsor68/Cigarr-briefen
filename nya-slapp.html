@@ -4,8 +4,10 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Nytt på cigarrmarknaden — Cigarr-briefen</title>
+<title>Lanseringsarkiv 2026 — Cigarr-briefen</title>
 <link href="style.css?v=magasin-1" rel="stylesheet"/>
+<meta name="description" content="Ett redaktionellt arkiv över bevakade cigarrsläpp från 2026."/>
+<link rel="canonical" href="https://timsor68.github.io/Cigarr-briefen/nya-slapp.html"/>
 </head>
 <body id="top">
 <header class="site-header">
@@ -17,16 +19,16 @@
 <a href="test.html">Test</a>
 <a href="fakta.html">Fakta</a>
 <a href="artiklar.html">Artiklar</a>
-<a class="active" aria-current="page" href="nya-slapp.html">Nytt på marknaden</a>
+<a class="active" aria-current="page" href="nya-slapp.html">Lanseringsarkiv</a>
 </nav>
 </div>
 </header>
 <main class="page">
-<h1>Nytt på cigarrmarknaden</h1>
-<p class="lead">Nya cigarrsläpp — bakgrund, fakta om ursprung och konstruktion, och smaktest när det finns (antingen egna eller sammanfattade från etablerad branschpress, alltid tydligt märkt). Uppdateras redaktionellt, inte automatiskt som Nyheter-flödet.</p>
+<h1>Lanseringsarkiv 2026</h1>
+<p class="lead">Cigarrsläpp som vi bevakade under 2026. Priser och svensk tillgänglighet återger läget när uppgifterna samlades in. <a href="nyheter.html">Se Nyheter för den löpande bevakningen.</a></p>
 
 <div class="news-updated" id="releasesUpdated"></div>
-<div class="news-status" id="releasesStatus">Laddar nya släpp…</div>
+<div class="news-status" id="releasesStatus" role="status">Laddar lanseringsarkivet…</div>
 
 <div class="article-grid" id="releasesGrid"></div>
 <div class="news-empty" id="releasesEmpty" style="display:none">Inga släpp inlagda ännu.</div>
@@ -35,9 +37,7 @@
 <div class="stub-note">Den här sidan kräver JavaScript. Innehållet hämtas från <code>nya-slapp.json</code>, som denna sida läser och visar.</div>
 </noscript>
 
-<div class="stub-note">
-  Fakta om ursprung, konstruktion och pris kommer från tillverkarnas egna uppgifter och branschpress (halfwheel, Cigar Aficionado, Cigar Journal m.fl.) och är inte oberoende verifierade av Cigarr-briefen. Smaktest markeras alltid med om det är Cigarr-briefens egna provrökning eller en sammanfattning av andras recensioner. Tillgänglighet i Sverige kontrolleras manuellt och kan ha ändrats sedan senaste uppdatering.
-</div>
+
 </main>
 <footer class="site-footer">
   Cigarr-briefen — Redaktionellt oberoende, ingen marknadsföring av tobak.
@@ -65,12 +65,12 @@ function renderRelease(r) {
     ["Fyllning", r.filler],
     ["Styrka", r.strength],
     ["Format", (r.vitolas || []).join(" · ")],
-    ["Pris", r.price],
+    ["Pris vid bevakningen", r.price],
     ["Släpptes", fmtDate(r.release_date)],
   ].filter(([, v]) => v);
 
   const availClass = r.available_in_sweden ? "rating-badge" : "rating-badge low";
-  const availLabel = r.available_in_sweden ? "Finns i Sverige" : "Finns inte i Sverige ännu";
+  const availLabel = r.available_in_sweden ? "Fanns i Sverige vid kontrollen" : "Svensk tillgänglighet inte bekräftad vid kontrollen";
 
   const review = r.review || {};
   const reviewTagLabel = review.type === "own" ? "Cigarr-briefens smaktest"
@@ -82,8 +82,8 @@ function renderRelease(r) {
   card.innerHTML = `
     <div class="article-card-body">
       <span class="${availClass}">${esc(availLabel)}</span>
-      ${r.sweden_note ? `<p class="article-date">${esc(r.sweden_note)}</p>` : ""}
-      <h3>${esc(r.name)}</h3>
+      ${r.sweden_note ? `<p class="article-date">Uppgift från bevakningen 2026: ${esc(r.sweden_note)}</p>` : ""}
+      <h2>${esc(r.name)}</h2>
 
       <div class="brand-meta">
         ${chips.map(([k, v]) => `<span><strong>${esc(k)}:</strong> ${esc(v)}</span>`).join("")}
@@ -113,7 +113,7 @@ async function loadReleases() {
     const data = await res.json();
 
     if (data.updated_at) {
-      document.getElementById("releasesUpdated").textContent = "Senast uppdaterad: " + fmtDate(data.updated_at);
+      document.getElementById("releasesUpdated").textContent = "Arkivets senaste genomgång: " + fmtDate(data.updated_at);
     }
 
     const releases = data.releases || [];
