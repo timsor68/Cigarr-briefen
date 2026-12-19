@@ -947,7 +947,7 @@ nav.main-nav a:hover, nav.main-nav a.active { border-bottom-color: var(--cover-a
 }
 .magazine-entry {
   display: grid;
-  grid-template-columns: 2rem minmax(10rem, .78fr) minmax(0, 1.1fr) 1.3rem;
+  grid-template-columns: minmax(10rem, .78fr) minmax(0, 1.1fr) 1.3rem;
   align-items: baseline;
   gap: clamp(.6rem, 2.2vw, 1.8rem);
   border-bottom: 1px solid var(--border);
@@ -961,7 +961,6 @@ nav.main-nav a:hover, nav.main-nav a.active { border-bottom-color: var(--cover-a
   color: var(--gold-bright);
 }
 .magazine-entry p { margin: 0; font-size: .96rem; color: var(--muted); line-height: 1.45; }
-.magazine-number { color: var(--gold); font-size: .78rem; font-variant-numeric: tabular-nums; }
 .magazine-entry::after { content: ''; width: .56rem; height: .56rem; border-top: 1px solid var(--gold); border-right: 1px solid var(--gold); transform: rotate(45deg); justify-self: end; margin-right: .25rem; }
 .magazine-entry:hover h2 { color: var(--gold); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; }
 main.page h1 { font-weight: 500; font-size: clamp(2.6rem, 6vw, 4.4rem); line-height: 1.03; }
@@ -970,9 +969,9 @@ main.page > .lead { padding-bottom: 1.25rem; border-bottom: 1px solid var(--bord
 @media (max-width: 720px) {
   .magazine-cover-inner { min-height: 0; }
   .magazine-title-block h1 { font-size: clamp(2.95rem, 9.7vw, 5rem); }
-  .magazine-entry { grid-template-columns: 1.45rem minmax(0, 1fr) 1rem; gap: .32rem .75rem; }
-  .magazine-entry p { grid-column: 2; grid-row: 2; }
-  .magazine-entry::after { grid-column: 3; grid-row: 1; align-self: center; }
+  .magazine-entry { grid-template-columns: minmax(0, 1fr) 1rem; gap: .32rem .75rem; }
+  .magazine-entry p { grid-column: 1; grid-row: 2; }
+  .magazine-entry::after { grid-column: 2; grid-row: 1; align-self: center; }
 }
 @media (max-width: 555px) {
   .magazine-cover-inner { grid-template-columns: 1fr; padding-block: 2.35rem 1.75rem; }
