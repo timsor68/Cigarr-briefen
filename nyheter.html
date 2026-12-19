@@ -6,6 +6,8 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Nyheter — Cigarr-briefen</title>
 <link href="style.css?v=magasin-1" rel="stylesheet"/>
+<meta name="description" content="Aktuella cigarrnyheter med länkar till ursprungliga källor."/>
+<link rel="canonical" href="https://timsor68.github.io/Cigarr-briefen/nyheter.html"/>
 </head>
 <body id="top">
 <header class="site-header">
@@ -17,7 +19,7 @@
 <a href="test.html">Test</a>
 <a href="fakta.html">Fakta</a>
 <a href="artiklar.html">Artiklar</a>
-<a href="nya-slapp.html">Nytt på marknaden</a>
+<a href="nya-slapp.html">Lanseringsarkiv</a>
 </nav>
 </div>
 </header>
@@ -29,7 +31,7 @@
 <div class="news-filters" id="newsFilters"></div>
 <div class="news-updated" id="newsUpdated"></div>
 </div>
-<div class="news-status" id="newsStatus">Laddar senaste nyheterna…</div>
+<div class="news-status" id="newsStatus" role="status">Laddar senaste nyheterna…</div>
 
 <div class="news-dynamic-grid" id="newsGrid"></div>
 <div class="news-empty" id="newsEmpty" style="display:none">Inga nyheter matchar just nu. Prova ett annat filter, eller kom tillbaka lite senare.</div>
@@ -78,12 +80,13 @@ function renderFilters() {
   const filters = CATEGORY_ORDER.filter((c) => present.has(c));
   const el = document.getElementById("newsFilters");
   el.innerHTML = filters
-    .map((f) => `<button class="news-filter-pill${f === activeFilter ? " active" : ""}" data-f="${esc(f)}">${esc(f)}</button>`)
+    .map((f) => `<button class="news-filter-pill${f === activeFilter ? " active" : ""}" data-f="${esc(f)}" aria-pressed="${f === activeFilter}">${esc(f)}</button>`)
     .join("");
   el.querySelectorAll("button").forEach((btn) => {
     btn.onclick = () => {
       activeFilter = btn.dataset.f;
       renderFilters();
+      [...el.querySelectorAll("button")].find((b) => b.dataset.f === activeFilter)?.focus();
       renderGrid();
     };
   });
@@ -108,6 +111,9 @@ function renderGrid() {
     const mainUrl = item.main_source?.url || (item.sources || [])[0]?.url || "#";
     const mainName = item.main_source?.name || (item.sources || [])[0]?.name || "Okänd källa";
     const confirmedBy = item.confirmed_by || [];
+    const summary = String(item.summary || "").replace(/\s*The post .+? appeared first on .+$/i, "").trim();
+    const hasSummary = summary && !/^Läs hela artikeln hos /i.test(summary);
+    const viaGoogle = /^https:\/\/news\.google\.com\//i.test(mainUrl);
 
     card.innerHTML = `
       <div class="news-badges">
@@ -115,9 +121,9 @@ function renderGrid() {
         <span class="news-badge ${statusClass(item.status)}">${esc(item.status || "")}</span>
       </div>
       <h3><a href="${esc(mainUrl)}" target="_blank" rel="noopener">${esc(item.title)}</a></h3>
-      <p>${esc(item.summary)}</p>
+      ${hasSummary ? `<p>${esc(summary)}</p>` : ""}
       <div class="news-card-sources">
-        <div>Källa: <a href="${esc(mainUrl)}" target="_blank" rel="noopener">${esc(mainName)}</a> · ${esc(fmtDate(item.published_at))}</div>
+        <div>Källa: <a href="${esc(mainUrl)}" target="_blank" rel="noopener">${esc(mainName)}</a>${viaGoogle ? " via Google Nyheter" : ""} · ${esc(fmtDate(item.published_at))}</div>
         ${confirmedBy.length ? `<div>Bekräftat av: ${confirmedBy.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join(" · ")}</div>` : ""}
       </div>
     `;
@@ -141,7 +147,10 @@ async function loadNews() {
     if (!newsData.items || !newsData.items.length) {
       status.textContent = "Inga färska nyheter hämtade ännu — automatiken har inte körts eller inget nytt har publicerats i källorna på sistone.";
     } else {
-      status.textContent = "";
+      const lastSuccess = Date.parse(newsData.updated_at);
+      status.textContent = !Number.isFinite(lastSuccess) || Date.now() - lastSuccess > 18 * 3600000
+        ? "Visar senast hämtade nyheter. Flödet har inte uppdaterats på över 18 timmar."
+        : "";
     }
 
     renderFilters();
