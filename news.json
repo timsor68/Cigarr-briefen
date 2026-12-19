@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-19T10:43:35.563127+00:00",
+  "updated_at": "2026-12-19T15:52:47.534331+00:00",
   "items": [
+    {
+      "published_at": "2026-12-19T13:04:29+00:00",
+      "updated_at": "2026-12-19T13:04:29+00:00",
+      "title": "Cigar Industry Report: Edition 720 (12/19/26)",
+      "summary": "Läs hela artikeln hos Cigar Coop (originalspråk, se länk).",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "Cigar Coop",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMmZnZGFtSEJjTXhZLXMxN3BBYWEtSno2eFpkckZBLUxpaFFOejZDczNZaUxMbUJlQWNCdk52VE9iZlRwUXJhZ19SV012UEpINnBMazVnYUlrbVhnVmQyNDVnMWJfUVZDUERYU0R1NkxzbEFQNVRPQ0lUT0VQYWZDRUo1X3Q?oc=5"
+        }
+      ],
+      "main_source": {
+        "name": "Cigar Coop",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMmZnZGFtSEJjTXhZLXMxN3BBYWEtSno2eFpkckZBLUxpaFFOejZDczNZaUxMbUJlQWNCdk52VE9iZlRwUXJhZ19SV012UEpINnBMazVnYUlrbVhnVmQyNDVnMWJfUVZDUERYU0R1NkxzbEFQNVRPQ0lUT0VQYWZDRUo1X3Q?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "cigar-industry-report-edition-720-12-19-26"
+    },
     {
       "published_at": "2026-12-19T01:42:22+00:00",
       "updated_at": "2026-12-19T01:42:22+00:00",
@@ -23,6 +46,29 @@
       },
       "confirmed_by": [],
       "id": "sean-williams-departing-stg-cigar-news"
+    },
+    {
+      "published_at": "2026-12-19T01:42:22+00:00",
+      "updated_at": "2026-12-19T01:42:22+00:00",
+      "title": "Fuente Fuente Opus X 25th Anniversary Rare Finds Titans of Tobacco (Toro) | Agile Cigar Review",
+      "summary": "Läs hela artikeln hos Cigar Coop (originalspråk, se länk).",
+      "category": [
+        "Test & betyg"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "Cigar Coop",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMTNPaU9vTWdwZ2U5bHBMVm9uak9Idl95Y3pwYmlPMFR1ZWxoTUFvbEh0OHVVcE1vRjRTdjBqcGVZUmcwdmRqZmZzU0dqa2gteDBBOW1XVmFGT1diblU4SVF1N3BfZkt1aUkyR3FsQ2FhN1d0RXBSSFV3clZrdjZYMGJfTHNwM0JvWTFvamJ5dnV0YU90bTZIRkdVVUNRVWlHMzZtUmNDSkt2ZVE5dWxhRFJRMGN6R1JSV2tNMzB3bTY4MWl5?oc=5"
+        }
+      ],
+      "main_source": {
+        "name": "Cigar Coop",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMTNPaU9vTWdwZ2U5bHBMVm9uak9Idl95Y3pwYmlPMFR1ZWxoTUFvbEh0OHVVcE1vRjRTdjBqcGVZUmcwdmRqZmZzU0dqa2gteDBBOW1XVmFGT1diblU4SVF1N3BfZkt1aUkyR3FsQ2FhN1d0RXBSSFV3clZrdjZYMGJfTHNwM0JvWTFvamJ5dnV0YU90bTZIRkdVVUNRVWlHMzZtUmNDSkt2ZVE5dWxhRFJRMGN6R1JSV2tNMzB3bTY4MWl5?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "fuente-fuente-opus-x-25th-anniversary-rare-finds-titans-of-tobacco-toro-agile-cigar-review"
     },
     {
       "published_at": "2026-12-18T21:57:16+00:00",
@@ -682,29 +728,6 @@
       },
       "confirmed_by": [],
       "id": "artista-taishan-gets-launch-in-hong-kong-cigar-news"
-    },
-    {
-      "published_at": "2026-12-09T13:01:58+00:00",
-      "updated_at": "2026-12-09T13:01:58+00:00",
-      "title": "Artesano Del Tobacco Unveils El Pulpo Corona Gorda",
-      "summary": "Läs hela artikeln hos Cigar Journal (originalspråk, se länk).",
-      "category": [
-        "Nya utgåvor"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "Cigar Journal",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnBtNV9uNGE3bFBLeXU0bHR2YkEtVW9jaktlaWZkZnE3SW5zLTR2RjM0QjV1MGVVOFZHN0YtTnJoQUdjLVRDaUZaZW1OQ0JkbVFwMWdGU0tPYlJjVzRGQWtQaGFIRVB0SUlLTzRfUTNsaVVEb0hMckdYVmF1VHJaUkVEV2ZJMWc?oc=5"
-        }
-      ],
-      "main_source": {
-        "name": "Cigar Journal",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnBtNV9uNGE3bFBLeXU0bHR2YkEtVW9jaktlaWZkZnE3SW5zLTR2RjM0QjV1MGVVOFZHN0YtTnJoQUdjLVRDaUZaZW1OQ0JkbVFwMWdGU0tPYlJjVzRGQWtQaGFIRVB0SUlLTzRfUTNsaVVEb0hMckdYVmF1VHJaUkVEV2ZJMWc?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "artesano-del-tobacco-unveils-el-pulpo-corona-gorda"
     }
   ]
 }
