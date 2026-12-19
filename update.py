@@ -785,8 +785,8 @@ def main() -> int:
             print(f"WARN {source['name']}: {exc}")
 
     if not collected:
-        print("Inga färska nyheter hämtades; behåller befintlig news.json.")
-        return 0
+        print("ERROR: Inga färska nyheter hämtades; behåller befintlig news.json.")
+        return 1
 
     merged = merge_stories(collected)
 
@@ -808,8 +808,8 @@ def main() -> int:
             break
 
     if not selected:
-        print("Inga godkända nyheter kvar efter filtrering; behåller befintlig news.json.")
-        return 0
+        print("ERROR: Inga godkända nyheter kvar efter filtrering; behåller befintlig news.json.")
+        return 1
 
     enrich_selected(selected)
 
