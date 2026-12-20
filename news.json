@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T20:14:26.196591+00:00",
+  "updated_at": "2026-12-20T10:46:57.789201+00:00",
   "items": [
     {
       "published_at": "2026-12-19T19:00:05+00:00",
@@ -551,6 +551,38 @@
       "id": "warped-cigars-now-distributing-el-titan-de-bronze"
     },
     {
+      "published_at": "2026-12-14T13:56:24+00:00",
+      "updated_at": "2026-12-14T13:56:24+00:00",
+      "title": "The Davidoff Winston Churchill Limited Edition 2027",
+      "summary": "The seventh release in the celebrated Zodiac collection honors the Year of the Goat through five generations of craftsmanship, exceptional tobacco, and a deep connection to the land",
+      "category": [
+        "Nya utgåvor"
+      ],
+      "status": "Bekräftad av flera källor",
+      "image": "",
+      "sources": [
+        {
+          "name": "Cigar Journal",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY2FlSFFtUGpBMnQ3azJoS2I2UzVvR2FzdHZuZkU3TTNoOGxKTGtPU09KTy1QU080NkptVUFFS3MwZDQ2aXI2R2s4MXlQZndHV3lvREM3Qm9HaXA1OEZiMWNBTjhYVFpJQ3poeEpISzh5RWlrT3FsNmduNWVmZ1dpMGJJakhsYVJt?oc=5"
+        },
+        {
+          "name": "Cigar Coop",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcUZQMUV2UWJVVUhReUZFRVJuR0ZTMlZSa2xYVEJobmpTejFEcTBCTkdFVm12MUZtb081MXlJNFo0VElURGo0Q1h4ckRCeUVBMUVaSVZoRVo1QWE5NnRxTDVZR1c2RTlVbS16akp4NW5GOGh3el9ucFZmTmhPRDZhQVhjQnlCSVhtQ0k1OUtIbkp1SXFNZnJNNWoyOUpEWl9WQno4d0dibw?oc=5"
+        }
+      ],
+      "main_source": {
+        "name": "Cigar Journal",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY2FlSFFtUGpBMnQ3azJoS2I2UzVvR2FzdHZuZkU3TTNoOGxKTGtPU09KTy1QU080NkptVUFFS3MwZDQ2aXI2R2s4MXlQZndHV3lvREM3Qm9HaXA1OEZiMWNBTjhYVFpJQ3poeEpISzh5RWlrT3FsNmduNWVmZ1dpMGJJakhsYVJt?oc=5"
+      },
+      "confirmed_by": [
+        {
+          "name": "Cigar Coop",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcUZQMUV2UWJVVUhReUZFRVJuR0ZTMlZSa2xYVEJobmpTejFEcTBCTkdFVm12MUZtb081MXlJNFo0VElURGo0Q1h4ckRCeUVBMUVaSVZoRVo1QWE5NnRxTDVZR1c2RTlVbS16akp4NW5GOGh3el9ucFZmTmhPRDZhQVhjQnlCSVhtQ0k1OUtIbkp1SXFNZnJNNWoyOUpEWl9WQno4d0dibw?oc=5"
+        }
+      ],
+      "id": "the-davidoff-winston-churchill-limited-edition-2027"
+    },
+    {
       "published_at": "2026-12-14T12:05:04+00:00",
       "updated_at": "2026-12-14T12:05:04+00:00",
       "title": "Last Cast 2026 Returns",
@@ -661,29 +693,6 @@
       "id": "three-new-humidor-supreme-cabinet-humidors-ship"
     },
     {
-      "published_at": "2026-12-11T15:03:08+00:00",
-      "updated_at": "2026-12-11T15:03:08+00:00",
-      "title": "Cigar Aficionado’s 2026 Holiday Gift Guide",
-      "summary": "Läs hela artikeln hos Cigar Aficionado (originalspråk, se länk).",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "Cigar Aficionado",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQemtCdzhDMUdqazFxTnhfOElCRVN0YWtNUXFtam12aWVwZVVfQ1VsVm84NGlULVhZdGZpTGFvbzlRRXp1TmUwUzMwM3ZMQzlNS0M0OVJucDktS3pIYVRVcEdUOUNMb05xYl91UENpcUF3QXk2SlYyWmdYTnMtSVFLQm9rSU13eDZf?oc=5"
-        }
-      ],
-      "main_source": {
-        "name": "Cigar Aficionado",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQemtCdzhDMUdqazFxTnhfOElCRVN0YWtNUXFtam12aWVwZVVfQ1VsVm84NGlULVhZdGZpTGFvbzlRRXp1TmUwUzMwM3ZMQzlNS0M0OVJucDktS3pIYVRVcEdUOUNMb05xYl91UENpcUF3QXk2SlYyWmdYTnMtSVFLQm9rSU13eDZf?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "cigar-aficionado-s-2026-holiday-gift-guide"
-    },
-    {
       "published_at": "2026-12-11T09:27:59+00:00",
       "updated_at": "2026-12-11T09:27:59+00:00",
       "title": "Colección Oro No.1",
@@ -728,29 +737,6 @@
       },
       "confirmed_by": [],
       "id": "pca-connect-asia-concludes-inaugural-event-in-hong-kong"
-    },
-    {
-      "published_at": "2026-12-10T01:35:33+00:00",
-      "updated_at": "2026-12-10T01:35:33+00:00",
-      "title": "Artista Taishan Gets Launch in Hong Kong | Cigar News",
-      "summary": "Läs hela artikeln hos Cigar Coop (originalspråk, se länk).",
-      "category": [
-        "Nya utgåvor"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "Cigar Coop",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ1ZLNkpXQ0R5b3JNSFZrVzdrTm4yWGlQRXI2WEszRE5KeVB1bmg5cmFkZWo4X01NM0NpcFRKenc4em5RNTMwZU9pLWVwZnotc28tWFRndUl2VXRVNnJScHlSYjVsNk1WWmJjb1ZybVFPOFN1dXdoWkRIRzRmZGVHOFQ0Z2pSWGV1blc4d3Y2YzM?oc=5"
-        }
-      ],
-      "main_source": {
-        "name": "Cigar Coop",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ1ZLNkpXQ0R5b3JNSFZrVzdrTm4yWGlQRXI2WEszRE5KeVB1bmg5cmFkZWo4X01NM0NpcFRKenc4em5RNTMwZU9pLWVwZnotc28tWFRndUl2VXRVNnJScHlSYjVsNk1WWmJjb1ZybVFPOFN1dXdoWkRIRzRmZGVHOFQ0Z2pSWGV1blc4d3Y2YzM?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "artista-taishan-gets-launch-in-hong-kong-cigar-news"
     }
   ]
 }
