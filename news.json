@@ -1,6 +1,121 @@
 {
-  "updated_at": "2026-12-20T20:33:54.658006+00:00",
+  "updated_at": "2026-12-21T12:55:06.767494+00:00",
   "items": [
+    {
+      "published_at": "2026-12-21T10:54:50+00:00",
+      "updated_at": "2026-12-21T10:54:50+00:00",
+      "title": "Payne-Mason Cigars",
+      "summary": "For more than two decades, Payne-Mason Cigars has been a family-owned boutique cigar company focused on traditional cigar making and handcrafted production",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "https://media.cigarjournal.com/paynneeee.gif",
+      "sources": [
+        {
+          "name": "Cigar Journal",
+          "url": "https://www.cigarjournal.com/payne-mason-cigars/"
+        }
+      ],
+      "main_source": {
+        "name": "Cigar Journal",
+        "url": "https://www.cigarjournal.com/payne-mason-cigars/"
+      },
+      "confirmed_by": [],
+      "id": "payne-mason-cigars"
+    },
+    {
+      "published_at": "2026-12-21T10:21:14+00:00",
+      "updated_at": "2026-12-21T10:21:14+00:00",
+      "title": "Sean Williams to Depart Scandinavian Tobacco Group After Nine and a Half Years",
+      "summary": "After nine and a half years with Scandinavian Tobacco Group, Sean Williams will be pursuing the next chapter of his career, with his final day at STG set for January 8, 2027",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "Cigar Journal",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcXVZQzFlQy1kMmdBSWdSWTBNR2ZJLWpJYXVaYkZqX05OVzJlRERuQzNrMGo0MWZIZmVIZndLS1NwR0FxSnptMVk2d1JleWtpUklCenhFRlNfbEgwc2tYTi1feGVNR1JqSll6SFBRQl9NRFMtTTNrVG5OckNzQkxLQ0ZKd3RTMk1Qdi13Z2JsYjhNbmRZTDMzOENLNlYwUjFtWnoxZ2xOZ2xueWNa?oc=5"
+        }
+      ],
+      "main_source": {
+        "name": "Cigar Journal",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcXVZQzFlQy1kMmdBSWdSWTBNR2ZJLWpJYXVaYkZqX05OVzJlRERuQzNrMGo0MWZIZmVIZndLS1NwR0FxSnptMVk2d1JleWtpUklCenhFRlNfbEgwc2tYTi1feGVNR1JqSll6SFBRQl9NRFMtTTNrVG5OckNzQkxLQ0ZKd3RTMk1Qdi13Z2JsYjhNbmRZTDMzOENLNlYwUjFtWnoxZ2xOZ2xueWNa?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "sean-williams-to-depart-scandinavian-tobacco-group-after-nine-and-a-half-years"
+    },
+    {
+      "published_at": "2026-12-21T08:45:51+00:00",
+      "updated_at": "2026-12-21T08:45:51+00:00",
+      "title": "The Goat Cigar Lounge | Inverness, Florida",
+      "summary": "The lounge itself is a beautifully refurbished house with elegant furniture and exceptional smoke ventilation to keep the air clean as people enjoy their smoke",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "Cigar Journal",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43RGdyaXlnTjVqVkp4dFdNaHJXNFpXLVpLYl85XzJBSUZveVJDQ1NiWm4ySmV5R2tfZThkNFBDMnNaaFRBZGo5dVBZbFhyZWtFRXJxWnFMY0RLTFZZWkZvOE00REdCbVhVeExlYmNEeG4ydjdVSzI5cw?oc=5"
+        }
+      ],
+      "main_source": {
+        "name": "Cigar Journal",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43RGdyaXlnTjVqVkp4dFdNaHJXNFpXLVpLYl85XzJBSUZveVJDQ1NiWm4ySmV5R2tfZThkNFBDMnNaaFRBZGo5dVBZbFhyZWtFRXJxWnFMY0RLTFZZWkZvOE00REdCbVhVeExlYmNEeG4ydjdVSzI5cw?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "the-goat-cigar-lounge-inverness-florida"
+    },
+    {
+      "published_at": "2026-12-21T08:41:07+00:00",
+      "updated_at": "2026-12-21T08:41:07+00:00",
+      "title": "Cigar Bella: Bringing Live Cigar Rolling to Events Throughout the US",
+      "summary": "Founded in 2014 by Katrina Kelley, Cigar Bella is a woman-owned live cigar-rolling company that has been part of more than 5,000 events. What started as a small business has grown into a team of professional cigar rollers",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "Cigar Journal",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRmpzRmNBc2k4bnBFQUFSLXVLWmJKM254b1k3VF9RX1p1OENkd3RYdmJreDZjbUYzaWRRWWlvUDhyU2tIUTlLYTNEek9fTWJBdEtNNlNFa3VFSGJSQnE0OVhNRms0Y1pUUDZnSTZVMlBEcEdpX3JyUHlzb2xhQmhlcndfcjlYTGJfRGZYWkp2Ql95U19OQmh5VG83TnZPQQ?oc=5"
+        }
+      ],
+      "main_source": {
+        "name": "Cigar Journal",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRmpzRmNBc2k4bnBFQUFSLXVLWmJKM254b1k3VF9RX1p1OENkd3RYdmJreDZjbUYzaWRRWWlvUDhyU2tIUTlLYTNEek9fTWJBdEtNNlNFa3VFSGJSQnE0OVhNRms0Y1pUUDZnSTZVMlBEcEdpX3JyUHlzb2xhQmhlcndfcjlYTGJfRGZYWkp2Ql95U19OQmh5VG83TnZPQQ?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "cigar-bella-bringing-live-cigar-rolling-to-events-throughout-the-us"
+    },
+    {
+      "published_at": "2026-12-20T22:56:25+00:00",
+      "updated_at": "2026-12-20T22:56:25+00:00",
+      "title": "Buenaventura Maduro 554 LE 2026",
+      "summary": "Even though the Buenaventura line is value-oriented, it still gets limited editions like lines with higher price tags. In this case, tobacco limited production to just 2,000 cigars. The post Buenaventura Maduro 554 LE 2026 appeared first on halfwheel",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "halfwheel",
+          "url": "https://halfwheel.com/buenaventura-maduro-554-le-2026/492688/"
+        }
+      ],
+      "main_source": {
+        "name": "halfwheel",
+        "url": "https://halfwheel.com/buenaventura-maduro-554-le-2026/492688/"
+      },
+      "confirmed_by": [],
+      "id": "buenaventura-maduro-554-le-2026"
+    },
     {
       "published_at": "2026-12-19T19:00:05+00:00",
       "updated_at": "2026-12-19T19:00:05+00:00",
@@ -216,19 +331,28 @@
       "category": [
         "Nyheter"
       ],
-      "status": "Trovärdig källa",
+      "status": "Bekräftad av flera källor",
       "image": "",
       "sources": [
         {
           "name": "halfwheel",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdGVkQ2NHTlNQOExUemxvS3dfTWlQb2xsTmZBaE11anAzYTU4UDF1LVFXRDNMdlJhNS1teGprbFZhVVFjRkJ0cHZpSWVDZFk2b01qVjF5SzRfMHJ2dU44R1l0ZFIwNm9jRFlycm5QZ1ozLTZ4Vy1Ld3N6djUtMWktUFBzX2xhNmRBd2pUcTZXVnJqUQ?oc=5"
+        },
+        {
+          "name": "Cigar Journal",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbjRnaFhZQVVWNm9xR1Z6N0QzV0luNndiSExNWWdtbHplQW8zUjZyWUVCYjdLdkVrZ2hVZXQ1RTVuM1JfQ1FwQ0E0Y3NQdlFPZmVPWWRmUjFwXzVKT3JJeENfWk05b1ZPT1FIQWZERzduaER5WlBCQ3JqNnR6NzVWS2h3?oc=5"
         }
       ],
       "main_source": {
         "name": "halfwheel",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdGVkQ2NHTlNQOExUemxvS3dfTWlQb2xsTmZBaE11anAzYTU4UDF1LVFXRDNMdlJhNS1teGprbFZhVVFjRkJ0cHZpSWVDZFk2b01qVjF5SzRfMHJ2dU44R1l0ZFIwNm9jRFlycm5QZ1ozLTZ4Vy1Ld3N6djUtMWktUFBzX2xhNmRBd2pUcTZXVnJqUQ?oc=5"
       },
-      "confirmed_by": [],
+      "confirmed_by": [
+        {
+          "name": "Cigar Journal",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbjRnaFhZQVVWNm9xR1Z6N0QzV0luNndiSExNWWdtbHplQW8zUjZyWUVCYjdLdkVrZ2hVZXQ1RTVuM1JfQ1FwQ0E0Y3NQdlFPZmVPWWRmUjFwXzVKT3JJeENfWk05b1ZPT1FIQWZERzduaER5WlBCQ3JqNnR6NzVWS2h3?oc=5"
+        }
+      ],
       "id": "paul-garmirian-35th-anniversary-short-robusto-goes-on-sale"
     },
     {
@@ -278,38 +402,6 @@
       "id": "vector-adding-four-colors-to-ironquad-lighter"
     },
     {
-      "published_at": "2026-12-17T19:17:57+00:00",
-      "updated_at": "2026-12-17T19:17:57+00:00",
-      "title": "El Septimo Announces Presidential Collection of Accessories",
-      "summary": "The collection will be released throughout 2027 and includes lighters, cutters, and the refrigerated ashtray that was announced in 2025. The humidor and accessory cabinet is scheduled to be released in February, with orders currently being taken for them. The post El Septimo Announces Presidential Collection of Accessories appeared first on halfwheel",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Bekräftad av flera källor",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://halfwheel.com/el-septimo-announces-presidential-collection-of-accessories/492562/"
-        },
-        {
-          "name": "Cigar Coop",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR0V3eU1EbUMydmFTREpBX2NtUHNqSkptaEN2bjJEc2xBeTJRWkloLWkxUmxFZ2gya3JFd0dDZ1RYcF9GeDJsYlhtTWxKWm5SNnpJek9LcElseUJfX0dkWkpnaWc4X2dYZTZURHZ1ZmQxNjY1RmhVUl8zRW51R2I0aHNmOFpnSkt3LUEzUlVPT2R4OWRqbEE4a3NLMVdxRkZwcXE5VmhEaUJ1TEpsUnZoMzVEU2Utdw?oc=5"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://halfwheel.com/el-septimo-announces-presidential-collection-of-accessories/492562/"
-      },
-      "confirmed_by": [
-        {
-          "name": "Cigar Coop",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR0V3eU1EbUMydmFTREpBX2NtUHNqSkptaEN2bjJEc2xBeTJRWkloLWkxUmxFZ2gya3JFd0dDZ1RYcF9GeDJsYlhtTWxKWm5SNnpJek9LcElseUJfX0dkWkpnaWc4X2dYZTZURHZ1ZmQxNjY1RmhVUl8zRW51R2I0aHNmOFpnSkt3LUEzUlVPT2R4OWRqbEE4a3NLMVdxRkZwcXE5VmhEaUJ1TEpsUnZoMzVEU2Utdw?oc=5"
-        }
-      ],
-      "id": "el-septimo-announces-presidential-collection-of-accessories"
-    },
-    {
       "published_at": "2026-12-17T18:54:28+00:00",
       "updated_at": "2026-12-17T18:54:28+00:00",
       "title": "#24 2026 Cigar of the Year: La Flor Dominicana Suave Grand Maduro No 5 (2025)",
@@ -333,27 +425,27 @@
       "id": "24-2026-cigar-of-the-year-la-flor-dominicana-suave-grand-maduro-no-5-2025"
     },
     {
-      "published_at": "2026-12-17T13:00:32+00:00",
-      "updated_at": "2026-12-17T13:00:32+00:00",
-      "title": "Boveda Increasing Some Prices for 2027",
-      "summary": "The company's standard 60-gram packs, rated to humidify up to 25 cigars, will have a minor price increase. Smaller packs and the large 320-gram pack are not part of the price increase. The post Boveda Increasing Some Prices for 2027 appeared first on halfwheel",
+      "published_at": "2026-12-16T22:47:58+00:00",
+      "updated_at": "2026-12-16T22:47:58+00:00",
+      "title": "El Septimo Geneva Launching Presidential Collection Accessories Line | Cigar News",
+      "summary": "Läs hela artikeln hos Cigar Coop (originalspråk, se länk).",
       "category": [
-        "Nyheter"
+        "Nya utgåvor"
       ],
       "status": "Trovärdig källa",
       "image": "",
       "sources": [
         {
-          "name": "halfwheel",
-          "url": "https://halfwheel.com/boveda-increasing-some-prices-for-2027/492527/"
+          "name": "Cigar Coop",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR0V3eU1EbUMydmFTREpBX2NtUHNqSkptaEN2bjJEc2xBeTJRWkloLWkxUmxFZ2gya3JFd0dDZ1RYcF9GeDJsYlhtTWxKWm5SNnpJek9LcElseUJfX0dkWkpnaWc4X2dYZTZURHZ1ZmQxNjY1RmhVUl8zRW51R2I0aHNmOFpnSkt3LUEzUlVPT2R4OWRqbEE4a3NLMVdxRkZwcXE5VmhEaUJ1TEpsUnZoMzVEU2Utdw?oc=5"
         }
       ],
       "main_source": {
-        "name": "halfwheel",
-        "url": "https://halfwheel.com/boveda-increasing-some-prices-for-2027/492527/"
+        "name": "Cigar Coop",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR0V3eU1EbUMydmFTREpBX2NtUHNqSkptaEN2bjJEc2xBeTJRWkloLWkxUmxFZ2gya3JFd0dDZ1RYcF9GeDJsYlhtTWxKWm5SNnpJek9LcElseUJfX0dkWkpnaWc4X2dYZTZURHZ1ZmQxNjY1RmhVUl8zRW51R2I0aHNmOFpnSkt3LUEzUlVPT2R4OWRqbEE4a3NLMVdxRkZwcXE5VmhEaUJ1TEpsUnZoMzVEU2Utdw?oc=5"
       },
       "confirmed_by": [],
-      "id": "boveda-increasing-some-prices-for-2027"
+      "id": "el-septimo-geneva-launching-presidential-collection-accessories-line-cigar-news"
     },
     {
       "published_at": "2026-12-16T17:02:58+00:00",
@@ -448,48 +540,8 @@
       "id": "jre-tobacco-co-releases-aladino-njpca"
     },
     {
-      "published_at": "2026-12-15T13:13:23+00:00",
-      "updated_at": "2026-12-15T13:13:23+00:00",
-      "title": "Aganorsa Leaf Fumas Coming in Q1 2027",
-      "summary": "Läs hela artikeln hos halfwheel (originalspråk, se länk).",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Bekräftad av flera källor",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16ZDg4TnZEelBjblJsQVJJSmFVaDEzNDZIdWlFTjBlemhrQ1M4U2UydnJUSWpjU29mWWZQYlNwXzk1UzczdkNZaVloVmlDUGVYblRiTDVyZDE0bUtxNjZkcmtuZG9pTl9MQUwwcEFEQ0tHTHphc3c?oc=5"
-        },
-        {
-          "name": "Cigar Aficionado",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZzdBYzdIdml5SjZyZGJrOGwtOTNxakdaemR5cThqUGpldkxIVHk0cFVJaTdyOGJtWGJoSXhBbEtmZTZkSmc5STBDaXMyNGljVEdRN3FBR1k3UXBhbVlEYWJRclNqdnlCZFBFNHpybVFzQlU5NUU0aTQ0Tm5zNmVGdG9EamplVnBMdVFmOENFZzVBVEE?oc=5"
-        },
-        {
-          "name": "Cigar Coop",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZGtDS3dmbFloaTJoT0FQSzR4dzB5TlkxYXpiZXB3Z0EtWUlZcm1ra3RkZm12cGVZajd0M0lZVlZXaER2VmJ5bVJyc2t6YnF6V25hR1NtS01LV1N0cm54N3A1bDZNa0dHZE1MOC1oSWV1OTFEbFFNRjBvZlBYY2d2RWlQUkJDb1hKVV8tdDVRREt2MkxHeXFFb0pn?oc=5"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16ZDg4TnZEelBjblJsQVJJSmFVaDEzNDZIdWlFTjBlemhrQ1M4U2UydnJUSWpjU29mWWZQYlNwXzk1UzczdkNZaVloVmlDUGVYblRiTDVyZDE0bUtxNjZkcmtuZG9pTl9MQUwwcEFEQ0tHTHphc3c?oc=5"
-      },
-      "confirmed_by": [
-        {
-          "name": "Cigar Aficionado",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZzdBYzdIdml5SjZyZGJrOGwtOTNxakdaemR5cThqUGpldkxIVHk0cFVJaTdyOGJtWGJoSXhBbEtmZTZkSmc5STBDaXMyNGljVEdRN3FBR1k3UXBhbVlEYWJRclNqdnlCZFBFNHpybVFzQlU5NUU0aTQ0Tm5zNmVGdG9EamplVnBMdVFmOENFZzVBVEE?oc=5"
-        },
-        {
-          "name": "Cigar Coop",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZGtDS3dmbFloaTJoT0FQSzR4dzB5TlkxYXpiZXB3Z0EtWUlZcm1ra3RkZm12cGVZajd0M0lZVlZXaER2VmJ5bVJyc2t6YnF6V25hR1NtS01LV1N0cm54N3A1bDZNa0dHZE1MOC1oSWV1OTFEbFFNRjBvZlBYY2d2RWlQUkJDb1hKVV8tdDVRREt2MkxHeXFFb0pn?oc=5"
-        }
-      ],
-      "id": "aganorsa-leaf-fumas-coming-in-q1-2027"
-    },
-    {
-      "published_at": "2026-12-14T20:46:53+00:00",
-      "updated_at": "2026-12-14T20:46:53+00:00",
+      "published_at": "2026-12-14T20:46:54+00:00",
+      "updated_at": "2026-12-14T20:46:54+00:00",
       "title": "Ernesto Perez-Carrillo Jr.’s 75th Birthday Humidor Coming Later This Month",
       "summary": "A 75th Birthday Celebration. 56 Years of Cigar Making. Only 75 Humidors",
       "category": [
@@ -551,6 +603,38 @@
       "id": "warped-cigars-now-distributing-el-titan-de-bronze"
     },
     {
+      "published_at": "2026-12-14T19:05:19+00:00",
+      "updated_at": "2026-12-14T19:05:19+00:00",
+      "title": "New Supreme Leaf Offshoot, Fumas From Aganorsa Leaf",
+      "summary": "Läs hela artikeln hos Cigar Aficionado (originalspråk, se länk).",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Bekräftad av flera källor",
+      "image": "",
+      "sources": [
+        {
+          "name": "Cigar Aficionado",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZzdBYzdIdml5SjZyZGJrOGwtOTNxakdaemR5cThqUGpldkxIVHk0cFVJaTdyOGJtWGJoSXhBbEtmZTZkSmc5STBDaXMyNGljVEdRN3FBR1k3UXBhbVlEYWJRclNqdnlCZFBFNHpybVFzQlU5NUU0aTQ0Tm5zNmVGdG9EamplVnBMdVFmOENFZzVBVEE?oc=5"
+        },
+        {
+          "name": "Cigar Coop",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZGtDS3dmbFloaTJoT0FQSzR4dzB5TlkxYXpiZXB3Z0EtWUlZcm1ra3RkZm12cGVZajd0M0lZVlZXaER2VmJ5bVJyc2t6YnF6V25hR1NtS01LV1N0cm54N3A1bDZNa0dHZE1MOC1oSWV1OTFEbFFNRjBvZlBYY2d2RWlQUkJDb1hKVV8tdDVRREt2MkxHeXFFb0pn?oc=5"
+        }
+      ],
+      "main_source": {
+        "name": "Cigar Aficionado",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZzdBYzdIdml5SjZyZGJrOGwtOTNxakdaemR5cThqUGpldkxIVHk0cFVJaTdyOGJtWGJoSXhBbEtmZTZkSmc5STBDaXMyNGljVEdRN3FBR1k3UXBhbVlEYWJRclNqdnlCZFBFNHpybVFzQlU5NUU0aTQ0Tm5zNmVGdG9EamplVnBMdVFmOENFZzVBVEE?oc=5"
+      },
+      "confirmed_by": [
+        {
+          "name": "Cigar Coop",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZGtDS3dmbFloaTJoT0FQSzR4dzB5TlkxYXpiZXB3Z0EtWUlZcm1ra3RkZm12cGVZajd0M0lZVlZXaER2VmJ5bVJyc2t6YnF6V25hR1NtS01LV1N0cm54N3A1bDZNa0dHZE1MOC1oSWV1OTFEbFFNRjBvZlBYY2d2RWlQUkJDb1hKVV8tdDVRREt2MkxHeXFFb0pn?oc=5"
+        }
+      ],
+      "id": "new-supreme-leaf-offshoot-fumas-from-aganorsa-leaf"
+    },
+    {
       "published_at": "2026-12-14T13:56:24+00:00",
       "updated_at": "2026-12-14T13:56:24+00:00",
       "title": "The Davidoff Winston Churchill Limited Edition 2027",
@@ -572,6 +656,29 @@
       },
       "confirmed_by": [],
       "id": "the-davidoff-winston-churchill-limited-edition-2027"
+    },
+    {
+      "published_at": "2026-12-14T12:11:13+00:00",
+      "updated_at": "2026-12-14T12:11:13+00:00",
+      "title": "Quality Importers Ships Three New Humidor Supreme Commercial Humidors",
+      "summary": "Quality Importers Trading Company ships three new additions to its extensive Humidor Supreme® line of commercial display humidors",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "Cigar Journal",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWm5hNTZ1RFJXRjZrWVYyTUJfVWEwcHR6R1pIbkVYVllXalVaR2JQTDllbG1hM05oQnJlYk1sSVRSTkFfbWpsdzQ4MEVVLXlDOF9zNEdaNzlIV05OeDM4eVJZd2FMbGpKZjNzc2d6OXZzcE1xVlpYRHpOSE9MejZiTUp4OW1Cbk1teV9mYVV2VXo0NlJiVmE4MXpRWmo4a3d5?oc=5"
+        }
+      ],
+      "main_source": {
+        "name": "Cigar Journal",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWm5hNTZ1RFJXRjZrWVYyTUJfVWEwcHR6R1pIbkVYVllXalVaR2JQTDllbG1hM05oQnJlYk1sSVRSTkFfbWpsdzQ4MEVVLXlDOF9zNEdaNzlIV05OeDM4eVJZd2FMbGpKZjNzc2d6OXZzcE1xVlpYRHpOSE9MejZiTUp4OW1Cbk1teV9mYVV2VXo0NlJiVmE4MXpRWmo4a3d5?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "quality-importers-ships-three-new-humidor-supreme-commercial-humidors"
     },
     {
       "published_at": "2026-12-14T12:05:04+00:00",
@@ -650,61 +757,6 @@
         }
       ],
       "id": "asian-cigar-market-pioneer-eric-piras-passes-away"
-    },
-    {
-      "published_at": "2026-12-11T21:34:39+00:00",
-      "updated_at": "2026-12-11T21:34:39+00:00",
-      "title": "Three New Humidor Supreme Cabinet Humidors Ship",
-      "summary": "Quality Importers Trading Company ships three new additions to its extensive Humidor Supreme® line of commercial display humidors",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Bekräftad av flera källor",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY0cydFdGaVAwNFprR1o3TlN0V3R1LWt6MFg0QkxfUkZ6MnYxR01FM2RaVDU1Zk5paXc5MXI2S2dBSU5TaGltYndac3poWTZsRFE4WFJJVzVyd0lCMzJGV2tTZmlBZjRxWk9DOGdtejFIMWkzNXNMUVAxaS1adTJ1YnZUZmw?oc=5"
-        },
-        {
-          "name": "Cigar Journal",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWm5hNTZ1RFJXRjZrWVYyTUJfVWEwcHR6R1pIbkVYVllXalVaR2JQTDllbG1hM05oQnJlYk1sSVRSTkFfbWpsdzQ4MEVVLXlDOF9zNEdaNzlIV05OeDM4eVJZd2FMbGpKZjNzc2d6OXZzcE1xVlpYRHpOSE9MejZiTUp4OW1Cbk1teV9mYVV2VXo0NlJiVmE4MXpRWmo4a3d5?oc=5"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY0cydFdGaVAwNFprR1o3TlN0V3R1LWt6MFg0QkxfUkZ6MnYxR01FM2RaVDU1Zk5paXc5MXI2S2dBSU5TaGltYndac3poWTZsRFE4WFJJVzVyd0lCMzJGV2tTZmlBZjRxWk9DOGdtejFIMWkzNXNMUVAxaS1adTJ1YnZUZmw?oc=5"
-      },
-      "confirmed_by": [
-        {
-          "name": "Cigar Journal",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWm5hNTZ1RFJXRjZrWVYyTUJfVWEwcHR6R1pIbkVYVllXalVaR2JQTDllbG1hM05oQnJlYk1sSVRSTkFfbWpsdzQ4MEVVLXlDOF9zNEdaNzlIV05OeDM4eVJZd2FMbGpKZjNzc2d6OXZzcE1xVlpYRHpOSE9MejZiTUp4OW1Cbk1teV9mYVV2VXo0NlJiVmE4MXpRWmo4a3d5?oc=5"
-        }
-      ],
-      "id": "three-new-humidor-supreme-cabinet-humidors-ship"
-    },
-    {
-      "published_at": "2026-12-11T09:27:59+00:00",
-      "updated_at": "2026-12-11T09:27:59+00:00",
-      "title": "Colección Oro No.1",
-      "summary": "By pressing the 'I AM OF LEGAL AGE' button, I agree that I am of legal age for smoking and drinking in my country. Gis Colección Oro, the Golden Collection, is the brand’s premium reserve cigar line. Carefully blended with fine Dominican tobacco and Cuban-seed leaves. It combines the unique terroir of the Dominican Republic with the rich character of Cuban seed tobacco.",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "https://media.cigarjournal.com/4_white%20bg.png",
-      "sources": [
-        {
-          "name": "Cigar Journal",
-          "url": "https://www.cigarjournal.com/coleccion-oro-no-1/"
-        }
-      ],
-      "main_source": {
-        "name": "Cigar Journal",
-        "url": "https://www.cigarjournal.com/coleccion-oro-no-1/"
-      },
-      "confirmed_by": [],
-      "id": "colecci-n-oro-no-1"
     }
   ]
 }
