@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-24T21:57:49.322649+00:00",
+  "updated_at": "2026-12-25T12:08:55.347035+00:00",
   "items": [
+    {
+      "published_at": "2026-12-24T23:10:40+00:00",
+      "updated_at": "2026-12-24T23:10:40+00:00",
+      "title": "Martello’s Ortolan Getting New Vitolas, Wrapper Option",
+      "summary": "Martello debuted earlier this year with one limited edition toro sold in porcelain jar. Now the company is planning on building its core offerings with a half dozen SKUs. The post Martello’s Ortolan Getting New Vitolas, Wrapper Option appeared first on halfwheel",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "halfwheel",
+          "url": "https://halfwheel.com/martellos-ortolan-getting-new-vitolas-wrapper-option/493105/"
+        }
+      ],
+      "main_source": {
+        "name": "halfwheel",
+        "url": "https://halfwheel.com/martellos-ortolan-getting-new-vitolas-wrapper-option/493105/"
+      },
+      "confirmed_by": [],
+      "id": "martello-s-ortolan-getting-new-vitolas-wrapper-option"
+    },
     {
       "published_at": "2026-12-24T19:22:37+00:00",
       "updated_at": "2026-12-24T19:22:37+00:00",
@@ -277,29 +300,6 @@
       },
       "confirmed_by": [],
       "id": "eiroa-solera-goes-on-sale-in-spain"
-    },
-    {
-      "published_at": "2026-12-21T23:14:51+00:00",
-      "updated_at": "2026-12-21T23:14:51+00:00",
-      "title": "Isla del Cocodrilo Croc Bites",
-      "summary": "This is the shortest and thinnest vitola in the Isla del Cocodrilo line so far, and is the only box-pressed size as well. No crocodiles were harmed in the making of this review. The post Isla del Cocodrilo Croc Bites appeared first on halfwheel",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://halfwheel.com/isla-del-cocodrilo-croc-bites-2/492774/"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://halfwheel.com/isla-del-cocodrilo-croc-bites-2/492774/"
-      },
-      "confirmed_by": [],
-      "id": "isla-del-cocodrilo-croc-bites"
     },
     {
       "published_at": "2026-12-21T21:23:06+00:00",
@@ -710,28 +710,19 @@
       "category": [
         "Nyheter"
       ],
-      "status": "Bekräftad av flera källor",
+      "status": "Trovärdig källa",
       "image": "",
       "sources": [
         {
           "name": "Cigar Journal",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUl81aVN5ZlhxdE5QNkZkRWpiVmY1UFBnWjFWTEtCTDhxY3AyVTkyaG9JRlk1dnlnTC1Ib0RyeE1PX0tIdHFVWXBISXpKZ3BNVFlkRmZmd016WVNVMlNQZXNpNzJwZEx5NU1tQTlKbU5WMkN6VzlfSFZ2R1lQYkswUGV3?oc=5"
-        },
-        {
-          "name": "Cigar Coop",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcXJmZTRCLXNmYzJybG9aOEhTUWllN2ZiM25VMFlDSDdqb1BuRUs5NFpMOVp0TEo2YjREeWdqZE1Rako1NzhLUzZ5SHRUdlJUd01yUXRkVXhaRzA1TDJJal9RUWVEOWVUbFoxSDNUUGc3TzlyeEhSTEU1OC1fbkxiUFZ1b1lrVnFqR1lGRDFkQnJ2dng0RzZZ?oc=5"
         }
       ],
       "main_source": {
         "name": "Cigar Journal",
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUl81aVN5ZlhxdE5QNkZkRWpiVmY1UFBnWjFWTEtCTDhxY3AyVTkyaG9JRlk1dnlnTC1Ib0RyeE1PX0tIdHFVWXBISXpKZ3BNVFlkRmZmd016WVNVMlNQZXNpNzJwZEx5NU1tQTlKbU5WMkN6VzlfSFZ2R1lQYkswUGV3?oc=5"
       },
-      "confirmed_by": [
-        {
-          "name": "Cigar Coop",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcXJmZTRCLXNmYzJybG9aOEhTUWllN2ZiM25VMFlDSDdqb1BuRUs5NFpMOVp0TEo2YjREeWdqZE1Rako1NzhLUzZ5SHRUdlJUd01yUXRkVXhaRzA1TDJJal9RUWVEOWVUbFoxSDNUUGc3TzlyeEhSTEU1OC1fbkxiUFZ1b1lrVnFqR1lGRDFkQnJ2dng0RzZZ?oc=5"
-        }
-      ],
+      "confirmed_by": [],
       "id": "casa-carrillo-introduces-ernesto-s-756-humidor"
     }
   ]
