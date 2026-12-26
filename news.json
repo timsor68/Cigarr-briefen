@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T21:55:53.573717+00:00",
+  "updated_at": "2026-12-26T11:38:23.291619+00:00",
   "items": [
     {
       "published_at": "2026-12-25T21:00:42+00:00",
@@ -609,75 +609,6 @@
       },
       "confirmed_by": [],
       "id": "el-septimo-geneva-launching-presidential-collection-accessories-line-cigar-news"
-    },
-    {
-      "published_at": "2026-12-16T10:30:18+00:00",
-      "updated_at": "2026-12-16T10:30:18+00:00",
-      "title": "Pangea Cigars Introduces Friends Edition No. 1",
-      "summary": "Pangea Cigars announces the introduction and immediate availability of Friends Edition No. 1, a new 5 x 50 Robusto created in appreciation of the customers who have believed in and supported the brand since its introduction",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "Cigar Journal",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWW1qa2hVYm04bmJpZ3pqVmt3dDd5ekRlelc2ZjZHSGZtZFpURlQxMHdhUkJGeVFGbjJxaFR0OUM1c0RWMzBCeVF4MGMxbkNDR1BlUWVQbFl5Njg4cmsxSk8wWDBCd2Rfc3pOejkwVENpUFpiZXVjN255WjhISU5ieQ?oc=5"
-        }
-      ],
-      "main_source": {
-        "name": "Cigar Journal",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWW1qa2hVYm04bmJpZ3pqVmt3dDd5ekRlelc2ZjZHSGZtZFpURlQxMHdhUkJGeVFGbjJxaFR0OUM1c0RWMzBCeVF4MGMxbkNDR1BlUWVQbFl5Njg4cmsxSk8wWDBCd2Rfc3pOejkwVENpUFpiZXVjN255WjhISU5ieQ?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "pangea-cigars-introduces-friends-edition-no-1"
-    },
-    {
-      "published_at": "2026-12-16T08:41:53+00:00",
-      "updated_at": "2026-12-16T08:41:53+00:00",
-      "title": "Cigar Stacks",
-      "summary": "Cigar Stacks is the latest venture from Juan Panesso, who has spent two decades in the premium cigar business",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "https://media.cigarjournal.com/Cigar-Stacks.gif",
-      "sources": [
-        {
-          "name": "Cigar Journal",
-          "url": "https://www.cigarjournal.com/cigar-stacks/"
-        }
-      ],
-      "main_source": {
-        "name": "Cigar Journal",
-        "url": "https://www.cigarjournal.com/cigar-stacks/"
-      },
-      "confirmed_by": [],
-      "id": "cigar-stacks"
-    },
-    {
-      "published_at": "2026-12-15T23:35:31+00:00",
-      "updated_at": "2026-12-15T23:35:31+00:00",
-      "title": "JRE Tobacco Co. Releases Aladino NJPCA",
-      "summary": "Läs hela artikeln hos halfwheel (originalspråk, se länk).",
-      "category": [
-        "Nya utgåvor"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hcVVQRlJwLXF4bXR2WE1vMUpXbEZmQ1FtczZ6QS1QclFZclBjMnZtRk5ScGNDOENqOVJzS3g5bGVGV0VCcG5JSzVoSTkxLXUwOHg5QjlUdnNXS2RSNXQ5VXVLdkVhbk11SGR6NzNHSmZ2ZnAxbnc?oc=5"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hcVVQRlJwLXF4bXR2WE1vMUpXbEZmQ1FtczZ6QS1QclFZclBjMnZtRk5ScGNDOENqOVJzS3g5bGVGV0VCcG5JSzVoSTkxLXUwOHg5QjlUdnNXS2RSNXQ5VXVLdkVhbk11SGR6NzNHSmZ2ZnAxbnc?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "jre-tobacco-co-releases-aladino-njpca"
     }
   ]
 }
