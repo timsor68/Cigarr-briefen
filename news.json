@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-26T20:49:48.246139+00:00",
+  "updated_at": "2026-12-27T11:45:07.345131+00:00",
   "items": [
+    {
+      "published_at": "2026-12-26T21:37:14+00:00",
+      "updated_at": "2026-12-26T21:37:14+00:00",
+      "title": "Black Works Studio Shaolin 36th Chamber",
+      "summary": "Yes, there are three different wrappers covering this cigar. No, that is not usual for a Black Works Studio release. The post Black Works Studio Shaolin 36th Chamber appeared first on halfwheel",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "halfwheel",
+          "url": "https://halfwheel.com/black-works-studio-shaolin-36th-chamber/493124/"
+        }
+      ],
+      "main_source": {
+        "name": "halfwheel",
+        "url": "https://halfwheel.com/black-works-studio-shaolin-36th-chamber/493124/"
+      },
+      "confirmed_by": [],
+      "id": "black-works-studio-shaolin-36th-chamber"
+    },
     {
       "published_at": "2026-12-26T18:01:58+00:00",
       "updated_at": "2026-12-26T18:01:58+00:00",
@@ -302,29 +325,6 @@
       "id": "prime-time-special-edition-200-nick-nicholas-perdomo-perdomo-cigars"
     },
     {
-      "published_at": "2026-12-22T19:05:35+00:00",
-      "updated_at": "2026-12-22T19:05:35+00:00",
-      "title": "Weller by Cohiba 2026",
-      "summary": "This is the sixth consecutive year that the collaboration between the two companies has been released. broadleaf binder for the newest addition to the series was aged in barrels that previously held Weller C.Y.P.B. (“Craft Your Perfect Bourbon”) wheated straight bourbon whiskey.",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://halfwheel.com/weller-by-cohiba-2026/492855/"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://halfwheel.com/weller-by-cohiba-2026/492855/"
-      },
-      "confirmed_by": [],
-      "id": "weller-by-cohiba-2026"
-    },
-    {
       "published_at": "2026-12-22T18:44:47+00:00",
       "updated_at": "2026-12-22T18:44:47+00:00",
       "title": "CigarSmiths Launches With Two Releases | Cigar News",
@@ -586,29 +586,6 @@
       },
       "confirmed_by": [],
       "id": "24-2026-cigar-of-the-year-la-flor-dominicana-suave-grand-maduro-no-5-2025"
-    },
-    {
-      "published_at": "2026-12-16T22:47:58+00:00",
-      "updated_at": "2026-12-16T22:47:58+00:00",
-      "title": "El Septimo Geneva Launching Presidential Collection Accessories Line | Cigar News",
-      "summary": "Läs hela artikeln hos Cigar Coop (originalspråk, se länk).",
-      "category": [
-        "Nya utgåvor"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "Cigar Coop",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR0V3eU1EbUMydmFTREpBX2NtUHNqSkptaEN2bjJEc2xBeTJRWkloLWkxUmxFZ2gya3JFd0dDZ1RYcF9GeDJsYlhtTWxKWm5SNnpJek9LcElseUJfX0dkWkpnaWc4X2dYZTZURHZ1ZmQxNjY1RmhVUl8zRW51R2I0aHNmOFpnSkt3LUEzUlVPT2R4OWRqbEE4a3NLMVdxRkZwcXE5VmhEaUJ1TEpsUnZoMzVEU2Utdw?oc=5"
-        }
-      ],
-      "main_source": {
-        "name": "Cigar Coop",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR0V3eU1EbUMydmFTREpBX2NtUHNqSkptaEN2bjJEc2xBeTJRWkloLWkxUmxFZ2gya3JFd0dDZ1RYcF9GeDJsYlhtTWxKWm5SNnpJek9LcElseUJfX0dkWkpnaWc4X2dYZTZURHZ1ZmQxNjY1RmhVUl8zRW51R2I0aHNmOFpnSkt3LUEzUlVPT2R4OWRqbEE4a3NLMVdxRkZwcXE5VmhEaUJ1TEpsUnZoMzVEU2Utdw?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "el-septimo-geneva-launching-presidential-collection-accessories-line-cigar-news"
     }
   ]
 }
