@@ -25,7 +25,7 @@
 </header>
 <main class="page">
 <h1>Lanseringsarkiv 2026</h1>
-<p class="lead">Cigarrsläpp som vi bevakade under 2026. Priser och svensk tillgänglighet återger läget när uppgifterna samlades in. <a href="nyheter.html">Se Nyheter för den löpande bevakningen.</a></p>
+<p class="lead">Cigarrsläpp från 2026. Priser och svensk tillgänglighet återger läget när uppgifterna samlades in. <a href="nyheter.html">Se Nyheter för den löpande bevakningen.</a></p>
 
 <div class="news-updated" id="releasesUpdated"></div>
 <div class="news-status" id="releasesStatus" role="status">Laddar lanseringsarkivet…</div>
@@ -34,7 +34,7 @@
 <div class="news-empty" id="releasesEmpty" style="display:none">Inga släpp inlagda ännu.</div>
 
 <noscript>
-<div class="stub-note">Den här sidan kräver JavaScript. Innehållet hämtas från <code>nya-slapp.json</code>, som denna sida läser och visar.</div>
+<div class="stub-note">Aktivera JavaScript i webbläsaren för att visa lanseringsarkivet.</div>
 </noscript>
 
 
@@ -70,7 +70,7 @@ function renderRelease(r) {
   ].filter(([, v]) => v);
 
   const availClass = r.available_in_sweden ? "rating-badge" : "rating-badge low";
-  const availLabel = r.available_in_sweden ? "Fanns i Sverige vid kontrollen" : "Svensk tillgänglighet inte bekräftad vid kontrollen";
+  const availLabel = r.available_in_sweden ? "Fanns i Sverige vid bevakningen" : "Svensk tillgänglighet inte bekräftad vid bevakningen";
 
   const review = r.review || {};
   const reviewTagLabel = review.type === "own" ? "Cigarr-briefens smaktest"
@@ -113,7 +113,7 @@ async function loadReleases() {
     const data = await res.json();
 
     if (data.updated_at) {
-      document.getElementById("releasesUpdated").textContent = "Arkivets senaste genomgång: " + fmtDate(data.updated_at);
+      document.getElementById("releasesUpdated").textContent = "Arkiv uppdaterat: " + fmtDate(data.updated_at);
     }
 
     const releases = data.releases || [];

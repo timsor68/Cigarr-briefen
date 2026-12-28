@@ -25,7 +25,7 @@
 </header>
 <main class="page">
 <h1>Nyheter</h1>
-<p class="lead">Hämtas automatiskt flera gånger om dagen från svenska och internationella cigarrkällor. Sammanfattningar visas på originalspråk (oftast engelska) med tydlig källhänvisning och länk till originalartikeln.</p>
+<p class="lead">Nyheter från svenska och internationella cigarrkällor, uppdaterade flera gånger om dagen. Sammanfattningar visas på originalspråk, oftast engelska, med länk till originalartikeln.</p>
 
 <div class="news-toolbar">
 <div class="news-filters" id="newsFilters"></div>
@@ -37,12 +37,9 @@
 <div class="news-empty" id="newsEmpty" style="display:none">Inga nyheter matchar just nu. Prova ett annat filter, eller kom tillbaka lite senare.</div>
 
 <noscript>
-<div class="stub-note">Nyhetsflödet kräver JavaScript. Nyheterna hämtas automatiskt av ett bakgrundsjobb och sparas i <code>news.json</code>, som denna sida läser och visar.</div>
+<div class="stub-note">Aktivera JavaScript i webbläsaren för att visa nyheterna.</div>
 </noscript>
 
-<div class="stub-note">
-  Nyheterna samlas in automatiskt från källor som halfwheel, Cigar Journal, Cigar Snob Magazine och svenska Cigarrvärlden, filtreras för att sortera bort reklam och irrelevant innehåll, och slås ihop när flera källor rapporterar samma nyhet. Uppdateras flera gånger per dygn utan manuell inblandning.
-</div>
 </main>
 <footer class="site-footer">
   Cigarr-briefen — Redaktionellt oberoende, ingen marknadsföring av tobak.
@@ -146,7 +143,7 @@ async function loadNews() {
     }
 
     if (!newsData.items || !newsData.items.length) {
-      status.textContent = "Inga färska nyheter hämtade ännu — automatiken har inte körts eller inget nytt har publicerats i källorna på sistone.";
+      status.textContent = "Inga färska nyheter att visa just nu.";
     } else {
       const lastSuccess = Date.parse(newsData.updated_at);
       status.textContent = !Number.isFinite(lastSuccess) || Date.now() - lastSuccess > 18 * 3600000
