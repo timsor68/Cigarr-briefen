@@ -140,6 +140,7 @@ async function loadNews() {
     if (!res.ok) throw new Error("HTTP " + res.status);
     newsData = await res.json();
 
+    newsData.items = (newsData.items || []).filter(item => !/\b(?:giveaway|win a\b.{0,55}\bsubscription|enter (?:on instagram|to win)|buy now|shop now|order now|köp nu|beställ nu|delta i utlottningen)\b/i.test([item.title, item.summary].join(" ")));
     if (newsData.updated_at) {
       document.getElementById("newsUpdated").textContent = "Uppdaterad: " + fmtUpdated(newsData.updated_at);
     }

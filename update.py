@@ -812,6 +812,12 @@ def main() -> int:
         return 1
 
     enrich_selected(selected)
+    promotion = re.compile(r"\b(?:giveaway|win a\b.{0,55}\bsubscription|enter (?:on instagram|to win)|buy now|shop now|order now|köp nu|beställ nu|delta i utlottningen)\b", re.I)
+    selected = [item for item in selected if not promotion.search(
+        " ".join(str(item.get(key) or "") for key in ("title", "summary")))]
+    if not selected:
+        print("Inga redaktionella nyheter kvar. Behåller föregående fil.")
+        return 1
 
     payload = {"updated_at": NOW.isoformat(), "items": selected}
     OUTPUT_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")

@@ -17,13 +17,13 @@
 <a class="active" aria-current="page" href="test.html">Test</a>
 <a href="fakta.html">Fakta</a>
 <a href="artiklar.html">Artiklar</a>
-<a href="nya-slapp.html">Nytt på marknaden</a>
+<a href="nya-slapp.html">Lanseringsarkiv</a>
 </nav>
 </div>
 </header>
 <main class="page">
 <h1>Test</h1>
-<p class="lead">En köpguide organiserad efter hus, grupperade efter tillverkningsland precis som i Tillverkare &amp; hus. Klicka in på ett hus för att se flera testade och betygsatta cigarrer från just den tillverkaren — ju fler att välja bland, desto lättare att hitta rätt.</p>
+<p class="lead">En översikt över publicerade tester, ordnade efter hus och tillverkningsland. Välj ett hus för att läsa omdömena.</p>
 <div class="two-col-feature">
 <a class="featured-story" href="arets-cigarrer.html">
 <span class="tag">Årlig utmärkelse</span>
@@ -683,14 +683,15 @@
   var groups = document.querySelectorAll('.country-group');
   if (!input) return;
   input.addEventListener('input', function() {
-    var q = input.value.trim().toLowerCase();
+    function fold(s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+    var q = fold(input.value.trim());
     var totalVisible = 0;
     groups.forEach(function(group) {
       var blocks = group.querySelectorAll('.house-block');
       var anyVisible = false;
       blocks.forEach(function(block) {
         var nameEl = block.querySelector('h3');
-        var name = nameEl ? nameEl.textContent.toLowerCase() : '';
+        var name = nameEl ? fold(nameEl.textContent) : '';
         var match = q === '' || name.indexOf(q) !== -1;
         block.style.display = match ? '' : 'none';
         if (match) { anyVisible = true; totalVisible++; }
