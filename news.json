@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T21:25:59.964492+00:00",
+  "updated_at": "2026-12-28T14:10:36.759933+00:00",
   "items": [
     {
       "published_at": "2026-12-27T19:28:21+00:00",
@@ -302,29 +302,6 @@
       "id": "jimmy-orr-named-director-of-national-sales-for-esteban-carreras"
     },
     {
-      "published_at": "2026-12-23T16:17:59+00:00",
-      "updated_at": "2026-12-23T16:17:59+00:00",
-      "title": "Afidano, S.T. Dupont Collaborate for New Electronic Humidor",
-      "summary": "Afidano, which makes electronic cabinet humidors, has teamed up with S.T. Dupont Collaborate for New Electronic Humidor appeared first on halfwheel",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOak8wRGpxbkJ5THJrOHBJM002VE9MWldxekhtQ3otX1lSYVUtdUgxRkxZYlB5NC03YTFIWE5xNHRlbTI4N0d3U3lGdWF3bW5FVjJPYm1XVWNNTll3cmUwLXA0ZnNKMTN4djJkQV82b0JHM0ZCcGpNMENGRUk3X1Vva1BwaVdJYzBVZFVrX2lfSmo?oc=5"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOak8wRGpxbkJ5THJrOHBJM002VE9MWldxekhtQ3otX1lSYVUtdUgxRkxZYlB5NC03YTFIWE5xNHRlbTI4N0d3U3lGdWF3bW5FVjJPYm1XVWNNTll3cmUwLXA0ZnNKMTN4djJkQV82b0JHM0ZCcGpNMENGRUk3X1Vva1BwaVdJYzBVZFVrX2lfSmo?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "afidano-s-t-dupont-collaborate-for-new-electronic-humidor"
-    },
-    {
       "published_at": "2026-12-22T23:45:06+00:00",
       "updated_at": "2026-12-22T23:45:06+00:00",
       "title": "PCA and Jerko Cigar Lounge to Host \"A Toast To Honduras\" at La Gran Cata | Cigar News",
@@ -488,6 +465,29 @@
       "id": "payne-mason-cigars"
     },
     {
+      "published_at": "2026-12-21T09:18:46+00:00",
+      "updated_at": "2026-12-21T09:18:46+00:00",
+      "title": "PG Adds Short Robusto to 35th Anniversary Line",
+      "summary": "The PG 35th Anniversary Short Robusto started shipping to PG Authorized dealers in the US in November 2026",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "Cigar Journal",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbjRnaFhZQVVWNm9xR1Z6N0QzV0luNndiSExNWWdtbHplQW8zUjZyWUVCYjdLdkVrZ2hVZXQ1RTVuM1JfQ1FwQ0E0Y3NQdlFPZmVPWWRmUjFwXzVKT3JJeENfWk05b1ZPT1FIQWZERzduaER5WlBCQ3JqNnR6NzVWS2h3?oc=5"
+        }
+      ],
+      "main_source": {
+        "name": "Cigar Journal",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbjRnaFhZQVVWNm9xR1Z6N0QzV0luNndiSExNWWdtbHplQW8zUjZyWUVCYjdLdkVrZ2hVZXQ1RTVuM1JfQ1FwQ0E0Y3NQdlFPZmVPWWRmUjFwXzVKT3JJeENfWk05b1ZPT1FIQWZERzduaER5WlBCQ3JqNnR6NzVWS2h3?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "pg-adds-short-robusto-to-35th-anniversary-line"
+    },
+    {
       "published_at": "2026-12-21T09:10:52+00:00",
       "updated_at": "2026-12-21T09:10:52+00:00",
       "title": "Cigar Bella: Bringing Live Cigar Rolling to Events Throughout the US",
@@ -532,61 +532,6 @@
       },
       "confirmed_by": [],
       "id": "the-goat-cigar-lounge-inverness-florida"
-    },
-    {
-      "published_at": "2026-12-17T23:10:18+00:00",
-      "updated_at": "2026-12-17T23:10:18+00:00",
-      "title": "Paul Garmirian 35th Anniversary Short Robusto Goes on Sale",
-      "summary": "The PG 35th Anniversary Short Robusto started shipping to PG Authorized dealers in the US in November 2026",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Bekräftad av flera källor",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdGVkQ2NHTlNQOExUemxvS3dfTWlQb2xsTmZBaE11anAzYTU4UDF1LVFXRDNMdlJhNS1teGprbFZhVVFjRkJ0cHZpSWVDZFk2b01qVjF5SzRfMHJ2dU44R1l0ZFIwNm9jRFlycm5QZ1ozLTZ4Vy1Ld3N6djUtMWktUFBzX2xhNmRBd2pUcTZXVnJqUQ?oc=5"
-        },
-        {
-          "name": "Cigar Journal",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbjRnaFhZQVVWNm9xR1Z6N0QzV0luNndiSExNWWdtbHplQW8zUjZyWUVCYjdLdkVrZ2hVZXQ1RTVuM1JfQ1FwQ0E0Y3NQdlFPZmVPWWRmUjFwXzVKT3JJeENfWk05b1ZPT1FIQWZERzduaER5WlBCQ3JqNnR6NzVWS2h3?oc=5"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdGVkQ2NHTlNQOExUemxvS3dfTWlQb2xsTmZBaE11anAzYTU4UDF1LVFXRDNMdlJhNS1teGprbFZhVVFjRkJ0cHZpSWVDZFk2b01qVjF5SzRfMHJ2dU44R1l0ZFIwNm9jRFlycm5QZ1ozLTZ4Vy1Ld3N6djUtMWktUFBzX2xhNmRBd2pUcTZXVnJqUQ?oc=5"
-      },
-      "confirmed_by": [
-        {
-          "name": "Cigar Journal",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbjRnaFhZQVVWNm9xR1Z6N0QzV0luNndiSExNWWdtbHplQW8zUjZyWUVCYjdLdkVrZ2hVZXQ1RTVuM1JfQ1FwQ0E0Y3NQdlFPZmVPWWRmUjFwXzVKT3JJeENfWk05b1ZPT1FIQWZERzduaER5WlBCQ3JqNnR6NzVWS2h3?oc=5"
-        }
-      ],
-      "id": "paul-garmirian-35th-anniversary-short-robusto-goes-on-sale"
-    },
-    {
-      "published_at": "2026-12-17T22:14:30+00:00",
-      "updated_at": "2026-12-17T22:14:30+00:00",
-      "title": "Prime Time Episode 393: Frank Cossio, Cossio Cigars",
-      "summary": "Läs hela artikeln hos Cigar Coop (originalspråk, se länk).",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "Cigar Coop",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaFNNT3lEaTg2SGdSV0pqZVBtQXZqdFlRMl9ybC1EXzQwMHcyQTVHdDdwaVlmODBmeVV1TlVCd3djbUpxYm85b1ZjRUpPeWJhS0I3ckozN0dhZ1JNUVZ6bXhkNlhRbk5ETGJ1TWpJX0JjSXRzMGJNd3lUbkJ3a1IxY2hDWUN0OGxGMUVMR0Nn?oc=5"
-        }
-      ],
-      "main_source": {
-        "name": "Cigar Coop",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaFNNT3lEaTg2SGdSV0pqZVBtQXZqdFlRMl9ybC1EXzQwMHcyQTVHdDdwaVlmODBmeVV1TlVCd3djbUpxYm85b1ZjRUpPeWJhS0I3ckozN0dhZ1JNUVZ6bXhkNlhRbk5ETGJ1TWpJX0JjSXRzMGJNd3lUbkJ3a1IxY2hDWUN0OGxGMUVMR0Nn?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "prime-time-episode-393-frank-cossio-cossio-cigars"
     }
   ]
 }
