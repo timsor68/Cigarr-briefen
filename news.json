@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-29T13:28:40.431740+00:00",
+  "updated_at": "2026-12-29T22:41:41.908731+00:00",
   "items": [
+    {
+      "published_at": "2026-12-29T17:03:12+00:00",
+      "updated_at": "2026-12-29T17:03:12+00:00",
+      "title": "Reinado Cigars Releases Patria y Vida",
+      "summary": "Antonio Lam callls the cigar \"a personal tribute to my Cuban heritage.\" It's an all-Nicaraguan blend, and for now, limited to 12,000 cigars. The post Reinado Cigars Releases Patria y Vida appeared first on halfwheel",
+      "category": [
+        "Nya utgåvor"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "halfwheel",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56MkhxNEEtODhrZGhYVmpEakRjMDZnWjBrN0JFQnNtNXAzVk9sRHVjNm83TUlDNGNJQkpqR1pMcGxGVkV1eGp4OU9CWlVUbnh2R05ZT1pldUV3V25LUWtUTWRCS3FBS2ZRRURJeXhaWmNfSzVET1E?oc=5"
+        }
+      ],
+      "main_source": {
+        "name": "halfwheel",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56MkhxNEEtODhrZGhYVmpEakRjMDZnWjBrN0JFQnNtNXAzVk9sRHVjNm83TUlDNGNJQkpqR1pMcGxGVkV1eGp4OU9CWlVUbnh2R05ZT1pldUV3V25LUWtUTWRCS3FBS2ZRRURJeXhaWmNfSzVET1E?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "reinado-cigars-releases-patria-y-vida"
+    },
     {
       "published_at": "2026-12-28T19:38:48+00:00",
       "updated_at": "2026-12-28T19:38:48+00:00",
@@ -378,52 +401,6 @@
       },
       "confirmed_by": [],
       "id": "arturo-fuente-adds-opusx-20-years-celebration-heaven-earth"
-    },
-    {
-      "published_at": "2026-12-24T00:33:16+00:00",
-      "updated_at": "2026-12-24T00:33:16+00:00",
-      "title": "Lampert 1593 Edición Oscura Returns for 2026",
-      "summary": "The Lampert 1593 Edición Oscura was originally released in 2023. It wasn't offered for sale last year, but has returned for 2026 with a completely new blend from the Kelner Boutique Factory. The post Lampert 1593 Edición Oscura Returns for 2026 appeared first on halfwheel",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://halfwheel.com/lampert-1593-edicion-oscura-returns-for-2026/493060/"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://halfwheel.com/lampert-1593-edicion-oscura-returns-for-2026/493060/"
-      },
-      "confirmed_by": [],
-      "id": "lampert-1593-edici-n-oscura-returns-for-2026"
-    },
-    {
-      "published_at": "2026-12-23T23:30:04+00:00",
-      "updated_at": "2026-12-23T23:30:04+00:00",
-      "title": "Jimmy Orr Named Director of National Sales for Esteban Carreras",
-      "summary": "Orr is a 20-year veteran of the cigar industry and a longtime Esteban Carreras employee. Previously working on the West Coast, he now oversees the sales team nationwide. The post Jimmy Orr Named Director of National Sales for Esteban Carreras appeared first on halfwheel",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://halfwheel.com/jimmy-orr-named-director-of-national-sales-for-esteban-carreras/493046/"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://halfwheel.com/jimmy-orr-named-director-of-national-sales-for-esteban-carreras/493046/"
-      },
-      "confirmed_by": [],
-      "id": "jimmy-orr-named-director-of-national-sales-for-esteban-carreras"
     },
     {
       "published_at": "2026-12-22T23:40:06+00:00",
