@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-30T12:46:49.816055+00:00",
+  "updated_at": "2026-12-30T22:45:30.834728+00:00",
   "items": [
+    {
+      "published_at": "2026-12-30T18:51:50+00:00",
+      "updated_at": "2026-12-30T18:51:50+00:00",
+      "title": "#12 2026 Cigar of the Year: Mi Querida Gorila Gordo by Dunbarton Tobacco & Trust",
+      "summary": "Läs hela artikeln hos Cigar Coop (originalspråk, se länk).",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "Cigar Coop",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdFJESWkwRTU3SkQ5dDA2NTFZbGZLci12QkVOMXU3cDFlR3F1YkZJUXh4VWVPWGhCLVZMRXBodWlubURGNmxKdFRfZllNbFJRWW0tVEE3TW1LSXVOc1p4RnotcFllc3BKbi15am5UVnhyTDNyTTJOOWJtSU9pbFA1ZnkzZ2hUTGlNRHZKWUctRmhnSjRjZ0NfYjM2a0NhYnlXTC1DSHVYd0dQZWh4VnBjUWVvWmtMc2trWWdMeDZhb0Y?oc=5"
+        }
+      ],
+      "main_source": {
+        "name": "Cigar Coop",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdFJESWkwRTU3SkQ5dDA2NTFZbGZLci12QkVOMXU3cDFlR3F1YkZJUXh4VWVPWGhCLVZMRXBodWlubURGNmxKdFRfZllNbFJRWW0tVEE3TW1LSXVOc1p4RnotcFllc3BKbi15am5UVnhyTDNyTTJOOWJtSU9pbFA1ZnkzZ2hUTGlNRHZKWUctRmhnSjRjZ0NfYjM2a0NhYnlXTC1DSHVYd0dQZWh4VnBjUWVvWmtMc2trWWdMeDZhb0Y?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "12-2026-cigar-of-the-year-mi-querida-gorila-gordo-by-dunbarton-tobacco-trust"
+    },
     {
       "published_at": "2026-12-29T17:03:12+00:00",
       "updated_at": "2026-12-29T17:03:12+00:00",
@@ -9,19 +32,28 @@
       "category": [
         "Nya utgåvor"
       ],
-      "status": "Trovärdig källa",
+      "status": "Bekräftad av flera källor",
       "image": "",
       "sources": [
         {
           "name": "halfwheel",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56MkhxNEEtODhrZGhYVmpEakRjMDZnWjBrN0JFQnNtNXAzVk9sRHVjNm83TUlDNGNJQkpqR1pMcGxGVkV1eGp4OU9CWlVUbnh2R05ZT1pldUV3V25LUWtUTWRCS3FBS2ZRRURJeXhaWmNfSzVET1E?oc=5"
+        },
+        {
+          "name": "Cigar Coop",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVGNWNUJyaFdUdnprX3RGaThfY0dFbkZZTEVlZG1CWG1kRG0zQmIzVzBVNFI1aXJpV21mallZaUhsVFEwenBsSng0azU1YmRkRko2MUNvbE5qRWJ4cWJ5bkx1ZzdyY2Q0ZEdGSVp1Z1FZUURzT083LW5JcklmRmZvZVJGYmpTMHFwOGNVdDRFUQ?oc=5"
         }
       ],
       "main_source": {
         "name": "halfwheel",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56MkhxNEEtODhrZGhYVmpEakRjMDZnWjBrN0JFQnNtNXAzVk9sRHVjNm83TUlDNGNJQkpqR1pMcGxGVkV1eGp4OU9CWlVUbnh2R05ZT1pldUV3V25LUWtUTWRCS3FBS2ZRRURJeXhaWmNfSzVET1E?oc=5"
       },
-      "confirmed_by": [],
+      "confirmed_by": [
+        {
+          "name": "Cigar Coop",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVGNWNUJyaFdUdnprX3RGaThfY0dFbkZZTEVlZG1CWG1kRG0zQmIzVzBVNFI1aXJpV21mallZaUhsVFEwenBsSng0azU1YmRkRko2MUNvbE5qRWJ4cWJ5bkx1ZzdyY2Q0ZEdGSVp1Z1FZUURzT083LW5JcklmRmZvZVJGYmpTMHFwOGNVdDRFUQ?oc=5"
+        }
+      ],
       "id": "reinado-cigars-releases-patria-y-vida"
     },
     {
@@ -334,29 +366,6 @@
       "id": "florida-bill-would-add-mobile-cigar-store-license"
     },
     {
-      "published_at": "2026-12-25T16:31:39+00:00",
-      "updated_at": "2026-12-25T16:31:39+00:00",
-      "title": "2026 Event of the Year: The Titans of Tobacco Experience | 2026 Year in Review",
-      "summary": "Läs hela artikeln hos Cigar Coop (originalspråk, se länk).",
-      "category": [
-        "Test & betyg"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "Cigar Coop",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNVRwMnU4OFZ2SnlSeFBSRE56UHMtTnEyVC16WWpYX2tmTDF0VlFlVU56Mzl1a0N4MWk5LThrT3FZaWd3TUI1bFZPemY3Y3doZ2dWWWFmMXFFWEU3UVZwT0t3dk54dkFMWmV6RFZ3Sm4wV1hGYzFJYVpyRHB2NkJ1eUlWZHdiY0JMOW9IdWxUVmVvOHBSOWJLdWJUOEpwX1VnRm9YLXNveWtSQVljUDl3dA?oc=5"
-        }
-      ],
-      "main_source": {
-        "name": "Cigar Coop",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNVRwMnU4OFZ2SnlSeFBSRE56UHMtTnEyVC16WWpYX2tmTDF0VlFlVU56Mzl1a0N4MWk5LThrT3FZaWd3TUI1bFZPemY3Y3doZ2dWWWFmMXFFWEU3UVZwT0t3dk54dkFMWmV6RFZ3Sm4wV1hGYzFJYVpyRHB2NkJ1eUlWZHdiY0JMOW9IdWxUVmVvOHBSOWJLdWJUOEpwX1VnRm9YLXNveWtSQVljUDl3dA?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "2026-event-of-the-year-the-titans-of-tobacco-experience-2026-year-in-review"
-    },
-    {
       "published_at": "2026-12-24T23:10:40+00:00",
       "updated_at": "2026-12-24T23:10:40+00:00",
       "title": "Martello’s Ortolan Getting New Vitolas, Wrapper Option",
@@ -378,29 +387,6 @@
       },
       "confirmed_by": [],
       "id": "martello-s-ortolan-getting-new-vitolas-wrapper-option"
-    },
-    {
-      "published_at": "2026-12-24T19:22:37+00:00",
-      "updated_at": "2026-12-24T19:22:37+00:00",
-      "title": "Arturo Fuente Adds OpusX 20 Years Celebration Heaven & Earth",
-      "summary": "The new vitola shipped on what would have been the 10th anniversary of the release of the OpusX 20 Years. It features a unique cap, somewhat similar to the company's 8-8-8 lonsdale cigars. The post Arturo Fuente Adds OpusX 20 Years Celebration Heaven & Earth appeared first on halfwheel",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://halfwheel.com/arturo-fuente-adds-opusx-20-years-celebration-heaven-earth/493098/"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://halfwheel.com/arturo-fuente-adds-opusx-20-years-celebration-heaven-earth/493098/"
-      },
-      "confirmed_by": [],
-      "id": "arturo-fuente-adds-opusx-20-years-celebration-heaven-earth"
     },
     {
       "published_at": "2026-12-22T23:40:06+00:00",
