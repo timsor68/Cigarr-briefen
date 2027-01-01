@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-31T22:38:45.089896+00:00",
+  "updated_at": "2027-01-01T13:36:38.790136+00:00",
   "items": [
+    {
+      "published_at": "2027-01-01T00:49:58+00:00",
+      "updated_at": "2027-01-01T00:49:58+00:00",
+      "title": "Warped Venture 1492 Returns as DROP Exclusive",
+      "summary": "The first release of the cigar was back in 2023. However, the newest version of the cigar is slightly longer and is packaged in 10-count bundles instead of 25-count boxes like the original release. The post Warped Venture 1492 Returns as DROP Exclusive appeared first on halfwheel",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "halfwheel",
+          "url": "https://halfwheel.com/warped-venture-1492-returns-as-drop-exclusive/493451/"
+        }
+      ],
+      "main_source": {
+        "name": "halfwheel",
+        "url": "https://halfwheel.com/warped-venture-1492-returns-as-drop-exclusive/493451/"
+      },
+      "confirmed_by": [],
+      "id": "warped-venture-1492-returns-as-drop-exclusive"
+    },
     {
       "published_at": "2026-12-31T20:00:41+00:00",
       "updated_at": "2026-12-31T20:00:41+00:00",
@@ -25,8 +48,8 @@
       "id": "ten-questions-for-2027"
     },
     {
-      "published_at": "2026-12-31T17:03:45+00:00",
-      "updated_at": "2026-12-31T17:03:45+00:00",
+      "published_at": "2026-12-31T17:05:59+00:00",
+      "updated_at": "2026-12-31T17:05:59+00:00",
       "title": "2026 Year in Review: Top 12 Cigar Industry Stories/Themes for 2026 | Feature Story",
       "summary": "Läs hela artikeln hos Cigar Coop (originalspråk, se länk).",
       "category": [
@@ -341,29 +364,6 @@
       },
       "confirmed_by": [],
       "id": "aladino-85-aniversario-reserva-elegante"
-    },
-    {
-      "published_at": "2026-12-26T21:37:14+00:00",
-      "updated_at": "2026-12-26T21:37:14+00:00",
-      "title": "Black Works Studio Shaolin 36th Chamber",
-      "summary": "Yes, there are three different wrappers covering this cigar. No, that is not usual for a Black Works Studio release. The post Black Works Studio Shaolin 36th Chamber appeared first on halfwheel",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://halfwheel.com/black-works-studio-shaolin-36th-chamber/493124/"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://halfwheel.com/black-works-studio-shaolin-36th-chamber/493124/"
-      },
-      "confirmed_by": [],
-      "id": "black-works-studio-shaolin-36th-chamber"
     },
     {
       "published_at": "2026-12-26T18:01:58+00:00",
