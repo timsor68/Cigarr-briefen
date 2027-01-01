@@ -1,6 +1,98 @@
 {
-  "updated_at": "2027-01-01T13:36:38.790136+00:00",
+  "updated_at": "2027-01-01T22:42:12.786015+00:00",
   "items": [
+    {
+      "published_at": "2027-01-01T18:00:00+00:00",
+      "updated_at": "2027-01-01T18:00:00+00:00",
+      "title": "Utah Cigar Smokers Can Now Buy Cigars Online",
+      "summary": "As of today, mail order cigar sales to Utah are legal. Unfortunately, they will still be subject to the state's 86 percent wholesale tax. The post Utah Cigar Smokers Can Now Buy Cigars Online appeared first on halfwheel",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "halfwheel",
+          "url": "https://halfwheel.com/utah-cigar-smokers-can-now-buy-cigars-online/493356/"
+        }
+      ],
+      "main_source": {
+        "name": "halfwheel",
+        "url": "https://halfwheel.com/utah-cigar-smokers-can-now-buy-cigars-online/493356/"
+      },
+      "confirmed_by": [],
+      "id": "utah-cigar-smokers-can-now-buy-cigars-online"
+    },
+    {
+      "published_at": "2027-01-01T17:33:14+00:00",
+      "updated_at": "2027-01-01T17:33:14+00:00",
+      "title": "Born After 2008, You Won’t Be Able to Ever Buy Cigars in the U.K",
+      "summary": "The U.K.'s generational tobacco ban took effect today. Anyone born after 2008 is prohibited from ever purchasing tobacco products in the country.",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "halfwheel",
+          "url": "https://halfwheel.com/born-after-2008-you-wont-be-able-to-ever-buy-cigars-in-the-u-k/493480/"
+        }
+      ],
+      "main_source": {
+        "name": "halfwheel",
+        "url": "https://halfwheel.com/born-after-2008-you-wont-be-able-to-ever-buy-cigars-in-the-u-k/493480/"
+      },
+      "confirmed_by": [],
+      "id": "born-after-2008-you-won-t-be-able-to-ever-buy-cigars-in-the-u-k"
+    },
+    {
+      "published_at": "2027-01-01T16:45:00+00:00",
+      "updated_at": "2027-01-01T16:45:00+00:00",
+      "title": "#11 2026 Cigar of the Year: Alec Bradley Do Not Disturb (DND) Toro",
+      "summary": "Läs hela artikeln hos Cigar Coop (originalspråk, se länk).",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "Cigar Coop",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbWMycDFJa0RxZUVRVlVZNHVwcVdjTjNNSnBPTGtlWEVCUDdEa2dnbFBJTGlwWVFZOFdrVFhsMHk5XzJBU3VKMmhKdmVhSFFKejlkMU1nYzc0Q2FDYTM4blBnXzVSQkZvZkd3WWFLWkxSeU9nVEloU1VUQXdMdnZtMXEwWVUxMFA1THAxb2I4cHRZRG9hdzQyM18wOVN6eUNZTmVtRkNMNlFHMWQ3SlE?oc=5"
+        }
+      ],
+      "main_source": {
+        "name": "Cigar Coop",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbWMycDFJa0RxZUVRVlVZNHVwcVdjTjNNSnBPTGtlWEVCUDdEa2dnbFBJTGlwWVFZOFdrVFhsMHk5XzJBU3VKMmhKdmVhSFFKejlkMU1nYzc0Q2FDYTM4blBnXzVSQkZvZkd3WWFLWkxSeU9nVEloU1VUQXdMdnZtMXEwWVUxMFA1THAxb2I4cHRZRG9hdzQyM18wOVN6eUNZTmVtRkNMNlFHMWQ3SlE?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "11-2026-cigar-of-the-year-alec-bradley-do-not-disturb-dnd-toro"
+    },
+    {
+      "published_at": "2027-01-01T14:00:59+00:00",
+      "updated_at": "2027-01-01T14:00:59+00:00",
+      "title": "A One & A Five (Programming Notes)",
+      "summary": "While this website may never be able to buy a cigar in the U.K., it's almost old enough to drive. The post A One & A Five (Programming Notes) appeared first on halfwheel",
+      "category": [
+        "Nyheter"
+      ],
+      "status": "Trovärdig källa",
+      "image": "",
+      "sources": [
+        {
+          "name": "halfwheel",
+          "url": "https://halfwheel.com/a-one-a-five-programming-notes/493471/"
+        }
+      ],
+      "main_source": {
+        "name": "halfwheel",
+        "url": "https://halfwheel.com/a-one-a-five-programming-notes/493471/"
+      },
+      "confirmed_by": [],
+      "id": "a-one-a-five-programming-notes"
+    },
     {
       "published_at": "2027-01-01T00:49:58+00:00",
       "updated_at": "2027-01-01T00:49:58+00:00",
@@ -195,29 +287,6 @@
       "id": "2026-cigar-of-the-year-coop-s-list-14-rocky-patel-thirtieth-anniversary-limited-edition"
     },
     {
-      "published_at": "2026-12-28T16:23:52+00:00",
-      "updated_at": "2026-12-28T16:23:52+00:00",
-      "title": "U.S. Attacks Cuba",
-      "summary": "Early Monday morning, F-35 fighter jets struck four warehouses in the Port Havana. Trump called the operation \"flawless\" and the Cuban government cut off diplomatic ties with the U.S. Attacks Cuba appeared first on halfwheel",
-      "category": [
-        "Kuba"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://halfwheel.com/u-s-attacks-cuba/493211/"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://halfwheel.com/u-s-attacks-cuba/493211/"
-      },
-      "confirmed_by": [],
-      "id": "u-s-attacks-cuba"
-    },
-    {
       "published_at": "2026-12-28T16:23:45+00:00",
       "updated_at": "2026-12-28T16:23:45+00:00",
       "title": "The House of Grauer & PCA Announce the Inaugural Cigar Makers’ Salon in Geneva",
@@ -343,52 +412,6 @@
       "id": "joya-red-white-blue-by-joya-de-nicaragua-cigar-review"
     },
     {
-      "published_at": "2026-12-27T14:00:16+00:00",
-      "updated_at": "2026-12-27T14:00:16+00:00",
-      "title": "Aladino 85 Aniversario Reserva Elegante",
-      "summary": "Eiroa gifted himself a belated 85th birthday present, a new cigar line using a once-forgotten about seed. The post Aladino 85 Aniversario Reserva Elegante appeared first on halfwheel",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "halfwheel",
-          "url": "https://halfwheel.com/aladino-85-aniversario-reserva-elegante/493151/"
-        }
-      ],
-      "main_source": {
-        "name": "halfwheel",
-        "url": "https://halfwheel.com/aladino-85-aniversario-reserva-elegante/493151/"
-      },
-      "confirmed_by": [],
-      "id": "aladino-85-aniversario-reserva-elegante"
-    },
-    {
-      "published_at": "2026-12-26T18:01:58+00:00",
-      "updated_at": "2026-12-26T18:01:58+00:00",
-      "title": "#16 2026 Cigar of the Year: MBombay Mora Toro",
-      "summary": "Läs hela artikeln hos Cigar Coop (originalspråk, se länk).",
-      "category": [
-        "Nyheter"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "Cigar Coop",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1hVMHY4ZUdQSHJLaEZKOG9ua0RTZ19uc1FpTEQwbGgzUnZJVFBlcFdrU1YxNnp4cjc5clVSZmsyVDVyenE5VXp4WXhqT3F6TElTZUFIVnJyWEtuWklSTFdBTU8wWVdzZ1pUdE5ocE56ejJxalhPak8tem9KeGlFcG1aOW9iNFBuM2pfNGpDemVXSXV1?oc=5"
-        }
-      ],
-      "main_source": {
-        "name": "Cigar Coop",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1hVMHY4ZUdQSHJLaEZKOG9ua0RTZ19uc1FpTEQwbGgzUnZJVFBlcFdrU1YxNnp4cjc5clVSZmsyVDVyenE5VXp4WXhqT3F6TElTZUFIVnJyWEtuWklSTFdBTU8wWVdzZ1pUdE5ocE56ejJxalhPak8tem9KeGlFcG1aOW9iNFBuM2pfNGpDemVXSXV1?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "16-2026-cigar-of-the-year-mbombay-mora-toro"
-    },
-    {
       "published_at": "2026-12-26T13:06:58+00:00",
       "updated_at": "2026-12-26T13:06:58+00:00",
       "title": "Cigar Industry Report: Edition 721 (12/26/26)",
@@ -479,29 +502,6 @@
       },
       "confirmed_by": [],
       "id": "prime-time-special-edition-200-nick-nicholas-perdomo-perdomo-cigars"
-    },
-    {
-      "published_at": "2026-12-22T18:44:47+00:00",
-      "updated_at": "2026-12-22T18:44:47+00:00",
-      "title": "CigarSmiths Launches With Two Releases | Cigar News",
-      "summary": "Läs hela artikeln hos Cigar Coop (originalspråk, se länk).",
-      "category": [
-        "Nya utgåvor"
-      ],
-      "status": "Trovärdig källa",
-      "image": "",
-      "sources": [
-        {
-          "name": "Cigar Coop",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOck5PNEI1bW5NcjRoNDRwaWpVbU9kckdGakM5aHRDd1pxeGZDYS0tc0ZucU1xaFFHRndnZ0tGMF9aT3BIZEFhV29GMXJkUWQ4Ukh4VFBnQXVYa3JqZnN1ZEEzWXpPd2lFVng3WWUxZ1lUTXgySmtkN2FpWU5KYzRTTnZ2TWhZSDZLMmdZblpn?oc=5"
-        }
-      ],
-      "main_source": {
-        "name": "Cigar Coop",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOck5PNEI1bW5NcjRoNDRwaWpVbU9kckdGakM5aHRDd1pxeGZDYS0tc0ZucU1xaFFHRndnZ0tGMF9aT3BIZEFhV29GMXJkUWQ4Ukh4VFBnQXVYa3JqZnN1ZEEzWXpPd2lFVng3WWUxZ1lUTXgySmtkN2FpWU5KYzRTTnZ2TWhZSDZLMmdZblpn?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "cigarsmiths-launches-with-two-releases-cigar-news"
     }
   ]
 }
